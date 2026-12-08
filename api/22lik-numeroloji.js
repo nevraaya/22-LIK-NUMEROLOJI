@@ -22,29 +22,17 @@ const COOKIE_NAME = 'numeroloji_oturum';
 const GUVENLI_OTURUM_SURESI_MS = 12 * 60 * 60 * 1000; // 12 saat (sunucu tarafli azami sinir)
 
 // ------------------------------------------------------------
-// CAKRA ANALIZI (detayli yorum) -- ODEME/KISISEL KOD ILE AYRI KILIT
+// DETAYLI YORUM KILIDI (Cakra Analizi + Hayat Amaci + Kulvar yorumlari)
 // ------------------------------------------------------------
-// Ana sayfa sifresinden (SIFRE) BAGIMSIZ, IKINCI bir kilit. Ogrenciler ana
-// sifreyle hesaplama kismina zaten giriyor; "Cakra Analizi" (detayli hane
-// yorumlari) ise yalnizca kredi karti odemesi sonrasi kendilerine ozel
-// verilen KISISEL bir kodla acilir. Kodlar process.env.NUMEROLOJI_ANALIZ_KODLARI
-// icinde JSON olarak tutulur: {"KOD1":"Ogrenci Adi","KOD2":"..."}
-// Vercel Project -> Settings -> Environment Variables'tan yonetilir; yeni
-// bir odeme onaylandiginda bu degiskene {"YENIKOD":"Ad Soyad"} eklenip
-// (mevcut kodlar SILINMEDEN) proje yeniden deploy edilir (redeploy) --
-// boylece hicbir kod nesnesi kodun icine sabit yazilmaz, kolayca eklenir/
-// iptal edilir (bir kodu silmek = env var'dan cikarip redeploy etmek).
+// Ana sayfa sifresinden (SIFRE) BAGIMSIZ, IKINCI bir kilit. Sayfanin en
+// ustundeki "Detayli Yorum Kilidi" kutusuna DETAY_SIFRE girilince acilir.
+// Sifre process.env.NUMEROLOJI_DETAY_SIFRESI degiskeninden okunur; tanimli
+// degilse varsayilan "3381" kullanilir. Detayli yorum verisi yalnizca bu
+// kilit aciksa HTML'e gomulur (bkz. cakraAnalizScripti).
+const DETAY_SIFRE = process.env.NUMEROLOJI_DETAY_SIFRESI || '3381';
 const ANALIZ_SECRET = process.env.NUMEROLOJI_ANALIZ_SESSION_SECRET || 'nevraaya-cakra-analiz-oturum-anahtari-2026';
 const ANALIZ_COOKIE_NAME = 'numeroloji_analiz_oturum';
 const ANALIZ_GUVENLI_OTURUM_SURESI_MS = 12 * 60 * 60 * 1000; // 12 saat
-function analizKodlariniOku() {
-  try {
-    const ham = process.env.NUMEROLOJI_ANALIZ_KODLARI;
-    if (!ham) return {};
-    const obj = JSON.parse(ham);
-    return (obj && typeof obj === 'object') ? obj : {};
-  } catch (e) { return {}; }
-}
 
 function imzalaGenel(payload, secret) {
   const h = crypto.createHmac('sha256', secret).update(payload).digest('base64url');
@@ -94,11 +82,26 @@ function cakraAnalizScripti(acikMi, hataliMi) {
     ';window.HAYAT_AMACI_VERI=' + JSON.stringify(hayatAmaci) +
     ';window.KULVAR_VERI=' + JSON.stringify(kulvar) + ';';
 }
+function detayKilitKutusu(acikMi, hataliMi) {
+  if (acikMi) {
+    return '<div class="calc-card" style="margin-bottom:20px;padding:16px 22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;">' +
+      '<span style="font-size:.95rem;">🔓 Detaylı yorumlar açık</span>' +
+      '<a class="logout-btn" href="/22lik-numeroloji?kilit=1">Detaylı yorumları kilitle</a></div>';
+  }
+  return '<div class="calc-card" style="margin-bottom:20px;">' +
+    '<div style="font-weight:700;margin-bottom:6px;">🔒 Detaylı Yorum Kilidi</div>' +
+    '<p style="color:var(--ink-soft);font-size:.88rem;margin:0 0 12px;">Çakra, Hayat Amacı ve Kulvar detaylı yorumlarını görmek için şifreyi girin.</p>' +
+    (hataliMi ? '<div class="note" style="border-left-color:#c0453f;margin-bottom:12px;">⚠️ Şifre hatalı. Lütfen tekrar deneyin.</div>' : '') +
+    '<form method="POST" action="/22lik-numeroloji" style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;">' +
+    '<div class="field" style="flex:1;min-width:200px;margin:0;"><label for="detaySifre">Şifre</label>' +
+    '<input type="password" id="detaySifre" name="detaySifre" inputmode="numeric" autocomplete="off"></div>' +
+    '<button class="btn" type="submit" style="margin-top:0;">Kilidi Aç</button></form></div>';
+}
 function appHtmlOlustur(analizAcikMi, analizHataliMi) {
   return APP_HTML.replace(
     '__CAKRA_ANALIZ_INJECT__',
     '<script>' + cakraAnalizScripti(analizAcikMi, analizHataliMi) + '</script>'
-  );
+  ).replace('__DETAY_KILIT__', detayKilitKutusu(analizAcikMi, analizHataliMi));
 }
 
 module.exports = async (req, res) => {
@@ -116,26 +119,34 @@ module.exports = async (req, res) => {
     return res.end();
   }
 
+  // Yalnizca detayli yorum kilidini kapat (ana oturum acik kalir)
+  if (search.get('kilit') === '1') {
+    res.setHeader('Set-Cookie', ANALIZ_COOKIE_NAME + '=; Path=/22lik-numeroloji; HttpOnly; Secure; SameSite=Lax; Max-Age=0');
+    res.statusCode = 302;
+    res.setHeader('Location', '/22lik-numeroloji');
+    return res.end();
+  }
+
   // Sifre / kod gonderimi
   if (req.method === 'POST') {
     let body = '';
     for await (const chunk of req) body += chunk;
     const params = new URLSearchParams(body);
 
-    // --- Cakra Analizi kisisel kodu (ana oturum zaten acik olmali) ---
-    if (params.has('analizKod')) {
+    // --- Detayli yorum kilidi sifresi (ana oturum zaten acik olmali) ---
+    if (params.has('detaySifre')) {
       const oturumGecerliMi = dogrula(cerezler[COOKIE_NAME]);
       if (!oturumGecerliMi) {
         res.statusCode = 302;
         res.setHeader('Location', '/22lik-numeroloji');
         return res.end();
       }
-      const girilenKod = (params.get('analizKod') || '').trim().toUpperCase();
-      const kodlar = analizKodlariniOku();
-      const eslesenAnahtar = Object.keys(kodlar).find(function (k) { return k.trim().toUpperCase() === girilenKod; });
-      if (girilenKod && eslesenAnahtar) {
+      const girilenDetay = Buffer.from((params.get('detaySifre') || '').trim());
+      const beklenenDetay = Buffer.from(DETAY_SIFRE);
+      const detayDogruMu = girilenDetay.length === beklenenDetay.length && crypto.timingSafeEqual(girilenDetay, beklenenDetay);
+      if (detayDogruMu) {
         const bitis = Date.now() + ANALIZ_GUVENLI_OTURUM_SURESI_MS;
-        const token = imzalaGenel('a:' + encodeURIComponent(eslesenAnahtar) + ':' + bitis, ANALIZ_SECRET);
+        const token = imzalaGenel('a:detay:' + bitis, ANALIZ_SECRET);
         res.setHeader('Set-Cookie', ANALIZ_COOKIE_NAME + '=' + encodeURIComponent(token) + '; Path=/22lik-numeroloji; HttpOnly; Secure; SameSite=Lax');
         res.statusCode = 302;
         res.setHeader('Location', '/22lik-numeroloji');
@@ -357,6 +368,8 @@ __CAKRA_ANALIZ_INJECT__
   <div class="wrap">
     <span class="eyebrow">Dahili Araç</span>
     <h1 style="margin-bottom:32px;">22'lik Numeroloji Hesaplama Uygulaması</h1>
+
+    __DETAY_KILIT__
 
     <div class="calc-card">
       <div class="grid2">
@@ -1368,22 +1381,9 @@ function cakraAnaliziBlokDizi(arr){
 }
 function cakraAnaliziBlok(za){
   var acikMi = window.CAKRA_ANALIZ_KILIT_ACIK === true;
+  if(!acikMi) return '';
   var html = '<div class="mod"><h3>Çakra Analizi — Detaylı Yorum</h3>';
-
-  if(!acikMi){
-    html += '<p style="color:var(--ink-soft);font-size:.88rem;margin-bottom:14px;">Bu bölümde her hanenin sayısına özel detaylı yorumlar yer alır. Kredi kartı ödemesi sonrası size özel verilen kişisel kodu girerek kilidi açabilirsiniz.</p>';
-    if(window.CAKRA_ANALIZ_HATA){
-      html += '<div class="note" style="border-left-color:#c0453f;">⚠️ Girdiğiniz kod geçersiz. Lütfen size iletilen kişisel kodu kontrol edip tekrar deneyin.</div>';
-    }
-    html += '<form method="POST" action="/22lik-numeroloji" style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:10px;">'+
-      '<div class="field" style="flex:1;min-width:200px;margin:0;">'+
-      '<label for="analizKod">Kişisel Analiz Kodu</label>'+
-      '<input type="text" id="analizKod" name="analizKod" placeholder="Örn: AYS3847" autocomplete="off" style="text-transform:uppercase;">'+
-      '</div>'+
-      '<button class="btn" type="submit" style="margin-top:0;">Kilidi Aç</button>'+
-      '</form>'+
-      '<div class="hint" style="margin-top:8px;">Kodu girdikten sonra sayfa yenilenir; hesaplamanızı bir kez daha yapmanız yeterlidir.</div>';
-  } else {
+  {
     var veri = window.CAKRA_ANALIZ_VERI || {};
     html += '<p style="color:var(--ink-soft);font-size:.85rem;margin-bottom:14px;">🔓 Kilidiniz açık. Aşağıda 1-9. hanelerin senin hesabındaki sayısına özel detaylı yorumlar yer alıyor (klasik sistem değerleri kullanılır).</p>';
     for(var h=1; h<=9; h++){
