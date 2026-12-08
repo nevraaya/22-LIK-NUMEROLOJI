@@ -1,0 +1,2228 @@
+{
+ "giris": {
+  "ana": [
+   "Ana Kulvar ne anlatır?",
+   "Ruhunuzun en derin arzusunu, temel ihtiyacınızı ve sizi içten içe neyin harekete geçirdiğini anlatır.",
+   "Dışarıdan her zaman görünmeyen iç dünyanızı; değerlerinizi, önceliklerinizi ve gerçek motivasyonunuzu gösterir.",
+   "Yapıcı, olumsuz ve yıkıcı potansiyellerinizle davranış kalıplarınızı ve ruhsal dersinizi ortaya koyar.",
+   "İsminizdeki sesli harflerin toplamıyla bulunur."
+  ],
+  "yan": [
+   "Yan Kulvar ne anlatır?",
+   "İnsanların sizi ilk bakışta nasıl gördüğünü, dış dünyaya bıraktığınız izlenimi anlatır.",
+   "Maskenizi, yani dış zırhınızı gösterir: kendinizi nasıl sunduğunuzu ve neyi hemen açmadığınızı.",
+   "Güçlü izlenimlerinizi, yanlış algılanma risklerinizi ve dengeyi nasıl kuracağınızı ortaya koyar.",
+   "İsminizdeki sessiz harflerin toplamıyla bulunur."
+  ],
+  "tam": [
+   "Tam Kulvar ne anlatır?",
+   "“Tam” olabilmeniz için yaşamınız boyunca uymanız gereken idealleri veya standartları belirtir.",
+   "Sizi ne harekete geçirir, sizi ne heyecanlandırır ve sizi ne motive eder.",
+   "Gerçekte ne kadar yetenekli olduğunuzu veya en yüksek potansiyelinizi gerçekleştirirken neye bakmanız gerektiğini size söyler.",
+   "Gizli yetenekleriniz veya geliştirebileceğiniz yetenekleriniz, potansiyelinizi açığa çıkarmanız için birçok fırsat içerir.",
+   "İsminizdeki tüm harflerin toplamıyla bulunur."
+  ]
+ },
+ "ozet": {
+  "1": {
+   "ana": {
+    "baslik": "“Ben Yaparım!”",
+    "metin": "Bağımsızlık, özgürlük ve kendi yolunu çizmek; cesur, özgüvenli, kararlı bir lider. Her alanda lider olmak ister; rutinleri sevmez."
+   },
+   "yan": {
+    "baslik": "Lider izlenimi",
+    "metin": "Güçlü, özgüvenli, kararlı ve yönlendirici görünür. “Ben hallederim.” tavrıyla güven verir."
+   },
+   "tam": {
+    "baslik": "Girişimci ve lider",
+    "metin": "Orijinallik, yaratıcılık ve işleri gerçekleştirme yeteneği. Büyük bir şeyin lideri olma kapasitesi taşır."
+   },
+   "dikkat": {
+    "baslik": "Ego, sabırsızlık, bencillik",
+    "metin": "Soğuk, kibirli veya baskıcı görünebilir."
+   }
+  },
+  "2": {
+   "ana": {
+    "baslik": "“Birlik ve Uyum”",
+    "metin": "Sevgi, huzur, uyum ve duygusal güvenlik; hassas, sezgisel, arabulucu. Arabulucu bir ruhtur; çatışmaları yumuşatır."
+   },
+   "yan": {
+    "baslik": "Nazik, uyumlu, zarif",
+    "metin": "Sakinlik ve güven duygusu uyandırır; dengeleyici bir figürdür. İnsanlar yanında rahatlar; “iyi dinleyici” olarak bilinir."
+   },
+   "tam": {
+    "baslik": "Diplomat ve barış sağlayıcı",
+    "metin": "Takım içinde ve güçlü iş birlikleriyle başarılı olur. Sahne arkasında ipleri çekme yeteneği geliştirir."
+   },
+   "dikkat": {
+    "baslik": "Kararsızlık, “hayır” diyememe",
+    "metin": "“Her şeye evet diyen” biri sanılabilir."
+   }
+  },
+  "3": {
+   "ana": {
+    "baslik": "“Neşe, İlham ve Yaratıcılık”",
+    "metin": "Kendini ifade etmek ve neşe yaymak; esprili, cana yakın, hayal gücü sınırsız. İletişim yeteneği güçlüdür; hayatı oyun gibi görür."
+   },
+   "yan": {
+    "baslik": "Neşeli, yaratıcı, sosyal",
+    "metin": "Ortamlara renk ve canlılık katar; pozitif ve sempatiktir. Neşesi parlak bir “sosyal kalkan” gibidir."
+   },
+   "tam": {
+    "baslik": "Sanat ve ifade yeteneği",
+    "metin": "Yazma, konuşma, sahne; ilham verme ve motive etme. Performans alanında ünlü olma şansı vardır."
+   },
+   "dikkat": {
+    "baslik": "Dağınıklık, işleri yarım bırakma",
+    "metin": "Yüzeysel veya ciddiyetsiz görünebilir."
+   }
+  },
+  "4": {
+   "ana": {
+    "baslik": "“Düzen, Disiplin ve Güven”",
+    "metin": "İstikrar, güvenlik, düzen ve yapı kurmak; analitik, sabırlı, sorumlu. “Güvenilir insan” imajı güçlüdür; ani değişimlerden hoşlanmaz."
+   },
+   "yan": {
+    "baslik": "Ciddi, sistemli, güven veren",
+    "metin": "Disiplinli, sözüne güvenilen, ayakları yere basan biri. Duygusallıktan çok mantık ve düzen öne çıkar."
+   },
+   "tam": {
+    "baslik": "Sistem ve organizasyon",
+    "metin": "Proje yönetimi, el becerisi; yapı, tasarım ve ritim anlayışı. Cerrah, mimar, mühendis, müzisyen, öğretmen olabilir."
+   },
+   "dikkat": {
+    "baslik": "Katılık, kontrolcülük, yeniliğe direnç",
+    "metin": "Soğuk ve mesafeli görünebilir."
+   }
+  },
+  "5": {
+   "ana": {
+    "baslik": "“Özgürlük, Değişim ve Macera”",
+    "metin": "Özgürlük, yenilik, keşif ve sınırsız deneyim; meraklı, zeki, esnek. Monotonluk onu tüketir; “düşse bile ayaklarının üstüne düşer”."
+   },
+   "yan": {
+    "baslik": "Özgür ruhlu, dinamik",
+    "metin": "Canlı, hareketli, değişime açık; merak uyandırır. “Hayatın tadını çıkaran kişi” olarak görünür."
+   },
+   "tam": {
+    "baslik": "Çok yönlü yetenekler",
+    "metin": "Seyahat ve deneyim; yaşamdan gelen bilgeliği aktarma. Aynı anda birkaç kariyer sürdürebilir."
+   },
+   "dikkat": {
+    "baslik": "Sorumluluktan kaçış, aşırıya kaçma",
+    "metin": "İstikrarsız, maymun iştahlı görünebilir."
+   }
+  },
+  "6": {
+   "ana": {
+    "baslik": "“Sevgi, Sorumluluk ve Uyum”",
+    "metin": "Sevmek, sevilmek, korumak ve güvenli bir yuva kurmak; sadık, sabırlı, empatik. Doğal bir öğretmen, şifacı ve danışmandır."
+   },
+   "yan": {
+    "baslik": "Sıcak, koruyucu, güven veren",
+    "metin": "Anlayışlı, ilgili, sorumluluk sahibi; “aile figürü” gibidir. “Ben senin için buradayım” mesajı taşır."
+   },
+   "tam": {
+    "baslik": "Şifa ve bakım",
+    "metin": "Zor zamanlarda ruhları yükseltir; dengeyi yeniden sağlar. Doktor, hemşire, psikolog gibi mesleklerde başarılıdır."
+   },
+   "dikkat": {
+    "baslik": "Aşırı müdahale, mükemmeliyetçilik",
+    "metin": "Kontrolcü görünebilir; kendini ihmal edebilir."
+   }
+  },
+  "7": {
+   "ana": {
+    "baslik": "“Bilgelik, Derinlik ve İçsel Sessizlik”",
+    "metin": "Gerçeği bulmak, anlamı keşfetmek ve içsel huzur; analitik, sezgisel, içe dönük. Yalnızlık onun için besleyicidir; her şeyi sorgular."
+   },
+   "yan": {
+    "baslik": "Derin, analitik, gizemli",
+    "metin": "Sessiz, mesafeli ama zeki; kolay açılmaz. Az konuşur; söyledikleri değerli bulunur."
+   },
+   "tam": {
+    "baslik": "Üstün zekâ",
+    "metin": "Bilim, edebiyat, metafizik; yeni fikirler yaratma. Genellikle dahi olarak kabul edilir."
+   },
+   "dikkat": {
+    "baslik": "Yalnızlaşma, aşırı analiz, şüphecilik",
+    "metin": "Soğuk veya ilgisiz görünebilir."
+   }
+  },
+  "8": {
+   "ana": {
+    "baslik": "“Güç, Başarı ve Ustalık”",
+    "metin": "Başarmak, üretmek ve kalıcı bir etki bırakmak; vizyoner, stratejik, lider. Doğal bir otorite figürüdür; büyük düşünür."
+   },
+   "yan": {
+    "baslik": "Güçlü, kararlı, otoriter",
+    "metin": "Kontrol sahibi; “iş bitiren, sözü geçen biri” imajı. “Kontrol bende” mesajı verir; kriz anında yol gösterir."
+   },
+   "tam": {
+    "baslik": "Para kazanma yeteneği",
+    "metin": "İş dünyası ve finans; karma yasaları bilinci ve adalet. Bankacılık, borsa ve muhasebede başarılı olur."
+   },
+   "dikkat": {
+    "baslik": "Aşırı hırs, materyalizm, güç tutkusu",
+    "metin": "Baskıcı, “sadece çıkar peşinde” görünebilir."
+   }
+  },
+  "9": {
+   "ana": {
+    "baslik": "“Evrensel Sevgi, Bilgelik ve Hizmet”",
+    "metin": "İnsanlığa hizmet etmek ve sevgiyle dönüştürmek; idealist, vizyoner, insancıl. “Vererek almak” ruhsal yasasıdır."
+   },
+   "yan": {
+    "baslik": "Merhametli, evrensel",
+    "metin": "Duyarlı, anlayışlı; duygusal derinlik ve şefkat taşır. Yargılamadan yaklaşır; “kucaklayan” bir his verir."
+   },
+   "tam": {
+    "baslik": "Aydınlanma ve insani yardım",
+    "metin": "Öğretmenlik, danışmanlık; edebi veya sanatsal güç. Kaderi genellikle insani yardım alanında yatar."
+   },
+   "dikkat": {
+    "baslik": "Aşırı özveri, hayal kırıklığı",
+    "metin": "Naif veya kullanılabilir biri sanılabilir."
+   }
+  },
+  "11": {
+   "ana": {
+    "baslik": "“İlahi İlham ve Vizyon”",
+    "metin": "Sezgisel bilgeliği aktarmak ve bilinç yükseltmek; yüksek sezgi, ruhsal farkındalık. İnsanları bilinçlendirmek onun için kutsal bir görevdir."
+   },
+   "yan": {
+    "baslik": "Sezgisel, ilham veren",
+    "metin": "“İçsel bir ışığı olan”, derin ve farkındalıklı biri. Sessiz kaldığında bile ilham verir."
+   },
+   "tam": {
+    "baslik": "Ruhsal bilgi ve vizyon",
+    "metin": "Okült veya dini meslekler; başkalarını gerçek benliklerine aydınlatma. Vizyonuyla dünyayı dönüştürme ihtiyacı hisseder."
+   },
+   "dikkat": {
+    "baslik": "Aşırı duyarlılık, sinirsel gerginlik",
+    "metin": "“Uçuk”, anlaşılması zor görünebilir."
+   }
+  },
+  "22": {
+   "ana": {
+    "baslik": "“Usta İnşacı ve Kader Mimarı”",
+    "metin": "Büyük projelerle kalıcı iz bırakmak; vizyonu maddeye dönüştürür. Yalnızca hayal etmez; planlar, organize eder, sonuçlandırır."
+   },
+   "yan": {
+    "baslik": "Vizyoner, yapı kuran",
+    "metin": "Güçlü, stratejik; büyük resme odaklı ve hedefli. “Sadece düşünmüyor, inşa ediyor” mesajı taşır."
+   },
+   "tam": {
+    "baslik": "Usta İnşaatçı",
+    "metin": "Manifestasyon ustalığı; sosyal, finansal veya dini imparatorluk inşa etme. İdeal kavramları hayata geçirme kapasitesi taşır."
+   },
+   "dikkat": {
+    "baslik": "Aşırı baskı, kontrol ve güç hırsı",
+    "metin": "Erişilmez, fazla iddialı görünebilir."
+   }
+  },
+  "33": {
+   "ana": {
+    "baslik": "“Usta Öğretici & Şefkat Rehberi”",
+    "metin": "Sevgiyi, bilgeliği ve şifayı öğreterek aktarmak; empatik rehber. Varlığıyla öğretir; kırılgan ruhlara sığınak olur."
+   },
+   "yan": {
+    "baslik": "Şefkatle öğreten rehber",
+    "metin": "Derinden anlayan, kalplere dokunan, huzur veren biri. “Sevgiyle yöneten bilge rehber” olarak görünür."
+   },
+   "tam": {
+    "baslik": "Usta Öğretici",
+    "metin": "Öğretmen, danışman, şifacı; koşulsuz sevgi ve hizmet. İnsanların büyümesine, iyileşmesine ve uyanmasına yardım eder."
+   },
+   "dikkat": {
+    "baslik": "Kendini tüketme, “kurtarıcı” rolü",
+    "metin": "Kendini feda eden biri gibi görünebilir."
+   }
+  }
+ },
+ "ozetTablolari": {
+  "ana": {
+   "kolonlar": [
+    "Temel İhtiyaç",
+    "Ruhsal Ders"
+   ],
+   "satirlar": {
+    "1": [
+     "Bağımsızlık, özgürlük ve kendi yolunu çizmek.",
+     "Bağımsızlığını korurken işbirliği bilincini geliştirmek."
+    ],
+    "2": [
+     "Sevgi, huzur, uyum ve duygusal güvenlik.",
+     "Uyum uğruna kendini silmemeyi öğrenmek."
+    ],
+    "3": [
+     "Kendini ifade etmek, sevilmek, neşe yaymak.",
+     "Neşeyi maskeden değil, içsel bütünlükten üretmek."
+    ],
+    "4": [
+     "İstikrar, güvenlik, düzen ve yapı kurmak.",
+     "Düzen kurarken özgürlüğü de kabul etmeyi öğrenmek."
+    ],
+    "5": [
+     "Özgürlük, yenilik, keşif ve sınırsız deneyim.",
+     "Gerçek özgürlüğün, sorumlulukla dengelendiğinde sürdürülebilir olduğunu öğrenmek."
+    ],
+    "6": [
+     "Sevmek, sevilmek, korumak ve güvenli bir yuva kurmak.",
+     "Sevgiyi sınır koyarak vermeyi öğrenmek."
+    ],
+    "7": [
+     "Gerçeği bulmak, anlamı keşfetmek ve içsel huzuru yakalamak.",
+     "Yalnız kalmayı öğren ama yalnızlaşma."
+    ],
+    "8": [
+     "Başarmak, üretmek ve dünyada kalıcı bir etki bırakmak.",
+     "Gücü sevgiyle birleştirmeyi öğrenmek."
+    ],
+    "9": [
+     "İnsanlığa hizmet etmek, sevgiyle dönüştürmek ve kalıcı bir etki bırakmak.",
+     "Verirken ölçüyü, severken sınırı öğrenmek."
+    ],
+    "11": [
+     "Sezgisel bilgeliği aktarmak ve bilinç yükseltmek.",
+     "Sezgisel bilgeliği sevgiyle dünyaya aktarmayı öğrenmelisin."
+    ],
+    "22": [
+     "Büyük projelerle dünyada kalıcı ve somut bir iz bırakmak.",
+     "İlahi vizyonu dünyaya somut katkıya dönüştürmeyi öğrenmelisin."
+    ],
+    "33": [
+     "Sevgiyi, bilgeliği ve şifayı öğretici bir şekilde aktarmak.",
+     "Herkesi kurtaramayacağını kabul etmek."
+    ]
+   }
+  },
+  "yan": {
+   "kolonlar": [
+    "Dış İzlenim / Nasıl Görünür?",
+    "Denge İçin Ne Yapmalı?"
+   ],
+   "satirlar": {
+    "1": [
+     "Güçlü, lider ve dominant görünür.",
+     "Gücü paylaşmayı ve empatik liderlik geliştirmeyi öğrenmeli."
+    ],
+    "2": [
+     "Nazik, uyumlu ve zarif algılanır.",
+     "Uyum sağlarken kendi sınırlarını korumalı ve kararlılığını ifade etmeli."
+    ],
+    "3": [
+     "Neşeli, yaratıcı ve sosyal biri gibi görünür.",
+     "Derin duygularını bastırmadan yaratıcı enerjiyi anlamlı bir alana yönlendirmeli."
+    ],
+    "4": [
+     "Ciddi, düzenli ve güven veren biri gibi algılanır.",
+     "Disiplinin yanında esneklik geliştirmeli, duyguları da sistemin içine katmalı."
+    ],
+    "5": [
+     "Özgür, hareketli ve maceracı görünür.",
+     "Özgürlüğü sorumlulukla dengelemeli ve yarım bıraktıklarını tamamlamayı öğrenmeli."
+    ],
+    "6": [
+     "Koruyucu, şefkatli ve sorumluluk sahibi görünür.",
+     "Fazla yük taşımadan sevgi verirken sınır koymayı öğrenmeli."
+    ],
+    "7": [
+     "Gizemli, analitik ve mesafeli algılanır.",
+     "İçsel bilgeliğini paylaşmayı ve insanlarla sağlıklı bağ kurmayı denemeli."
+    ],
+    "8": [
+     "Güçlü, otoriter ve kararlı görünür.",
+     "Gücü kontrol için değil adaletle rehberlik için kullanmalı."
+    ],
+    "9": [
+     "Merhametli, evrensel ve derin duygulu algılanır.",
+     "Sevgiyi sadece kolektife değil, bireylere de bilinçli şekilde yönlendirmeli."
+    ],
+    "11": [
+     "Spiritüel, sezgisel ve ilham verici görünür.",
+     "Işığını paylaşırken aşırı duygu yükünü dengelemek için köklenmeli."
+    ],
+    "22": [
+     "Vizyoner, yapı kuran ve sistemsel güç gibi algılanır.",
+     "Büyük projeleri yaparken ruhsal merkezini korumalı ve aşırı kontrolü bırakmalı."
+    ],
+    "33": [
+     "Şefkatli öğretici ve kolektif şifacı gibi görünür.",
+     "Kendini tüketmeden sevgi vermeyi öğrenmeli; önce kendine merhamet etmelidir."
+    ]
+   }
+  },
+  "tam": {
+   "kolonlar": [
+    "Öne Çıkan Yetenek",
+    "En Yüksek Potansiyel"
+   ],
+   "satirlar": {
+    "1": [
+     "Orijinallik, yaratıcılık ve işleri gerçekleştirme yeteneği.",
+     "Büyük girişimci olmak; sosyal veya profesyonel olarak büyük bir şeyin lideri olmak."
+    ],
+    "2": [
+     "Çok arkadaş edinme, diplomasi ve barış sağlama.",
+     "Takım içinde ve daha güçlü biriyle iş birliği yaparak başarılı olmak."
+    ],
+    "3": [
+     "Yazma, konuşma, şarkı söyleme, oyunculuk, öğretme, satış, tasarım ve beste.",
+     "Yaratıcı kelime ve fikirlerle ilham vermek; performans alanında ünlü olma şansı."
+    ],
+    "4": [
+     "Sistematik yapı; proje yönetimi, idarecilik ve organizasyon.",
+     "Cerrah, mimar, mühendis, müzisyen, öğretmen; yapı, tasarım ve ritim anlayışı."
+    ],
+    "5": [
+     "Çeşitli yetenek ve beceriler; aynı anda birkaç kariyer sürdürebilme.",
+     "Seyahat edip deneyim kazanmak; geleneksel eğitimde öğretilemeyecek bir bilgeliği aktarmak."
+    ],
+    "6": [
+     "Zor zamanlarda başkalarının ruhunu yükseltme.",
+     "Doktor, hemşire, psikolog; hasta bireylerin veya toplulukların dengesini yeniden sağlamak."
+    ],
+    "7": [
+     "Üstün zekâ; genellikle dahi olarak kabul edilir.",
+     "Bilim, edebiyat veya metafizik; her zaman yeni fikirler yaratmak."
+    ],
+    "8": [
+     "Doğuştan para kazanma yeteneği.",
+     "Bankacılık, borsa, muhasebe ve iş dünyası; karma yasaları bilinci ve adaleti sağlamak."
+    ],
+    "9": [
+     "Nazik, düşünceli, merhametli; edebi veya sanatsal güç.",
+     "Aydınlanmayı elde etmek; insani yardım, öğretmenlik, danışmanlık."
+    ],
+    "11": [
+     "Ruhsal bilgi ve dünyayı dönüştürme vizyonu.",
+     "Okült veya dini meslekler; başkalarını gerçek benliklerine aydınlatmak."
+    ],
+    "22": [
+     "“Usta İnşaatçı”; dünyasal düzlemde manifest etme yeteneği.",
+     "Sosyal, finansal veya dini bir imparatorluk inşa etmek; ideal kavramları hayata geçirmek."
+    ],
+    "33": [
+     "“Usta Öğretici”; şefkat, şifa ve bilgelikle örnek olarak öğretme.",
+     "Öğretmen, danışman, şifacı, ruhsal rehber; koşulsuz sevgi ve hizmetle insanların büyümesine yardım etmek."
+    ]
+   }
+  }
+ },
+ "ana": {
+  "1": {
+   "baslik": "“Ben Yaparım!”",
+   "bolumler": [
+    {
+     "h": "Temel İhtiyaç",
+     "m": [
+      "Bağımsızlık, özgürlük ve kendi yolunu çizmek."
+     ]
+    },
+    {
+     "h": "Ruhsal Arzu",
+     "m": [
+      "Kendi hayatını kendi inançlarına göre yönlendirmek."
+     ]
+    },
+    {
+     "h": "Genel Özellikler",
+     "m": [
+      "Her alanda lider olmak istersin — iş, toplum veya uzmanlık fark etmez.",
+      "Cesur, özgüvenli ve kararlısındır; kendi yargına güvenir, kararlarından kolay kolay dönmezsin.",
+      "Zekân güçlüdür; insanların potansiyellerini sezme yeteneğin vardır.",
+      "Kendine özgü bir tarzın ve duruşun vardır; dikkat çekmekten çekinmezsin.",
+      "Rutinleri sevmez, özgürlüğünü kısıtlayan ortamlarda huzursuz olursun.",
+      "Bağımsız çalışma ortamlarında daha verimli ve yaratıcı olursun."
+     ]
+    },
+    {
+     "h": "Davranış Kalıpları",
+     "m": [
+      "Her şeyi kontrol etmek istersin; “benim evim, benim işim, benim ailem” tarzı tanımlamalar senin için önemlidir.",
+      "Aşkı fazla duygusal değil, yaşam enerjini yükselten bir motivasyon olarak görürsün.",
+      "Ani kararlar verebilir, sık yön değiştirebilirsin.",
+      "Öfken hızlıdır ama aynı hızda da yumuşarsın.",
+      "Ego ve sabırsızlık, farkında olmazsan seni zorluklara sürükleyebilir.",
+      "Takım çalışmasıyla tecrübe kazanman, ruhsal olgunluğunu artırır."
+     ]
+    },
+    {
+     "h": "Yapıcı Potansiyeller",
+     "m": [
+      "Yaratıcılık – Yeni fikirler üretme, öncü olma yeteneği.",
+      "Hırs ve kararlılık – Başarıya ulaşmak için güçlü bir itici gücün vardır.",
+      "Özgünlük – Her zaman farklı ve dikkat çekici olma isteği.",
+      "Pozitif enerji – Olumlu düşünür, çevrene de motivasyon yayarsın.",
+      "Bağımsızlık – Kendi kararlarını verme ve kendi ayakların üzerinde durma gücü.",
+      "İrade gücü – Zorlukları aşma direncin yüksektir.",
+      "Cesaret – Risk almaktan korkmazsın; hedefe doğru ilerlersin.",
+      "Liderlik – İnsanları yönlendirme ve organize etme becerin doğal gelir.",
+      "İlerleme – Yenilikleri ve gelişimi temsil edersin.",
+      "Aktiflik ve kudret – Hayatta durmak bilmeyen bir hareket enerjisi taşır."
+     ]
+    },
+    {
+     "h": "Olumsuz Potansiyeller",
+     "m": [
+      "Tembellik – Hedefini kaybedersen motivasyonun düşebilir.",
+      "Bencillik – Her şeyi kendi merkezinden görmek.",
+      "Taklitçilik – Yaratıcılığını bastırırsan başkalarını kopyalayabilirsin.",
+      "Zayıflık – Eleştiriler karşısında savunmacı veya kırılgan olma.",
+      "Bağımlılık – Aşırı kontrol isteği seni özgürlükten uzaklaştırabilir.",
+      "Yok olma korkusu – Güç kaybı seni korkutur.",
+      "Kendini beğenmişlik – Aşırı gurur seni yalnızlaştırabilir.",
+      "Övünme – Sürekli başarılarını dile getirme eğilimi.",
+      "Değişkenlik – Sık fikir değiştirme, istikrarsızlığa yol açabilir.",
+      "Sabit fikirlilik – Başkalarının fikirlerine kapanma eğilimi."
+     ]
+    },
+    {
+     "h": "Yıkıcı Potansiyeller",
+     "m": [
+      "Zalimlik – Hedefe ulaşmak için başkalarını ezme eğilimi.",
+      "Aşırı bencillik – Empati eksikliği ve tek taraflı kararlar.",
+      "Etik tanımazlık – Kural tanımadan sadece kendi çıkarını gözetme.",
+      "Husumet – Eleştirilere saldırgan tepki verme.",
+      "Kavgacılık – Gereksiz çatışmalar yaratma.",
+      "“Önce ben” tavrı – Her durumda kendine öncelik tanıma."
+     ]
+    },
+    {
+     "h": "Ruhsal Dersin",
+     "m": [
+      "Bağımsızlığını korurken işbirliği bilincini geliştirmek.",
+      "Bireysel başarıdan ortak faydaya geçmek.",
+      "Kendinle övünmek yerine insanlara ilham vermek."
+     ]
+    }
+   ]
+  },
+  "2": {
+   "baslik": "“Birlik ve Uyum”",
+   "bolumler": [
+    {
+     "h": "Temel İhtiyaç",
+     "m": [
+      "Sevgi, huzur, uyum ve duygusal güvenlik."
+     ]
+    },
+    {
+     "h": "Ruhsal Arzu",
+     "m": [
+      "Birlikte olmak, destek vermek ve sevgiyle çevresine katkı sunmak."
+     ]
+    },
+    {
+     "h": "Genel Özellikler",
+     "m": [
+      "Hayatının her alanında huzur ve uyum ararsın.",
+      "Konfor, estetik ve güvenlik senin için önemlidir.",
+      "Sevgiye, topluluğa ve yakın ilişkilere büyük ihtiyaç duyarsın.",
+      "Nazik, zarif ve düşünceli bir kişiliğe sahipsin; insanlara zarar vermekten kaçınırsın.",
+      "Son derece hassas, sezgisel ve duygusalsın; başkalarının duygularını kolayca hissedersin.",
+      "Müzik ve ritim senin doğuştan gelen ifade alanındır; kulağın ince zevklere açıktır.",
+      "Kolay aşık olursun, romantik ve şefkatli bir kalbin vardır."
+     ]
+    },
+    {
+     "h": "Davranış Kalıpları ve Eğilimler",
+     "m": [
+      "Arabulucu bir ruhun var; çatışmaları yumuşatarak insanlar arasında barış kurarsın.",
+      "Kendini savunmaktan çekinebilir, huzuru korumak için geri adım atabilirsin.",
+      "Diplomatik ve nazik yaklaşımlarınla çevrendekileri etkilersin.",
+      "Cesaret ve netlik geliştirmek, ruhsal büyümen için önemlidir.",
+      "Güç savaşlarından hoşlanmaz, sessiz ikna yöntemlerini tercih edersin.",
+      "Sır saklama konusunda doğalsın ama bazen bu, duygularını bastırmana neden olabilir.",
+      "Belirsizlik ve kararsızlık seni zorlayabilir; bazen “hayır” diyemezsin.",
+      "Basit mutluluklarla yetinebilir, küçük güzelliklerde huzur bulabilirsin."
+     ]
+    },
+    {
+     "h": "Yapıcı Potansiyeller",
+     "m": [
+      "Sevgi ve şefkat",
+      "Dostluk ve anlayış",
+      "Hizmet bilinci",
+      "Müzik ve ritim yeteneği",
+      "Kibarlık ve zarafet",
+      "Açık fikirlilik ve hoşgörü",
+      "Uyum ve denge",
+      "Başkalarına değer verme",
+      "Diplomasi ve sabır",
+      "Titizlik ve estetik duyarlılık"
+     ]
+    },
+    {
+     "h": "Olumsuz Potansiyeller",
+     "m": [
+      "Kararsızlık – Sürekli başkalarını düşünmek, kendi yönünü kaybetmeye yol açabilir.",
+      "Tatminsizlik – Huzuru dış dünyada arama.",
+      "Duygusuzluk maskesi – Kırılganlığını gizlemek için mesafe koyma eğilimi.",
+      "Yapışkanlık ve bağımlılık – İlişkilerde fazla teslimiyet.",
+      "Utangaçlık – Cesaretle kendini ifade etmekte zorlanma.",
+      "Gevşeklik ve dikkatsizlik – Sınırlarını koruyamama.",
+      "Aşırı duygusallık – Duygusal dalgalanmalara kapılma.",
+      "Cesaretsizlik – Kendi gücünü ifade etmekten çekinme.",
+      "Kendini küçümseme – Değerini başkalarının onayına bağlama."
+     ]
+    },
+    {
+     "h": "Yıkıcı Potansiyeller",
+     "m": [
+      "İkiyüzlülük – Gerçek hisleri bastırıp uyum adına rol yapma.",
+      "Hasta ruhluluk – Aşırı duygusal iniş çıkışlar, melankoli.",
+      "Pasiflik – Kendi hayatının kontrolünü başkalarına bırakma.",
+      "Kabalık veya cadalozluk – Bastırılmış duyguların öfkeye dönüşmesi.",
+      "Yalancılık veya manipülasyon – Barışı koruma bahanesiyle gerçeği çarpıtma.",
+      "Kötümserlik – Her şeyin kötü gideceğine inanma hali."
+     ]
+    },
+    {
+     "h": "Ruhsal Dersin",
+     "m": [
+      "Uyum uğruna kendini silmemeyi öğrenmek.",
+      "Şefkati kendine de yöneltmek.",
+      "Gerçek huzurun, kendini ifade edebilme cesaretiyle geldiğini fark etmek."
+     ]
+    }
+   ]
+  },
+  "3": {
+   "baslik": "“Neşe, İlham ve Yaratıcılık”",
+   "bolumler": [
+    {
+     "h": "Temel İhtiyaç",
+     "m": [
+      "Kendini ifade etmek, sevilmek, neşe yaymak."
+     ]
+    },
+    {
+     "h": "Ruhsal Arzu",
+     "m": [
+      "Hayatı bir sahneye dönüştürmek ve sevgiyle insanlara ışık olmak."
+     ]
+    },
+    {
+     "h": "Genel Özellikler",
+     "m": [
+      "Doğuştan neşeli, esprili ve cana yakın bir yapın var.",
+      "Hayatı oyun gibi görür, her durumda keyifli yanları bulursun.",
+      "İletişim yeteneğin güçlüdür; yazı, konuşma, şarkı, oyunculuk veya mizah yoluyla kendini kolayca ifade edersin.",
+      "Yaratıcılığın ve hayal gücün sınırsızdır; ancak bu enerjiyi yönlendirmek için disipline ihtiyacın vardır.",
+      "İnsanlar seni pozitif enerjin, ilham verici tavrın ve içtenliğinle sever.",
+      "Çocuk ruhu sende daima canlıdır; çocuklar, hayvanlar ve sanatla kolay bağ kurarsın."
+     ]
+    },
+    {
+     "h": "Davranış Kalıpları ve Eğilimler",
+     "m": [
+      "Hayal kurma senin doğal halindir, ama bu bazen dağınık bir enerjiye dönüşebilir.",
+      "İlhamın çok, ama hedefe odaklanmadığında başladığın işleri yarım bırakabilirsin.",
+      "Duygularını bastırdığında, yüzeysel neşe arkasında içsel boşluk hissedebilirsin.",
+      "Disiplin ve süreklilik bu yaşamda ustalaşman gereken alanlardır.",
+      "Gerçek duygularını ifade etmekte zorlandığında konuşarak kaçış eğilimi gösterebilirsin.",
+      "Flörtöz, neşeli ve sosyal doğan bazen bağlanma korkusuyla yüzeyde kalabilir.",
+      "Sanat, müzik, yazı veya sahne senin için sadece bir meslek değil, ruhsal şifa alanıdır.",
+      "Olumsuzluklarla karşılaştığında bile mizah senin koruma zırhındır."
+     ]
+    },
+    {
+     "h": "Yapıcı Potansiyeller",
+     "m": [
+      "Artistik İfade – Sanat, müzik, sahne, yazı gibi alanlarda doğuştan yeteneklidir.",
+      "Hayal Gücü – Sınır tanımayan bir düş gücün vardır; dünyayı renklendirirsin.",
+      "Yaşama Sevinci – Her durumda pozitif yanları görebilirsin.",
+      "İyilik ve Samimiyet – İçtenliğin ve sıcak kalbinle insanları rahatlatırsın.",
+      "Kaygısız İyimserlik – Zor zamanlarda bile gülümsemeyi sürdürebilirsin.",
+      "El Becerisi – Estetik, zanaat veya el emeği gerektiren alanlarda doğalsın.",
+      "İlham ve Yaratıcılık – İnsanlara moral, umut ve enerji verebilirsin.",
+      "Coşku ve Neşe – Hayata büyük bir enerjiyle sarılır, etrafına ışık saçarsın."
+     ]
+    },
+    {
+     "h": "Olumsuz Potansiyeller",
+     "m": [
+      "Ayran Gönüllülük – Çabuk heyecanlanır, çabuk sıkılabilirsin.",
+      "Yüzeysellik – Derin konulardan kaçma eğilimin olabilir.",
+      "Kaygı ve dağınıklık – Duygusal iniş çıkışlar seni odak kaybına sürükleyebilir.",
+      "Abartı ve dramatiklik – Küçük olayları büyütme veya dikkat çekme eğilimi.",
+      "Dedikodu veya mırıldanma – Gerçek duygular yerine yüzeysel konuşmalara kaçabilirsin.",
+      "Kibir – “Ben merkezli” bir tavır bazen ilişkilerde mesafe yaratabilir.",
+      "Züppelik ve boş gurur – Dış görünüşe veya onaya fazla önem verebilirsin.",
+      "Önem vermeme – Disiplin eksikliği hedeflerini yarım bırakmana yol açabilir."
+     ]
+    },
+    {
+     "h": "Yıkıcı Potansiyeller",
+     "m": [
+      "Kıskançlık – Başkalarının başarısı karşısında içsel rekabet duygusu.",
+      "İki Yüzlülük – Uyum sağlamak için rol yapmak veya duygularını gizlemek.",
+      "Savurganlık – Enerji, para veya zamanını aşırı harcamak.",
+      "Aşırı İnat – Eleştirileri reddetme ve ısrarla kendi yolunda gitme.",
+      "Hoşgörüsüzlük – Fikir farklılıklarına tahammül edememe.",
+      "Aşırı kontrol veya disiplin takıntısı – Sanatı ve özgürlüğü baskılayabilir."
+     ]
+    },
+    {
+     "h": "Ruhsal Dersin",
+     "m": [
+      "Neşeyi maskeden değil, içsel bütünlükten üretmek.",
+      "Yaratıcılığını disiplinle buluşturmak.",
+      "Hayatı hafife almadan, hafiflikle yaşamak."
+     ]
+    }
+   ]
+  },
+  "4": {
+   "baslik": "“Düzen, Disiplin ve Güven”",
+   "bolumler": [
+    {
+     "h": "Temel İhtiyaç",
+     "m": [
+      "İstikrar, güvenlik, düzen ve yapı kurmak."
+     ]
+    },
+    {
+     "h": "Ruhsal Arzu",
+     "m": [
+      "Sağlam temeller üzerine bir yaşam inşa etmek, emekle kalıcı değer yaratmak."
+     ]
+    },
+    {
+     "h": "Genel Özellikler",
+     "m": [
+      "Hayatta düzeni, sistemi ve güvenliği en önemli değerler olarak görürsün.",
+      "Ani değişimlerden hoşlanmaz, planlı ve organize bir yaşamı tercih edersin.",
+      "Zihnin son derece analitik ve sistematik çalışır; mantıklı düşünür, detayları titizlikle incelersin.",
+      "Disiplin, sabır ve sorumluluk senin doğuştan gelen niteliklerindir.",
+      "İşine ve görevlerine bağlılığın, çevrendeki insanlara güven verir; “güvenilir insan” imajın güçlüdür.",
+      "Aile, iş ve toplum içinde dayanak noktası olmayı istersin; insanlar senden istikrar bekler."
+     ]
+    },
+    {
+     "h": "Davranış Kalıpları ve Eğilimler",
+     "m": [
+      "Hayatta rutin, kural ve sistem sana huzur verir; kaos seni rahatsız eder.",
+      "Aile bağları, köklerin ve aidiyet duygun senin için çok değerlidir.",
+      "Düzeni koruma arzun, bazen çevrendekiler tarafından katılık veya kontrolcülük olarak algılanabilir.",
+      "Geleneksel değerlere saygılısın, ancak bazen yeniliklere direnme eğilimin olabilir.",
+      "Çalışkan ve üretken bir ruhsun; işkolik eğilimin olabilir.",
+      "Sadakat, güvenilirlik ve ahlak senin içsel pusulandır.",
+      "Sevgiyi göstermekte soğukkanlı olabilirsin; duygularını ciddiyetinin ardına gizlersin."
+     ]
+    },
+    {
+     "h": "Yapıcı Potansiyeller",
+     "m": [
+      "Pratiklik – Gerçekçi, uygulanabilir çözümler bulma yeteneği.",
+      "Uyum Sağlama – Zorluklar karşısında dengeyi koruyarak uyum geliştirmek.",
+      "Hizmet Bilinci – Çevrene fayda sağlamak ve görevini sadakatle yerine getirmek.",
+      "Kendini Adama – Sevdiklerin ve görevlerin uğruna özveriyle çalışmak.",
+      "Sabır ve Dayanıklılık – Uzun vadeli hedeflerde sebatkâr davranmak.",
+      "Vatanseverlik ve Sorumluluk – Topluma, aileye ve değerlere derin bağlılık.",
+      "Kesinlik ve Tutarlılık – Kararlılık ve güvenilirlik ile örnek olmak.",
+      "Olgunluk ve Güvenilirlik – Duygusal ve zihinsel olgunlukla istikrar yaratmak.",
+      "Organizasyon Yeteneği – Sistem kurmak, süreçleri düzenlemek ve verimlilik yaratmak.",
+      "Sadakat ve Değer Bilinci – İlişkilerde ve işte güvene dayalı bağlar kurmak."
+     ]
+    },
+    {
+     "h": "Olumsuz Potansiyeller",
+     "m": [
+      "Kaba Sabırlılık – Esnekliğini yitirip katı bir disipline saplanma.",
+      "Eli Sıkılık – Maddi veya duygusal anlamda paylaşımda cimrilik.",
+      "Dar Görüşlülük – Farklı bakış açılarına kapalı kalma.",
+      "Dogmacılık – Geleneklere körü körüne bağlanma.",
+      "Sabit Fikirlilik – “Doğru” bildiğinden şaşmama eğilimi.",
+      "Terslik ve Sertlik – Katı tutumlarınla çevrendekileri uzaklaştırma.",
+      "Kendini Tekrarlama – Yenilenmeye direnç ve rutine takılı kalma.",
+      "Sıkıcılık veya soğukluk – Duygusal ifade eksikliğinin ilişkileri monotonlaştırması.",
+      "Küçük Şeylere Takılma – Detaylarda boğulma, büyük resmi kaçırma.",
+      "Kısıtlama – Hem kendini hem çevreni gereksizce sınırlama."
+     ]
+    },
+    {
+     "h": "Yıkıcı Potansiyeller",
+     "m": [
+      "Kabalık ve Sertlik – Duyarsız veya buyurgan tavırlar sergileme.",
+      "Hayvanilik ve Nefret – Bastırılmış öfkenin yıkıcı davranışlara dönüşmesi.",
+      "Şiddet veya Kontrol Takıntısı – Düzeni koruma bahanesiyle baskıcı tutumlar.",
+      "İnatçılık – Gerçekleri görmezden gelip direnç gösterme.",
+      "Vicdansızlık – Fazla kuralcı olup duygusal empatiyi yitirme."
+     ]
+    },
+    {
+     "h": "Ruhsal Dersin",
+     "m": [
+      "Düzen kurarken özgürlüğü de kabul etmeyi öğrenmek.",
+      "Disiplinini sevgiyle yumuşatmak.",
+      "Güvenli sınırların içinde esneklik ve sıcaklık geliştirmek."
+     ]
+    }
+   ]
+  },
+  "5": {
+   "baslik": "“Özgürlük, Değişim ve Macera”",
+   "bolumler": [
+    {
+     "h": "Temel İhtiyaç",
+     "m": [
+      "Özgürlük, yenilik, keşif ve sınırsız deneyim."
+     ]
+    },
+    {
+     "h": "Ruhsal Arzu",
+     "m": [
+      "Hayatı tüm renkleriyle yaşamak, sürekli dönüşmek ve deneyimle öğrenmek."
+     ]
+    },
+    {
+     "h": "Genel Özellikler",
+     "m": [
+      "Hayatında özgürlük olmazsa mutlu olamazsın.",
+      "İletişim, seyahat, sanat ve keşif temaları senin doğal alanındır.",
+      "Değişim, yenilik, macera ve hareket senin yaşam yakıtındır.",
+      "Özgün düşünür, başkalarının kalıplarına sığmazsın.",
+      "Yeni yerler, yeni insanlar, yeni fikirler seni heyecanlandırır; monotonluk seni tüketir.",
+      "Esnek, adapte olabilen ve kriz anlarında bile soğukkanlı davranabilen bir yapın vardır.",
+      "Son derece meraklı, zeki ve gözlemci bir zihne sahipsin; kelimelerle ustaca oynarsın.",
+      "Hayatta “düşsen bile ayaklarının üstüne düşmeyi” başarırsın."
+     ]
+    },
+    {
+     "h": "Davranış Kalıpları ve Eğilimler",
+     "m": [
+      "Yeni fırsatlar seni heyecanlandırır, ama çabuk sıkılabilirsin.",
+      "Duygusal ilişkilerde bağlanma korkusu yaşar, derinlikten çok tutkuyu ararsın.",
+      "Birden fazla işe veya ilişkiye aynı anda ilgi duyabilirsin.",
+      "Hayatta sürekli hareket ve değişim ararsın; sabır senin en büyük sınavındır.",
+      "Deneyim odaklısın; öğrenmen teoriden değil, yaşamaktan gelir.",
+      "Zevk ve heyecan peşinde koşarken aşırıya kaçma eğilimin olabilir (alışkanlıklar, eğlenceler vb.).",
+      "Aşırı özgürlük arzusu, bazen sorumluluklardan kaçışa dönüşebilir.",
+      "Farklı kültürlere, dillere, felsefelere ve sanat biçimlerine açık bir ruhsallığa sahipsin."
+     ]
+    },
+    {
+     "h": "Yapıcı Potansiyeller",
+     "m": [
+      "Özgürlük ve Bağımsızlık – Kendi yolunu seçme ve hayatı özgün yaşama arzusu.",
+      "Sosyallik ve İletişim Gücü – İnsanlarla bağ kurmada doğal bir yeteneğin vardır.",
+      "Gelişim ve Deneyim – Yaşayarak öğrenir, her hatadan büyüme çıkarırsın.",
+      "Macera Ruhu – Risk alır, yeniyi denemekten korkmazsın.",
+      "Beceriklilik – Farklı durumlara kolayca uyum sağlar, çözümler üretirsin.",
+      "Anlayış ve Uyum – Farklı düşünceleri ve yaşam tarzlarını kolayca kabul edebilirsin.",
+      "Zihinsel Merak – Her şeyi sorgular, sürekli bilgi ve tecrübe toplarsın.",
+      "Hayat Tecrübesi – Zengin bir yaşam birikimin olur; hikâyelerin öğreticidir.",
+      "Çeşitlilik ve Esneklik – Değişimle beslenir, farklı koşullarda parlayabilirsin.",
+      "Enerji ve Aksiyon – Hızlı düşünür, hızlı harekete geçersin; durağanlıktan hoşlanmazsın."
+     ]
+    },
+    {
+     "h": "Olumsuz Potansiyeller",
+     "m": [
+      "Eleştiriye Tahammülsüzlük – Sınırlanmaya veya yönlendirilmeye karşı direnç.",
+      "Düşüncesizlik – Başkalarının duygularını hesaba katmadan davranma.",
+      "Sorumsuzluk – Başladığın işleri bitirmeden bırakma eğilimi.",
+      "Sansasyon Arayışı – Heyecan uğruna abartılı riskler almak.",
+      "Dikkatsizlik – Hızlı kararlar yüzünden fırsatları kaçırma.",
+      "Zevksizlik ve Maymun İştahlılık – Sürekli yenilik ararken derinliği kaybetmek.",
+      "Tutarsızlık – Sözlerini tutmama veya çabuk fikir değiştirme.",
+      "Can Sıkıntısı – Rutin veya durağan ortamda huzursuzluk hissetmek.",
+      "Aşırı Eleştiri ve Şikâyet – Doyumsuzluk enerjisinden kaynaklı negatif konuşmalar."
+     ]
+    },
+    {
+     "h": "Yıkıcı Potansiyeller",
+     "m": [
+      "Çapkınlık ve Duygusal Dengesizlik – Bağlanma korkusu ve yüzeysel ilişkiler.",
+      "Aşırı Şehvet ve Zevk Düşkünlüğü – Duygusal boşluğu fiziksel hazlarla doldurmaya çalışma.",
+      "Bağımlılıklar – Alkol, madde, aşırı eğlence veya macera bağımlılığı.",
+      "Özgürlüğün Sınırlandırılması Korkusu – Her otoriteyi tehdit olarak görme.",
+      "Kaçış Eğilimi – Sorumluluklar karşısında özgürlüğe sığınma."
+     ]
+    },
+    {
+     "h": "Ruhsal Dersin",
+     "m": [
+      "Gerçek özgürlüğün, sorumlulukla dengelendiğinde sürdürülebilir olduğunu öğrenmek.",
+      "Deneyimlerini bilgeliğe dönüştürmek.",
+      "Özgürlüğü kaçış değil, yaratım alanı olarak kullanmak."
+     ]
+    }
+   ]
+  },
+  "6": {
+   "baslik": "“Sevgi, Sorumluluk ve Uyum”",
+   "bolumler": [
+    {
+     "h": "Temel İhtiyaç",
+     "m": [
+      "Sevmek, sevilmek, korumak ve güvenli bir yuva kurmak."
+     ]
+    },
+    {
+     "h": "Ruhsal Arzu",
+     "m": [
+      "İnsanlara sevgiyle hizmet etmek, denge ve adalet içinde bir yaşam inşa etmek."
+     ]
+    },
+    {
+     "h": "Genel Özellikler",
+     "m": [
+      "Kalbinde derin bir sevgi ve aidiyet duygusu taşır; sevdiklerini korumak senin için bir görevdir.",
+      "Sadık, sabırlı ve empatik bir yapın vardır; insanları anlamakta çok ustasın.",
+      "Evcimen, sıcak, güven veren bir enerjin vardır; insanlar seni huzur kaynağı olarak görür.",
+      "Güzelliği, sanatı, müziği ve estetiği derinden takdir edersin; çevrende uyumlu bir atmosfer yaratmak istersin.",
+      "Aile, dostluk ve toplumsal sorumluluk senin için mutluluğun temelidir.",
+      "Doğal bir öğretmen, şifacı ve danışman potansiyeline sahipsin; insanlar içgüdüsel olarak sana güven duyar.",
+      "Başkalarına yardım etme arzun öylesine güçlüdür ki, bazen kendi ihtiyaçlarını geri plana atarsın."
+     ]
+    },
+    {
+     "h": "Davranış Kalıpları ve Eğilimler",
+     "m": [
+      "Yardım etme arzun, bazen başkalarının yaşamına aşırı müdahaleye dönüşebilir.",
+      "Mükemmeliyetçilik ve “her şeyi düzeltme” arzusu seni gereğinden fazla yük aldırabilir.",
+      "Koruma içgüdün güçlüdür; sevdiklerini fazla sararak onların gelişimini kısıtlayabilirsin.",
+      "İlişkilerde sadakat senin için temeldir, ama karşılık bulmadığında kırgınlık derinleşebilir.",
+      "Adalet duygun gelişmiştir; haksızlığa tahammül edemezsin, düzeni kurmak istersin.",
+      "Kontrol etme eğilimin, sevgi dilinin önüne geçmemelidir; bazen bırakmak da şifadır.",
+      "“Bununla ilgili bir yasa olmalı” bakışıyla dünyayı düzenleme isteğin vardır.",
+      "Duygusal derinliğin yüksek, ama aşırı empati seni duygusal olarak yorabilir."
+     ]
+    },
+    {
+     "h": "Yapıcı Potansiyeller",
+     "m": [
+      "Aşk ve Şefkat – İnsanları sevme ve sevgiyle dönüştürme gücü.",
+      "Uyum ve Denge – Kaos ortamında bile huzur yaratma yeteneği.",
+      "Yuva Kurma – Güvenli, sıcak ve destekleyici alanlar inşa etme arzusu.",
+      "Sorumluluk Bilinci – Hem kişisel hem toplumsal görevlerini titizlikle yerine getirme.",
+      "Düzen ve İstikrar – Planlı, sistemli, güven veren bir yapı kurma becerisi.",
+      "Anlayış ve Sempati – Başkalarının duygularını sezme, onları yargılamadan kabullenme.",
+      "Korumacılık ve Himaye – Sevdiklerini güvence altına alma içgüdüsü.",
+      "Çözüm Sunma Yeteneği – Empatiyle hareket edip pratik çözümler üretebilme.",
+      "Vicdan ve Adalet – Her durumda doğruyu arama, adaletli davranma eğilimi.",
+      "Sanat ve Estetik Zevk – Güzelliği, müziği ve dengeyi yaşamına dahil etme yeteneği."
+     ]
+    },
+    {
+     "h": "Olumsuz Potansiyeller",
+     "m": [
+      "Kuruntu ve Kaygı – Sürekli endişe ederek huzuru kaçırma.",
+      "Gurur ve Resmiyet – Yumuşak enerjini ciddiyetinle perdeleme.",
+      "Kontrolcülük – Başkalarının hayatlarını yönetmeye çalışma.",
+      "Aşırı Sorumluluk Alma – Herkesin yükünü üstlenme alışkanlığı.",
+      "Mükemmeliyetçilik – Hem kendine hem çevrene aşırı beklentiyle yaklaşma.",
+      "Duygusal Yorgunluk – Empati fazlasından kaynaklı tükenmişlik.",
+      "Yanlış Yönlenmiş Şefkat – Yardım ederken sınırlarını aşma.",
+      "Kendini Beğenmişlik veya Fazla Özveri – Ya aşırı verme ya da övgü bekleme dengesizliği.",
+      "Despotluk – Aile içinde “ben bilirim” tavrına kayma eğilimi.",
+      "İstek Dışı Yardım – “Hayır” diyemediğin için kendi sınırlarını ihlal etme."
+     ]
+    },
+    {
+     "h": "Yıkıcı Potansiyeller",
+     "m": [
+      "Hor Görme – Yardım etmediğin zamanlarda insanlara küçümseyici yaklaşım.",
+      "Ego ve Kıskançlık – “Ben haklıyım” inancının ilişkileri zedelemesi.",
+      "Kölelik veya Aşırı Fedakârlık – Kendini tamamen başkalarına adama eğilimi.",
+      "Özgüven Eksikliği – Kendi değerini yalnızca başkalarına yardım üzerinden tanımlama.",
+      "Şuursuzluk ve İdrak Eksikliği – Sevgiyi kontrol, merhameti bağımlılık haline getirme."
+     ]
+    },
+    {
+     "h": "Ruhsal Dersin",
+     "m": [
+      "Sevgiyi sınır koyarak vermeyi öğrenmek.",
+      "Korumak ile kontrol etmek arasındaki farkı ayırt etmek.",
+      "Duygusal yüklerden arınıp bilinçli sevgiye geçmek.",
+      "Hizmetin gerçek biçiminin, özgürleştirmek olduğunu fark etmek."
+     ]
+    }
+   ]
+  },
+  "7": {
+   "baslik": "“Bilgelik, Derinlik ve İçsel Sessizlik”",
+   "bolumler": [
+    {
+     "h": "Temel İhtiyaç",
+     "m": [
+      "Gerçeği bulmak, anlamı keşfetmek ve içsel huzuru yakalamak."
+     ]
+    },
+    {
+     "h": "Ruhsal Arzu",
+     "m": [
+      "Hayatın gizemlerini çözmek, bilgeliği derin bir anlayışla yaşamak ve iç dünyada bütünlük kurmak."
+     ]
+    },
+    {
+     "h": "Genel Özellikler",
+     "m": [
+      "Hayatın yüzeysel yönleri seni tatmin etmez; derinlik ve anlam ararsın.",
+      "İçe dönük, sezgisel ve düşünceli bir yapın vardır; yalnızlık senin için besleyicidir.",
+      "Bilgi, analiz ve gözlem senin doğuştan gelen yeteneklerindir.",
+      "Mistik, felsefi veya bilimsel alanlarda doğal bir çekimin vardır.",
+      "Zihinsel ve ruhsal araştırmalar, senin için hem keyif hem de ihtiyaçtır.",
+      "Duygularını açıkça ifade etmekte zorlanabilir, hislerini genellikle derinlerde yaşarsın.",
+      "Her şeyi sorgular, neden–sonuç ilişkisini anlamak istersin.",
+      "Yalnızlıkla barıştığında gerçek bilgelik kapısı senin için açılır."
+     ]
+    },
+    {
+     "h": "Davranış Kalıpları ve Eğilimler",
+     "m": [
+      "Sessizlik, doğa, sanat, antika ve nostalji sana huzur verir.",
+      "Fazla analiz etmek, duygularını bastırmana neden olabilir.",
+      "Yalnız kalmak senin için bir kaçış değil, yeniden merkezlenme yoludur.",
+      "Mükemmellik arayışın bazen ilerlemeyi geciktirir.",
+      "İnsan ilişkilerinde mesafeli, seçici ve ketum davranabilirsin.",
+      "Sakin, derin ve sade yaşam biçimlerini tercih edersin.",
+      "Duygusal karmaşalar seni rahatsız eder; mantığa sığınarak korunursun.",
+      "Toplumda öne çıkmaktan hoşlanmaz, gözlemci bir bilge rolünü benimsemeyi seversin."
+     ]
+    },
+    {
+     "h": "Yapıcı Potansiyeller",
+     "m": [
+      "Zihinsel Analiz – Karmaşık konuları çözme ve sistematik düşünme yeteneği.",
+      "Erdem ve Saflık – Dürüstlük, sadelik ve vicdanla hareket etme eğilimi.",
+      "Teknik Gözlem – Gerçeği detaylarda bulma; bilimsel veya araştırmacı bakış açısı.",
+      "Teorik Derinlik – Felsefi, bilimsel veya metafizik kavramları kavrama yeteneği.",
+      "Huzur ve Sessizlik – İçsel sükûneti koruma ve çevrene yansıtma gücü.",
+      "Stoacılık – Zorluklar karşısında olgun ve sabırlı bir duruş sergileme.",
+      "Ruhsallık – İlahi düzeni kavrama ve sezgisel anlayış geliştirme.",
+      "Maneviyata Düşkünlük – İçsel rehberlikle ilerleme, sezgiyle yön bulma.",
+      "İnanç ve Güven – Hayatın görünmeyen yasalarına teslim olabilme.",
+      "Kökenleri Sorgulama – Her şeyin nedenini, kaynağını ve özünü anlama isteği."
+     ]
+    },
+    {
+     "h": "Olumsuz Potansiyeller",
+     "m": [
+      "Melankoli – Duygulara fazla gömülmek ve içsel yalnızlığa saplanmak.",
+      "Hor Görme – Basit veya duygusal insanları küçümseme eğilimi.",
+      "Aşırı Eleştiri – Hem kendine hem başkalarına karşı yargılayıcı olmak.",
+      "Sebatsızlık – Mükemmeliyet arayışı nedeniyle hiçbir şeyi tamamlayamama.",
+      "Sert Zihinsellik – Kalbin yumuşaklığını reddederek fazla mantıkla yaşamak.",
+      "Sinirlilik – Duygusal bastırmanın sonucu olarak öfke patlamaları.",
+      "Şüphecilik – Güvene dayalı ilişkiler kuramamak.",
+      "Suçluluk Kompleksi – Fazla içe dönüklük nedeniyle kendini sorgulama veya cezalandırma.",
+      "Soğukluk ve Mesafe – İnsanlara fazla uzak durmak, duvarlar örmek.",
+      "Karmaşık Fikirler – Zihni aşırı meşgul edip gerçek bağlantıyı kaçırma."
+     ]
+    },
+    {
+     "h": "Yıkıcı Potansiyeller",
+     "m": [
+      "İnançsızlık – Manevi bağlarını koparmak, yalnızlığa düşmek.",
+      "Çalkantı ve Ruhsal Kriz – Hayata güvenini kaybedip karanlık düşüncelere saplanmak.",
+      "Kurnazlık ve Hilekârlık – Zekâyı manipülasyon veya çıkar aracı olarak kullanmak.",
+      "Kötülük ve Vicdansızlık – Mantığı duygudan ayırarak kalpsizleşmek.",
+      "Bağımlılıklar – Alkol, yalnızlık veya melankoliye sığınmak.",
+      "Arabesk Ruh Halleri – Derinlik yerine dramatik yalnızlık arayışı."
+     ]
+    },
+    {
+     "h": "Ruhsal Dersin",
+     "m": [
+      "Yalnız kalmayı öğren ama yalnızlaşma.",
+      "Bilgiyi kalp yoluyla bilgeliğe dönüştürmeyi öğren.",
+      "İnce analizlerin ardında şefkati ve empatiyi kaybetme.",
+      "Gerçek güç, sessiz bilgeliğin içinde sevgiyle birleştiğinde doğar."
+     ]
+    }
+   ]
+  },
+  "8": {
+   "baslik": "“Güç, Başarı ve Ustalık”",
+   "bolumler": [
+    {
+     "h": "Temel İhtiyaç",
+     "m": [
+      "Başarmak, üretmek ve dünyada kalıcı bir etki bırakmak."
+     ]
+    },
+    {
+     "h": "Ruhsal Arzu",
+     "m": [
+      "Maddi ve manevi gücü dengeleyerek, adaletli ve vizyoner bir lider olmak."
+     ]
+    },
+    {
+     "h": "Genel Özellikler",
+     "m": [
+      "Hayatta başarı, güç ve maddi güvenlik senin için temel ihtiyaçlardır.",
+      "Zorluklar seni korkutmaz; aksine rekabet ve mücadele seni keskinleştirir.",
+      "Doğuştan vizyoner ve stratejik bir bakış açısına sahipsin; büyük düşünürsün.",
+      "Liderlik, kararlılık ve dayanıklılık senin içsel motorundur.",
+      "Organizasyon, planlama ve yönetim senin güçlü yanlarındandır.",
+      "Doğal olarak otorite figürü olursun; insanlar senden yön ve güç alır.",
+      "Büyük projeler, yüksek hedefler ve somut başarılar seni motive eder.",
+      "Başarıya giden yolda hem maddi hem manevi dengeyi koruman gerekir."
+     ]
+    },
+    {
+     "h": "Davranış Kalıpları ve Eğilimler",
+     "m": [
+      "Hayat senin için bir oyun sahası değil, bir inşa alanıdır.",
+      "Parayı, başarıyı ve statüyü arzulasan da, içsel olarak bunları “etki yaratmak” için istersin.",
+      "Sonuç odaklı çalışırsın; hedeflerini net koyar, azimle ilerlersin.",
+      "İş dünyasında doğalsın; risk yönetimi ve stratejik vizyon senin alanındır.",
+      "Ayrıntılar seni sıkabilir; bu nedenle genellikle büyük resmi görmeyi tercih edersin.",
+      "Boş kaldığında huzursuz hissedersin; üretmek senin nefesindir.",
+      "Güçlü yöneticilik yeteneğin vardır, ama bazen otoriten sert algılanabilir.",
+      "Cesaretin, korkularını yenebilme gücüne dönüşürse seni büyük başarılara taşır."
+     ]
+    },
+    {
+     "h": "Yapıcı Potansiyeller",
+     "m": [
+      "Güç ve Otorite – Yönetme, yön verme ve etkili kararlar alma yeteneği.",
+      "Kendine Güven – Otoriteni sorumluluk bilinciyle birleştirerek güven yayma.",
+      "Başarı ve Zafer – Hedeflerine ulaşma kararlılığı, zorluklara karşı direniş gücü.",
+      "Otokontrol – Gücünü etik ve bilinçli şekilde kullanabilme becerisi.",
+      "Maddi Bilgelik – Parayı, enerjiyi ve kaynakları doğru yönetme becerisi.",
+      "Büyük Resmi Görme – Stratejik düşünceyle uzun vadeli hedefler belirleme.",
+      "Organizasyon ve Liderlik – İnsanları bir vizyon etrafında toplama kabiliyeti.",
+      "Adalet ve Hoşgörü – Gücü başkalarının yararına yönlendirme eğilimi.",
+      "Pratik Zeka – Gerçekçi düşünme, uygulanabilir çözümler bulma.",
+      "Yaratıcı Vizyon – Maddi planları manevi değerlere entegre etme potansiyeli."
+     ]
+    },
+    {
+     "h": "Olumsuz Potansiyeller",
+     "m": [
+      "Zorlama ve Sertlik – Otoriteni baskıya dönüştürme eğilimi.",
+      "Güç Tutkusu – Kontrol etme arzusunun ilişkileri zedelemesi.",
+      "Materyalizm – Parayı amaç haline getirme riski.",
+      "Dikkatsizlik – Detayları atlama, küçük ama önemli noktaları gözden kaçırma.",
+      "Aşırı Hırs – Başarı için duyguları bastırma ve tükenmişlik yaşama.",
+      "Tanınma Arzusu – Sürekli takdir veya onay arayışı.",
+      "Hoşgörüsüzlük – Farklı görüşlere kapalı kalma.",
+      "Başarısızlık Korkusu – Kaybetme korkusunun içsel gerginlik yaratması.",
+      "Sabırsızlık – Hemen sonuç alma isteği, sürece sabırsızlık.",
+      "Enerji Dağınıklığı – Aşırı yüklenme ve tükenmişlik riski."
+     ]
+    },
+    {
+     "h": "Yıkıcı Potansiyeller",
+     "m": [
+      "Zulüm ve Baskıcılık – Gücü kişisel çıkar için kullanmak.",
+      "Sömürü – İnsanları veya kaynakları kontrol aracı haline getirmek.",
+      "İntikam ve Hırs – Öfkeyi güçle birleştirip zarar verici hale getirmek.",
+      "Vicdansızlık – Empatiyi kaybedip yalnızca sonuç odaklı olmak.",
+      "Zorbalık ve Adaletsizlik – Otoriteyi yanlış yönde kullanma."
+     ]
+    },
+    {
+     "h": "Ruhsal Dersin",
+     "m": [
+      "Gücü sevgiyle birleştirmeyi öğrenmek.",
+      "Maddi başarıyla birlikte manevi adaleti yaşama geçirmek.",
+      "Kontrol etmeden yönetmeyi, dayatmadan ilham vermeyi öğrenmek.",
+      "Gerçek liderliğin, adalet ve sorumluluk bilincinden doğduğunu hatırlamak."
+     ]
+    }
+   ]
+  },
+  "9": {
+   "baslik": "“Evrensel Sevgi, Bilgelik ve Hizmet”",
+   "bolumler": [
+    {
+     "h": "Temel İhtiyaç",
+     "m": [
+      "İnsanlığa hizmet etmek, sevgiyle dönüştürmek ve kalıcı bir etki bırakmak."
+     ]
+    },
+    {
+     "h": "Ruhsal Arzu",
+     "m": [
+      "Yüksek ideallerle yaşamak, başkalarına ilham olmak ve evrensel bilinci yaymak."
+     ]
+    },
+    {
+     "h": "Genel Özellikler",
+     "m": [
+      "Ruhunun derininde, dünyaya fayda sağlama arzusu vardır.",
+      "Evrensel düşünürsün: ırk, din, sınıf veya kültür farkı gözetmezsin.",
+      "En büyük tatmini, başkalarının yaşamını güzelleştirdiğini bilmekten alırsın.",
+      "Sanat, yazı, öğretim veya yardım gibi alanlarda ruhsal tatmin bulursun.",
+      "İdealist, vizyoner ve insancıl bir enerjin vardır.",
+      "Doğal bir öğretmen, şifacı veya sanatçı potansiyelin vardır.",
+      "İnsan doğasına karşı güçlü bir merhamet ve anlayış duygusu taşırsın.",
+      "“Vererek almak” senin ruhsal yasandır; paylaştıkça çoğalırsın."
+     ]
+    },
+    {
+     "h": "Davranış Kalıpları ve Eğilimler",
+     "m": [
+      "Herkese yardım etmek istersin; bazen kendini ihmal etme pahasına.",
+      "İnsanları kurtarma arzun, sınırlarını aşmana neden olabilir.",
+      "Yüksek ideallerin, seni zaman zaman hayal kırıklığına uğratabilir.",
+      "Herkesi kendin gibi iyi niyetli sanabilir, bu yüzden hayal kırıklığı yaşayabilirsin.",
+      "Kitleler üzerinde etki bırakmak istersin, ancak bu bazen yakın ilişkilerini zayıflatabilir.",
+      "Duyguların derindir; bazen aşırı hassasiyetle duygusal yorgunluk yaşarsın.",
+      "Gençlikte şöhret, takdir veya beğenilme arzusu yoğun olabilir.",
+      "Hayatında en büyük dersin, affetmeyi öğrenmek ve sevgiyi evrensel bilince dönüştürmektir.",
+      "Ruhun, insanlığın evrensel kardeşliği fikrine derinden bağlıdır.",
+      "“Ben” bilincinden “Biz” bilincine geçmek senin gelişim yolundur."
+     ]
+    },
+    {
+     "h": "Yapıcı Potansiyeller",
+     "m": [
+      "Evrensel Sevgi – Herkesi kapsayan, koşulsuz ve derin bir şefkat.",
+      "Sempati ve Anlayış – İnsanların iç dünyasını sezme, onları yargılamadan anlama.",
+      "Adalet ve Erdem – İnsanlık için doğruyu savunma cesareti.",
+      "Romantizm ve Duygusallık – Kalpten gelen, derin sevgi bağları kurma.",
+      "Yardımseverlik ve Merhamet – Başkalarının acısını dindirme arzusu.",
+      "Geniş Görüşlülük – Farklı bakış açılarını birleştirme yeteneği.",
+      "Affetme Gücü – Geçmişten özgürleşip yeniden sevme yeteneği.",
+      "İlahi Bağlantı – İlahi sisteme güven, teslimiyet ve ruhsal olgunluk.",
+      "Sanatsal İlham – Duygularını sanat, müzik veya yazı yoluyla ifade etme becerisi.",
+      "Evrensel Bilgelik – Deneyimlerinden kolektif dersler çıkarma ve paylaşma."
+     ]
+    },
+    {
+     "h": "Olumsuz Potansiyeller",
+     "m": [
+      "Aşırı Duygusallık – Duyguların yoğunluğu içinde kaybolma.",
+      "Amaçsız Hayal Kurma – Gerçeklikten uzak vizyonlara kapılma.",
+      "Kolay Aşık Olma – Gerçek bağ kurmadan duygusal bağlanmalar.",
+      "Dağınık Enerji – Fazla alana yayılıp hiçbir şeyi tam olarak bitirememe.",
+      "Ben Merkezcilik – Hizmet ederken bile farkında olmadan onay arayışı.",
+      "Yaranma Çabası – Sevilmek için fazla verme eğilimi.",
+      "Aşırı Hassasiyet – Eleştiriler veya olumsuzluklardan kolay etkilenme.",
+      "Kırılgan Gurur – Değerinin takdir edilmemesi durumunda içe kapanma.",
+      "Fanatiklik – İdeallerini mutlak doğruya dönüştürme eğilimi.",
+      "Aşırı Özveri – Kendini tamamen başkalarına adayıp tükenme."
+     ]
+    },
+    {
+     "h": "Yıkıcı Potansiyeller",
+     "m": [
+      "Zihin Dağınıklığı – Duyguların ve ideallerin arasında yön kaybı.",
+      "Kabasabalık veya Kırıcı Dil – Hayal kırıklığını dışa öfke ile yansıtma.",
+      "Küskünlük ve Suratsızlık – Takdir görmeyince içe kapanma ve soğuma.",
+      "Ahlaki Dengesizlik – Aşırı özgürlükle etik sınırları kaybetme.",
+      "Kendine Duvar Örme – Sevgiyi hissetmek yerine yalnızlıkta savunma arayışı."
+     ]
+    },
+    {
+     "h": "Ruhsal Dersin",
+     "m": [
+      "Verirken ölçüyü, severken sınırı öğrenmek.",
+      "İyiliği başkaları için değil, kendin için de yaşamak.",
+      "Kibirle bilgelik, duygusallıkla farkındalık arasında denge kurmak.",
+      "Gerçek evrensel sevginin, kendini sevmekten başladığını hatırlamak."
+     ]
+    }
+   ]
+  },
+  "11": {
+   "baslik": "“İlahi İlham ve Vizyon”",
+   "bolumler": [
+    {
+     "h": "Temel İhtiyaç",
+     "m": [
+      "Sezgisel bilgeliği aktarmak ve bilinç yükseltmek."
+     ]
+    },
+    {
+     "h": "Ruhsal Arzu",
+     "m": [
+      "İlahi ilhamı dünyaya yansıtmak ve insanlığa ışık olmak."
+     ]
+    },
+    {
+     "h": "Genel Özellikler",
+     "m": [
+      "Yüksek sezgisel algı ve ruhsal farkındalıkla doğarsın.",
+      "Başkalarının duygusal titreşimlerini kolaylıkla hissedersin.",
+      "İlahi kaynaklardan gelen ilhamı dünya ile paylaşma arzusu taşırsın.",
+      "Fikirlerle, sembollerle ve soyut gerçeklerle çalışmayı seversin.",
+      "Evrensel adalet, barış ve birlik bilincine hizmet etmek istersin.",
+      "İnsanları bilinçlendirmek, uyandırmak ve yön göstermek senin için kutsal bir görevdir.",
+      "Vizyondan beslenir, içsel rehberliğini takip ederek yol alırsın.",
+      "Sanat, şifa, öğretim ve spiritüel alanlara doğal olarak çekilirsin.",
+      "Ruhsal olarak güçlü, enerjisel olarak hassas bir yapıya sahipsin.",
+      "İçsel ışığını koruduğunda, birçok kişinin ilham kaynağı haline gelirsin."
+     ]
+    },
+    {
+     "h": "Davranış Kalıpları ve Eğilimler",
+     "m": [
+      "Evrensel düşünürsün; bireysel değil toplu bilinç dönüşümüne odaklanırsın.",
+      "Soyut kavramlar, sezgi ve ruhsal işaretlerle yön bulursun.",
+      "İlham aldığında hızlı yükselir, enerjinle çevrene ışık saçarsın.",
+      "İnsanlara fikir, sezgi veya enerji yoluyla rehberlik etmeyi seversin.",
+      "Kolay etkilenebilen hassas bir enerji alanına sahipsin.",
+      "Duygusal yükler fazla olduğunda içsel gerginlik ve sinirsel hassasiyet yaşayabilirsin.",
+      "İdeallerin yüksek olduğu için dünyevi gerçeklere adapte olmakta zorlanabilirsin.",
+      "Farklı düşünce tarzın sebebiyle insanlar tarafından “mistik, sıra dışı veya derin” görülürsün.",
+      "Fikirlerini savunurken kendine fazla güvenir, bazen başkalarının bakış açılarını ihmal edebilirsin.",
+      "Desteklendiğinde ilahi rehberliğini karizmaya dönüştürür, kolektife yön verirsin."
+     ]
+    },
+    {
+     "h": "Yapıcı Potansiyeller",
+     "m": [
+      "Yüksek sezgi gücü ile bilinç ötesinden gelen mesajları algılarsın.",
+      "İlahi düzen ve evrensel adalet bilincine hizmet edersin.",
+      "İlham verici bir vizyonersin; yol gösterici fikirler üretirsin.",
+      "Yüksek idealist gücün, insanlığa yol açan bir vizyona dönüşebilir.",
+      "Sanat, müzik, yazı ve yaratıcı alanlarda derinlik gösterebilirsin.",
+      "Sözcüklerle veya enerjinle öğretme yeteneğin vardır.",
+      "Ruhsal şifacılık potansiyelin yüksektir; enerjiyle çalışabilir veya bilinç düzeyiyle iyileştirme sağlayabilirsin.",
+      "Karizmatik ve çekim gücü yüksek bir aura ile çevrene etki edersin.",
+      "Barış ve adalet elçiliği yaparak insanlar arasında uyum ve bağ kurarsın.",
+      "Kolektifi dönüştürme ve bilinç yükseltme misyonuna sahipsin."
+     ]
+    },
+    {
+     "h": "Olumsuz Potansiyeller",
+     "m": [
+      "Yüksek ideallere ulaşamazsan amaçsızlık ve yönsüzlük hissine kapılabilirsin.",
+      "Aşırı duyarlılık nedeniyle içsel gerginlik, kaygı ve ruhsal yorgunluk yaşayabilirsin.",
+      "Ruhsal üstünlük hissine kapıldığında kendini diğerlerinden ayrı veya üstün görebilirsin.",
+      "İnsanları anlamakta zorlanıp duygusal gerçeklikten uzaklaşabilirsin.",
+      "Aşırı idealizm yüzünden pratik dünyaya uyum sağlamakta zorluk çekebilirsin.",
+      "Eleştiriye kapalı olup “kendi doğrum tek doğru” düşüncesine saplanabilirsin.",
+      "Fazla sezgisellik zihni bulanıklaştırarak paranoya veya aşırı şüpheye yol açabilir.",
+      "Yaşadığın ruhsal yoğunlukla başa çıkamayınca içe kapanma veya kaçış eğilimi görülebilir.",
+      "İlham gelmediğinde enerjisel çöküş ve motivasyon eksikliği oluşabilir.",
+      "Kırılgan yapın nedeniyle hızlı incinip duygusal uzaklaşmalara yönelebilirsin."
+     ]
+    },
+    {
+     "h": "Yıkıcı Potansiyeller",
+     "m": [
+      "Sezgisel gücü manipülasyon amacıyla kullanarak enerji sömürüsüne yönelebilirsin.",
+      "Ruhsal yükü taşıyamadığında sinirsel krizler veya aşırı dramatik tepkiler ortaya çıkabilir.",
+      "Kendini “ilahi gerçekliği bilen kişi” olarak görüp fanatikleşebilirsin.",
+      "Gerçeklikten koparak yanılsamalar, sahte ilahi mesajlar veya hayal dünyasına kaçış oluşabilir.",
+      "Aşırı yalnızlaşarak çevreden tamamen kopabilir ve “anlaşılmıyorum” inancına saplanabilirsin.",
+      "Ego büyüdüğünde “seçilmişlik kompleksi” oluşabilir.",
+      "Ruhsal gücü kontrolsüzce yaşadığında psikolojik dengesizlik ve aşırı uçlarda davranışlar görülebilir.",
+      "Ruhsal hassasiyet acıya dönüştüğünde karanlık düşünceler veya yıkıcı ruh halleri gelişebilir.",
+      "İlahi gerçeği temsil ettiğini düşünerek zorbalık veya yargılayıcılık gösterebilirsin.",
+      "Yaratamadığında, ışık taşıyamadığında içsel çöküş yaşayıp kendine yabancılaşabilirsin."
+     ]
+    },
+    {
+     "h": "Ruhsal Dersin",
+     "m": [
+      "Sezgisel bilgeliği sevgiyle dünyaya aktarmayı öğrenmelisin.",
+      "İlahi ilhamı sadece almakla değil, uygulamaya dönüştürmekle sorumlusun.",
+      "Hassasiyetini yük olarak değil, ışık ve farkındalık kaynağı olarak kullanmalısın.",
+      "Ruhsal gücü ego için değil, başkalarının yolunu aydınlatmak için kullanmalısın.",
+      "Gerçek ustalık, tevazu ve rehberlik yoluyla yükselmektir."
+     ]
+    }
+   ]
+  },
+  "22": {
+   "baslik": "“Usta İnşacı ve Kader Mimarı”",
+   "bolumler": [
+    {
+     "h": "Temel İhtiyaç",
+     "m": [
+      "Büyük projelerle dünyada kalıcı ve somut bir iz bırakmak."
+     ]
+    },
+    {
+     "h": "Ruhsal Arzu",
+     "m": [
+      "İlahi vizyonu maddeye dönüştürerek insanlık için faydalı yapılar inşa etmek."
+     ]
+    },
+    {
+     "h": "Genel Özellikler",
+     "m": [
+      "Usta sayılar arasında en güçlü maddesel gerçekleştirme enerjisine sahiptir.",
+      "Dünyaya yalnızca fikirle değil, inşa ederek ve somutlaştırarak hizmet etmeyi amaçlar.",
+      "Yalnızca hayal etmekle kalmaz, vizyonu uygulanabilir hale getirir.",
+      "İş, organizasyon, yönetim, planlama ve liderlik konularında güçlüdür.",
+      "Büyük ölçekli projeler, toplumsal düzenler ve sistemler kurma potansiyeli taşır.",
+      "İnsanlara sadece ilham vermez, onları bir düzen içinde ileriye taşır.",
+      "İlahi plandan bilgi çekerek, onu dünyevi yapılara ve başarılara dönüştürür.",
+      "Sadece bireysel başarıyı değil, kolektif yükselişi hedefler.",
+      "İçinde hem sezgisel bilgelik (11) hem de pratik yapılandırma gücü (4) bulunur.",
+      "Doğru hizalanmışsa, dünyayı dönüştüren bir “kader mimarı” haline gelir."
+     ]
+    },
+    {
+     "h": "Davranış Kalıpları ve Eğilimler",
+     "m": [
+      "Usta bir sistem kurucu gibi düşünürsün; önce büyük resmi görür, sonra yapılandırmaya başlarsın.",
+      "İlahi vizyonu zihinsel bir projeye dönüştürür, ardından maddesel dünyaya uygulamak istersin.",
+      "Yalnızca hayal etmez, planlar – organize eder – yönetir – sonuçlandırırsın.",
+      "İnsanları bir vizyon etrafında birleştirme ve onları hedefe yönlendirme yeteneğin vardır.",
+      "İçinde sürekli “bu dünyada bir iz bırakmalıyım” duygusu taşırsın.",
+      "Çevrendekiler seni güven veren, sağlam bir temel olarak görür.",
+      "Büyük sorumluluklar seni yıpratmaz; aksine büyütür.",
+      "İçsel merkezini kaybettiğinde ruhsal görev yerine dünyevi güç hırsına sapabilirsin.",
+      "Dengelenmediğinde ya aşırı yüklenir ya da kendini bloke edebilirsin.",
+      "Hizalanmış bir 22, toplumsal dönüşümlerin mimarı haline gelir."
+     ]
+    },
+    {
+     "h": "Yapıcı Potansiyeller",
+     "m": [
+      "İlahi vizyonu somut projelere dönüştürme gücüne sahipsin.",
+      "Büyük ölçekli sistemler ve yapılar kurma kapasiten vardır.",
+      "İnsanları ortak bir hedef etrafında organize edebilir ve onlara yön verebilirsin.",
+      "Uzun vadeli planlama, strateji geliştirme ve sürdürülebilir başarı sağlama yeteneğin yüksektir.",
+      "Liderlik, yönetim ve organizasyon becerilerin oldukça güçlüdür.",
+      "Dünyayı değiştirecek fikirleri uygulanabilir hale getirme misyonu taşırsın.",
+      "Sadece bireyleri değil, toplulukları ve toplumları dönüştürme potansiyeline sahipsin.",
+      "Sorumluluğu cesaretle kabul eden bir ruh yapın vardır.",
+      "Ruhsal bilinci maddi başarı ile birleştirebilme kapasitesi seni diğerlerinden ayırır.",
+      "Doğru merkezde kaldığında kalıcı eserler bırakan büyük bir inşa gücü haline gelirsin."
+     ]
+    },
+    {
+     "h": "Olumsuz Potansiyeller",
+     "m": [
+      "Büyük hedeflerin ağırlığıyla aşırı baskı hissedebilir ve strese kapılabilirsin.",
+      "İlahi vizyondan uzaklaştığında, sadece maddi başarıya odaklanarak hırsa yenik düşebilirsin.",
+      "Detayların yükü seni fazla mükemmeliyetçi yapabilir.",
+      "Aşırı sorumluluk duygusu yüzünden kendini sürekli yetersiz hissetme riski taşırsın.",
+      "“Büyük işler yapmalıyım” baskısı, kronik yorgunluk ve tükenmişlik yaratabilir.",
+      "Eğer yönünü kaybedersen, pratik başarı ile ruhsal amacın arasındaki dengeyi bozabilirsin.",
+      "Kontrol isteği artarsa, otoriter, katı ve buyurgan bir yapıya kayabilirsin.",
+      "İçsel dengeyi yitirdiğinde, başarısızlık korkusu seni felce uğratabilir.",
+      "Eyleme geçemediğin dönemlerde “başlayamama – tamamlayamama döngüsüne” girebilirsin.",
+      "Kendine ve başkalarına aşırı yük bindirerek duygusal kopuş veya yalnızlaşma yaşayabilirsin."
+     ]
+    },
+    {
+     "h": "Yıkıcı Potansiyeller",
+     "m": [
+      "İçsel misyonunu unuttuğunda, güç ve kontrol saplantısıyla hareket edebilirsin.",
+      "Maddi hırsın egoyu beslemesiyle acımasız, çıkarcı ve baskıcı bir yapıya dönüşebilirsin.",
+      "Ruhsal temelden koparsan, yüksek sorumluluk duygusu suçluluk ve kendini sabote etme haline dönüşebilir.",
+      "Büyük vizyonun gerçekleşmediğinde tamamen çökebilir ve kendini başarısız ilan edebilirsin.",
+      "İnsanları yönlendirmekteyken, ilham vermek yerine manipülasyon ve dayatma yoluna kayabilirsin.",
+      "Kontrolü kaybetme korkusu seni tirani ve zorbalığa sürükleyebilir.",
+      "Aşırı yüklenme durumunda, kaçış, terk ediş ya da hiçbir şeyi tamamlamama döngüsüne girebilirsin.",
+      "Ruhsal yönelim yoksa, “Tanrıcılık oynayan” bir güç figürüne dönüşme riski doğar.",
+      "Maddi dünya batağına saplandığında, ruhsal körlük ve inkar hali gelişebilir.",
+      "Bilinçli kullanılmayan 22 enerjisi, kendini yok edici bir çöküş ile sonuçlanabilir."
+     ]
+    },
+    {
+     "h": "Ruhsal Dersin",
+     "m": [
+      "İlahi vizyonu dünyaya somut katkıya dönüştürmeyi öğrenmelisin.",
+      "Ruhsal gücü maddi güçle dengeleyerek, sadece inşa eden değil, bilinçle yön veren olmalısın.",
+      "Başarıya yürürken egoya değil, amaca hizmet etmeyi benimsemelisin.",
+      "Unutma: Gerçek ustalık, kendini değil, yapıyı büyütmektir.",
+      "Senin yolun, “hayali gerçekliğe, ruhu maddeye, vizyonu geleceğe” dönüştürmektir."
+     ]
+    }
+   ]
+  },
+  "33": {
+   "baslik": "“Usta Öğretici & Şefkat Rehberi”",
+   "bolumler": [
+    {
+     "h": "Temel İhtiyaç",
+     "m": [
+      "Sevgiyi, bilgeliği ve şifayı öğretici bir şekilde aktarmak."
+     ]
+    },
+    {
+     "h": "Ruhsal Arzu",
+     "m": [
+      "İlahi sevgiyi rehberliğe dönüştürüp insanlara ışık olmak, bilinç yükseltmek."
+     ]
+    },
+    {
+     "h": "Genel Özellikler",
+     "m": [
+      "33, en yüksek sevgi ile en yüksek bilgelik frekansının birleşimidir.",
+      "Görevi yalnızca anlamak değil, anlamı şefkat yoluyla öğretmektir.",
+      "İçsel olarak, insanlara rehberlik etme, iyileştirme ve bilinç kazandırma arzusu taşır.",
+      "Varlığıyla bile çevresine sevgi, huzur ve anlayış titreşimi yayabilir.",
+      "Hem ruhsal hem duygusal olarak derin bağ kurma kapasitesine sahiptir.",
+      "33’ler sadece örnek olmaz; varlıklarıyla öğretirler.",
+      "İçinde hem 6’nın şefkati, hem 3’ün yaratıcı ifadesi, hem de usta sayının ruhsal öğreticiliği birleşmiştir.",
+      "İnsanların acılarını sezgisel olarak hissedebilir ve empatik rehberlik sunabilir.",
+      "Ruhani olarak olgunlaştığında, şifacı, öğretmen, rehber veya ilham kaynağına dönüşebilir.",
+      "İlahi sevginin dünyadaki temsilcilerinden biri olma potansiyeline sahiptir."
+     ]
+    },
+    {
+     "h": "Davranış Kalıpları ve Eğilimler",
+     "m": [
+      "Çevrendeki insanların duygularını derinden algılar ve hemen destek olma ihtiyacı hissedersin.",
+      "Doğal olarak danışılan, dinlenen ve güvenilen bir figür haline gelirsin.",
+      "Bilgini paylaşma isteği, sadece öğretmek için değil, farkındalık yaratmak içindir.",
+      "Konuşmalarında, bakışlarında ve enerjinde bile şefkatli bir rehberlik sezilir.",
+      "İnsanlara sadece “bilgi vermek” yerine, onlara kendilerini anlamayı öğretmek istersin.",
+      "Sık sık “Ben nasıl yardımcı olabilirim?” düşüncesiyle hareket edersin.",
+      "Kırılgan ruhlara doğal olarak çekilir, onlara duygusal sığınak olursun.",
+      "Fedakârlık yaparken kendi ihtiyaçlarını geri plana atma eğilimin olabilir.",
+      "Sevgiyi sadece bir duygu olarak değil, yaşam öğretisi olarak görürsün.",
+      "Ruhsal amaçlarını kaybettiğinde, kendini değersiz hissetme veya aşırı yüklenme riski oluşabilir."
+     ]
+    },
+    {
+     "h": "Yapıcı Potansiyeller",
+     "m": [
+      "İlahi sevgiyi şefkatli öğretime dönüştürme kapasitesine sahipsin.",
+      "İnsanların kalplerine dokunarak bilgiyi duygusal farkındalığa dönüştürebilirsin.",
+      "Şifalı sözler, yön gösteren ifadeler ve empatik rehberlik ile dönüşüm yaratabilirsin.",
+      "Duygusal acıları anlayıp, onları bilgelik yoluyla iyileştirme gücün vardır.",
+      "İlham verici anlatım yeteneğin, seni doğal bir öğretmen, rehber ya da rol model yapabilir.",
+      "Sabır, merhamet ve içsel olgunluk seni çevrende huzur verici bir varlık haline getirir.",
+      "İnsanlar seni yalnızca dinlemez; sözlerinin titreşimini ruhlarında hissederler.",
+      "Yüksek bilinç seviyelerini yaşanabilir hale getirme yeteneğine sahipsin.",
+      "Koşulsuz sevgi ile sorumluluğu birleştirebilme güçtür sende.",
+      "Doğru kullanıldığında, 33 enerjisi seni dünyaya sevgiyle hizmet eden bir ruhsal öğretici yapar."
+     ]
+    },
+    {
+     "h": "Olumsuz Potansiyeller",
+     "m": [
+      "Aşırı sorumluluk üstlenerek kendini tüketme eğilimi ortaya çıkabilir.",
+      "İnsanlara yardım ederken kendini ihmal edebilir, “herkesi kurtarmalıyım” baskısına girebilirsin.",
+      "Duygusal yükleri sürekli üzerine alma yüzünden içsel yorgunluk ve tükenmişlik yaşayabilirsin.",
+      "“Ben öğretmeliyim, ben göstermeliyim” inancı kişisel baskıya dönüşebilir ve kusursuzluk takıntısı yaratabilir.",
+      "Sevgi ve şefkat enerjisi, kontrol ve “benim dediğim doğru” zihniyetine kayabilir.",
+      "“İnsanlara ışık olmalıyım” isteği bazen beğenilme ve takdir edilme ihtiyacına dönüşebilir.",
+      "Aşırı empati, duygusal bağımlılıklara yol açabilir.",
+      "“Kurtarıcı” rolüne saplanıldığında, karşı tarafın gelişimini engelleme riski oluşabilir.",
+      "Duygusal beklentilerin karşılanmadığı durumlarda içsel kırgınlık ve dramatiklik yaşanabilir.",
+      "Gerçekten vermek yerine, duygusal onay almak için verme tuzağına düşülebilir."
+     ]
+    },
+    {
+     "h": "Yıkıcı Potansiyeller",
+     "m": [
+      "Sevgi ve şefkat öğretisi tamamen gölgeye düşerse, kişi “kurtarıcıdan manipülatif kontrolcüye” dönüşebilir.",
+      "“İyiliği ben bilirim” yaklaşımıyla, başkalarını duygusal baskı altında tutma eğilimi oluşabilir.",
+      "Şefkati yönetim aracına çevirerek, karşı tarafı suçluluk duygusuyla yönlendirmeye başlayabilir.",
+      "Sürekli fedakârlık beklentisi nedeniyle, kendini kurban rolüne yerleştirip başkalarını suçlama eğilimine kayabilir.",
+      "\"Ben bu kadar verdim, onlar kıymet bilmedi\" düşüncesiyle acı ve dramatik kırgınlık döngülerine girilebilir.",
+      "Yardım etmeyi bıraktığında, duygusal şantaj ve aşırı dramatik çıkışlar gündeme gelebilir.",
+      "Aşırı empati yerini, derin hayal kırıklığı ve insanlara karşı güvensizliğe bırakabilir.",
+      "Kendi ideallerine uymayan herkes için yargılayıcı, küçümseyici ve üstünlük kuran bir tutum gelişebilir.",
+      "Sevginin misyon enerjisi bozulduğunda, kişi egosunu “maneviyat maskesi” ile gizleyen bir role bürünebilir.",
+      "Enerji tamamen yıkıma dönerse, kişi “mutsuz, küskün, kimseye güvenmeyen, hayata kırgın bir öğretmen” psikolojisine hapsolabilir."
+     ]
+    },
+    {
+     "h": "Hayat Dersleri",
+     "m": [
+      "Herkesi kurtaramayacağını kabul etmek.",
+      "Başkalarının yaşam derslerine saygı duymayı geliştirmek.",
+      "Önce kendi kalbini şifalandırmayı öğrenmek.",
+      "Kurtarıcı rolünden, bilge rehberliğe evrilmek.",
+      "Yardım etmeyi bir zorunluluk değil, bilinçli sevgi akışı olarak görmek.",
+      "Sevgiyle liderlik ederken duygusal dengeyi korumak.",
+      "Fedakârlık sınırlarını belirlemek ve tükenmeden sevmeyi öğrenmek."
+     ]
+    }
+   ]
+  }
+ },
+ "yan": {
+  "1": {
+   "baslik": "“Lider İzlenimi Yayan Kişilik”",
+   "bolumler": [
+    {
+     "h": "İnsanlar Seni Böyle Görür",
+     "m": [
+      "Seni ilk gördüklerinde güçlü, özgüvenli, ne istediğini bilen biri olarak algılarlar. Etkin, kararlı ve yönlendirici bir enerji yayarsın; bu da çevrende “liderlik ruhu” izlenimi oluşturur."
+     ]
+    },
+    {
+     "h": "Masken (Dış Zırhın)",
+     "m": [
+      "Duygularını hemen açmak yerine netlik ve kontrolle hareket eden bir yüz takınırsın. “Ben hallederim.” tavrınla güven verirsin, bazen fazla mesafeli ya da dominant görünebilirsin."
+     ]
+    },
+    {
+     "h": "Güçlü İzlenimlerin",
+     "m": [
+      "Öncü, cesur ve girişimci görünürsün.",
+      "İnsanlar senden fikir almak ister.",
+      "Kararlı ve sonuç odaklı biri olarak saygı görürsün.",
+      "Güçlü karakterinle etkileyici ve motive edici görünürsün."
+     ]
+    },
+    {
+     "h": "Zayıf İzlenim / Yanlış Algı Riski",
+     "m": [
+      "Soğuk, kibirli ya da “sadece kendi bildiğini okuyan” biri gibi yanlış anlaşılabilirsin.",
+      "Hızlı ve direkt tavrın yüzünden sabırsız ya da baskıcı görünme riski vardır.",
+      "Katı veya eleştiriye kapalı biri gibi algılanabilirsin."
+     ]
+    },
+    {
+     "h": "Dengeyi Kurmak İçin",
+     "m": [
+      "Liderlik ışığını paylaşmayı öğrendiğinde insanlar hem sana hayran kalır hem de içten bağlanır.",
+      "Güçlü görünmenin yanında empatiyi göstermeyi unutmamak, seni sadece güçlü değil, ilham veren bir figüre dönüştürür."
+     ]
+    }
+   ]
+  },
+  "2": {
+   "baslik": "“Nazik, Uyumlu ve Zarif Görünüşlü Kişilik”",
+   "bolumler": [
+    {
+     "h": "İnsanlar Seni Böyle Görür",
+     "m": [
+      "İlk izlenimde yumuşak, kırıcı olmayan, zarif ve uyumlu biri olarak algılanırsın. Enerjin sakinlik ve güven duygusu uyandırır. İnsanlar senin yanında rahatlar, içsel nezaketin fark edilir."
+     ]
+    },
+    {
+     "h": "Masken (Dış Zırhın)",
+     "m": [
+      "İlişkilerde köprü kuran, çatışmadan kaçınan ve huzur getiren biri gibi görünürsün. İfadende incelik ve ölçülülük vardır; ses tonun bile çoğunlukla yumuşaktır. Bu sayede sosyal ortamlarda “dengeleyici” bir figür sunarsın."
+     ]
+    },
+    {
+     "h": "Güçlü İzlenimlerin",
+     "m": [
+      "Empati dolu ve nazik görünürsün.",
+      "İnsanların duygularına saygı gösteren biri olarak güven kazanırsın.",
+      "Yapıcı ve destekleyici tavrın sayesinde “iyi dinleyici” olarak bilinir, aranırsın.",
+      "Ortamda huzur sağlama kabiliyetinle “sosyal bağlayıcı” kabul edilirsin.",
+      "Geri planda kalsan da etkili ve sevilen bir varlık sergilersin."
+     ]
+    },
+    {
+     "h": "Yanlış Algı / Zayıf Yansıma Riski",
+     "m": [
+      "Sessizliğin kararsızlık veya özgüven eksikliği olarak yorumlanabilir.",
+      "Fazla uyumlu tavır “her şeye evet diyen” biri gibi görünmene neden olabilir.",
+      "Kendi sınırlarını ifade etmezsen “kolay yönlendirilen” biri sanılabilirsin.",
+      "İçsel hassasiyetin dışarıdan fazla duygusallık olarak algılanabilir."
+     ]
+    },
+    {
+     "h": "Dengeyi Kurmak İçin",
+     "m": [
+      "Doğal zarafetin ve ilişki kurma yeteneğin bir armağan.",
+      "Ancak kendi sesini kaybetmeden “nazik kararlılık” göstermek, hem zarif hem de saygın görünmene yardımcı olur.",
+      "Uyumun gücünü, özsaygıyla birlikte sunduğunda dış dünyada hem sevilir hem de ciddiye alınan bir figür haline gelirsin."
+     ]
+    }
+   ]
+  },
+  "3": {
+   "baslik": "“Neşeli, Yaratıcı ve Sosyal Işık Saçan Kişilik”",
+   "bolumler": [
+    {
+     "h": "İnsanlar Seni Böyle Görür",
+     "m": [
+      "İlk izlenimde pozitif, sempatik, eğlenceli ve sosyal bir hava yayarsın.",
+      "İnsanlar seni enerjik, konuşkan, samimi ve hayat dolu biri olarak algılar. Ortamlara renk ve canlılık kattığın düşünülür."
+     ]
+    },
+    {
+     "h": "Masken (Dış Zırhın)",
+     "m": [
+      "Neşen, esprili tarafın ve doğal ifadelerin dış dünyaya yansıttığın parlak bir “sosyal kalkan” gibidir. Olumsuz duygularını pek göstermeyebilir, yüzeyde hep “iyi hissediyorum” mesajı verirsin. Bu dışa dönük ifade gücünle dikkat çekmeyi dersin değil, doğal bir varoluş biçimi olarak yaşarsın."
+     ]
+    },
+    {
+     "h": "Güçlü İzlenimlerin",
+     "m": [
+      "Her ortamı canlandıran pozitif enerji kaynağı gibi görünürsün.",
+      "Duyguları ifade etme ve söze dökme becerin etkileyicidir.",
+      "İnsanlara moral veren “keyif yükseltici” biri olursun.",
+      "Doğal jestlerin ve mimiklerin seni samimi ve çekici kılar.",
+      "Sosyal çevre içinde kolaylıkla sevilen ve hatırlanan bir figürsün."
+     ]
+    },
+    {
+     "h": "Yanlış Algı / Zayıf Yansıma Riski",
+     "m": [
+      "Yüzeysellik veya ciddiyetsizlikle etiketlenme riskin vardır.",
+      "Hep neşeli görünmen, içsel derinliklerini saklıyor gibi algılanabilir.",
+      "Konsantrasyon zorluğun “istikrarsız” görünmene neden olabilir.",
+      "Duygularına espriyle yaklaşman, sorunları küçümsüyor gibi yorumlanabilir."
+     ]
+    },
+    {
+     "h": "Dengeyi Kurmak İçin",
+     "m": [
+      "Neşen bir hediye, ifade gücün ise büyüleyici bir yetenektir.",
+      "Fakat içsel duygularına yer açtığında ve yaratıcı enerjini anlamlı projelere yönlendirdiğinde, sadece eğlendiren değil; aynı zamanda ilham veren bir varlığa dönüşürsün."
+     ]
+    }
+   ]
+  },
+  "4": {
+   "baslik": "“Güven Veren, Sistemli ve Ciddi Görünüşlü Kişilik”",
+   "bolumler": [
+    {
+     "h": "İnsanlar Seni Böyle Görür",
+     "m": [
+      "Dışarıdan bakıldığında disiplinli, güvenilir, ciddi ve sorumluluk sahibi biri olarak algılanırsın. İnsanlar seni “sağlam duruşlu, sözüne güvenilen, ayakları yere basan” biri olarak görür."
+     ]
+    },
+    {
+     "h": "Masken (Dış Zırhın)",
+     "m": [
+      "İşlevsellik, yapı ve kontrol senin dış yansımanda belirgindir.",
+      "İnsanlarla iletişiminde duygusallıktan çok mantık ve düzen öne çıkar. Gereksiz risklerden uzak duran, planlı ve tedbirli bir yüz sunarsın."
+     ]
+    },
+    {
+     "h": "Güçlü İzlenimlerin",
+     "m": [
+      "Güçlü karakterinle insanlara güven duygusu verirsin.",
+      "Kararlı, organize ve planlı görünürsün.",
+      "“İstikrarlı ve güvenilir bir destek” figürü olarak algılanırsın.",
+      "İş ortamlarında ciddiyetin ve disiplinden taviz vermemen saygı toplar.",
+      "Sorunları mantıkla çözmeye odaklı görünmen “dayanıklı” biri izlenimi bırakır."
+     ]
+    },
+    {
+     "h": "Yanlış Algı / Zayıf Yansıma Riski",
+     "m": [
+      "Fazla kontrollü yapın, “katı veya esneklikten uzak” olarak algılanabilir.",
+      "Duygularını göstermemen mesafeli ya da soğuk görünmene neden olabilir.",
+      "Fazla mükemmeliyetçi duruşun çevre tarafından baskılayıcı bulunabilir.",
+      "Sürekli “görev insanı” gibi görünmek seni yorabilir ve yanlış etiketlenmene yol açabilir."
+     ]
+    },
+    {
+     "h": "Dengeyi Kurmak İçin",
+     "m": [
+      "Disiplinin ve güven veren varlığın, çevrene istikrar sunan büyük bir armağan.",
+      "Ancak duygularına ve spontane akışa biraz daha yer verdiğinde, sadece güvenilen biri değil; aynı zamanda içtenlikle bağlanan biri haline gelirsin.",
+      "Yumuşak güçle birleşen yapısal duruşun, seni çok daha etkili kılar."
+     ]
+    }
+   ]
+  },
+  "5": {
+   "baslik": "“Özgür Ruhlu, Dinamik ve Merak Uyandıran Kişilik”",
+   "bolumler": [
+    {
+     "h": "İnsanlar Seni Böyle Görür",
+     "m": [
+      "İlk bakışta canlı, enerjik, hareketli ve değişime açık biri olarak algılanırsın. İnsanlar seni “yerinde durmayan, deneyim odaklı, eğlenceli ve özgür ruhlu” biri olarak görür. Merak uyandıran ve sürükleyen bir auran vardır."
+     ]
+    },
+    {
+     "h": "Masken (Dış Zırhın)",
+     "m": [
+      "Dış dünyaya maceracı, bağımsız ve spontane biri olarak yansırsın. Rutinden kaçan, yeniliklere açık tavrın; seni özgürlüğüyle var olan biri gibi gösterir. Kendini yaşama veren bir tavrın vardır ve bu da dışarıda “hayatın tadını çıkaran kişi” olarak tezahür eder."
+     ]
+    },
+    {
+     "h": "Güçlü İzlenimlerin",
+     "m": [
+      "Yeniliklere açık, esnek ve adapte olabilen biri olarak görülürsün.",
+      "İnsanlara cesaret ve keşfetme isteği aşılayan bir enerji yayarsın.",
+      "Sosyal yapınla farklı çevrelere hızla uyum sağlar ve kolay bağ kurarsın.",
+      "“Hayata renk katan, sıradanlığı bozan kişi” olarak dikkat çekersin.",
+      "Konuşmaların hareketli, hızlı ve heyecanlı olduğundan dinleyicilerini içine çekersin."
+     ]
+    },
+    {
+     "h": "Yanlış Algı / Zayıf Yansıma Riski",
+     "m": [
+      "Fazla hareketli yapın “istikrarsız veya maymun iştahlı” olarak algılanabilir.",
+      "Sürekli değişim arzun “sorumluluktan kaçma” gibi yorumlanabilir.",
+      "Derin bağ kurmaktan kaçınıyormuşsun izlenimi bırakabilirsin.",
+      "Fazla konuşkan ya da aşırı spontane görünmek yüzeysellik etiketine yol açabilir."
+     ]
+    },
+    {
+     "h": "Dengeyi Kurmak İçin",
+     "m": [
+      "Özgürlük senin ruhunun motorudur — fakat yön verdiğin an bu enerji seni sadece gezdirmez, ileriye taşır.",
+      "Deneyimlerle olgunlaşan içsel bilgelik, seni yalnızca “hareketli biri” olmaktan çıkarıp “farklı yaşamlara anlam katan esin kaynağı” haline getirir."
+     ]
+    }
+   ]
+  },
+  "6": {
+   "baslik": "“Sıcak, Koruyucu ve Güven Veren Kişilik”",
+   "bolumler": [
+    {
+     "h": "İnsanlar Seni Böyle Görür",
+     "m": [
+      "İnsanlar seni ilk görüşte anlayışlı, ilgili, güven veren ve “yanında rahat hissedilen biri” olarak görür. Aile, dostluk, sorumluluk ve sadakat duyguları yansıyan bir izlenim bırakırsın."
+     ]
+    },
+    {
+     "h": "Masken (Dış Zırhın)",
+     "m": [
+      "Dış dünyaya çoğu zaman “yardıma hazır, destekleyici, sahiplenici” bir yüz sunarsın. Bakım veren, koruyan ve düzen sağlayan tavrın nedeniyle çoğu zaman doğal bir “rehber” ya da “aile figürü” gibi görülürsün. Yakın çevrene karşı “ben senin için buradayım” mesajı taşıyan bir zırhın vardır."
+     ]
+    },
+    {
+     "h": "Güçlü İzlenimlerin",
+     "m": [
+      "Güven veren ve sığınak gibi algılanan biri olursun.",
+      "İnsanlar seni “sorumluluk alabilen” biri olarak görür.",
+      "Yardımseverliğin ve yapıcı yaklaşımın sevgi dolu bir izlenim bırakır.",
+      "Estetik ve uyum anlayışın seni zarif ve özenli biri yapar.",
+      "Birlik, sadakat ve sevgi değerleriyle çevrende saygı uyandırırsın."
+     ]
+    },
+    {
+     "h": "Yanlış Algı / Zayıf Yansıma Riski",
+     "m": [
+      "Fazla sahiplenici görünerek “kontrolcü” biri gibi algılanabilirsin.",
+      "Yardım etmek adına aşırı fedakâr davranman, “kendini unutuyor” izlenimi verebilir.",
+      "Sürekli düzen ve doğruluk vurgun, zorlayıcı ya da yargılayıcı bulunabilir.",
+      "Herkesin iyiliğini üstlenme eğilimin seni “gereğinden fazla sorumluluk alan biri” olarak gösterebilir."
+     ]
+    },
+    {
+     "h": "Dengeyi Kurmak İçin",
+     "m": [
+      "Sevgi vermek ruhuna iyi gelir, ancak sağlıklı bağlanma, önce kendi iç dengenle mümkündür.",
+      "Koruyuculuğunu şefkate dönüştürdüğünde ve sevgiye alan bıraktığında, hem rehberlik eden hem de birlikte büyüyen biri olarak ışığın daha da sıcak yayılır."
+     ]
+    }
+   ]
+  },
+  "7": {
+   "baslik": "“Derin, Analitik ve Gizemli İzlenim Bırakan Kişilik”",
+   "bolumler": [
+    {
+     "h": "İnsanlar Seni Böyle Görür",
+     "m": [
+      "İnsanlar seni ilk bakışta sessiz, derin düşünen, mesafeli ama zeki biri olarak algılar. “Kendine ait bir dünyası olan”, bilinçli, seçici ve kolay açılmayan biri gibi görünürsün. Gizemli enerjin dikkat çeker."
+     ]
+    },
+    {
+     "h": "Masken (Dış Zırhın)",
+     "m": [
+      "Dışarıya çoğu zaman duygusal değil, daha çok düşünsel ve gözlemci bir yüz yansıtırsın. Kendini ölçülü gösterir, kolay etkilenmeyen ve her şeyi analiz ederek yaklaşan biri gibi davranırsın. Bu zırhın, seni korumayı tercih eden bir içsel mesafeyi barındırır."
+     ]
+    },
+    {
+     "h": "Güçlü İzlenimlerin",
+     "m": [
+      "İnsanlar seni “bilge, zeki ve sezgisi güçlü” biri olarak görür.",
+      "Ciddiyetin saygı uyandırır.",
+      "Fazla konuşmaman, söylediklerinin değerli olduğu hissini oluşturur.",
+      "Düşünceli ve seçici yaklaşımın, “derinlik” imajını pekiştirir.",
+      "Gizemli duruşun çevrende merak uyandırır."
+     ]
+    },
+    {
+     "h": "Yanlış Algı / Zayıf Yansıma Riski",
+     "m": [
+      "Mesafeli halin “soğuk veya ilgisiz” olarak algılanabilir.",
+      "İçine kapanıklığın kibir ya da aşırı eleştirellik gibi yorumlanabilir.",
+      "Fazla analizci görünmen, “her şeyde kusur arayan” biri gibi gösterilebilir.",
+      "Duygularını sakladıkça çevreyle bağ kurmakta zorlandığın düşünülür."
+     ]
+    },
+    {
+     "h": "Dengeyi Kurmak İçin",
+     "m": [
+      "Zihinsel gücün ve sezgisel bakışın bir armağan.",
+      "Ancak içsel bilgeliğini paylaşmaya başladığında, sen sadece “gizemli” biri olmaktan çıkar; yol gösterici bir ışığa dönüşürsün.",
+      "Mesafeni bilinçli yakınlıkla dengelediğinde hem saygı duyulan hem de derinden takdir edilen biri olursun."
+     ]
+    }
+   ]
+  },
+  "8": {
+   "baslik": "“Güçlü, Kararlı ve Otoriter Görünüşlü Kişilik”",
+   "bolumler": [
+    {
+     "h": "İnsanlar Seni Böyle Görür",
+     "m": [
+      "İnsanlar seni kararlı, kontrol sahibi ve güçlü bir enerjiye sahip biri olarak algılar. Ciddiyetin, duruşun ve kendinden emin tavrın liderlik havası taşır. “İş bitiren, sözü geçen biri” imajı bırakırsın."
+     ]
+    },
+    {
+     "h": "Masken (Dış Zırhın)",
+     "m": [
+      "Dış dünyaya “kontrol bende” mesajı veren güçlü ve planlı bir yüz gösterirsin. Duygular yerine stratejiyle, tepkiler yerine sonuç odaklılıkla hareket eden bir görünüm sunarsın. Bu dış zırhın seni zayıf görünmekten korur."
+     ]
+    },
+    {
+     "h": "Güçlü İzlenimlerin",
+     "m": [
+      "İnsanlara güven veren bir otorite figürü gibi görünürsün.",
+      "Başarıya odaklı ve hedefli olduğun fark edilir.",
+      "Kendinden emin duruşun dikkat toplar.",
+      "Kriz anlarında “yol gösterebilen” biri olarak algılanırsın.",
+      "Kararlılığın ve stratejik bakışın saygı uyandırır."
+     ]
+    },
+    {
+     "h": "Yanlış Algı / Zayıf Yansıma Riski",
+     "m": [
+      "Gücünü korumaya çalışırken “soğuk veya mesafeli” algılanabilirsin.",
+      "Sert çizgilerin “hükmetmeyi seven”, hatta “baskıcı” biri olarak yorumlanabilir.",
+      "Duygularını saklaman “bencil” ya da “anlayışsız” görünmene yol açabilir.",
+      "Maddi başarıya odaklanman “sadece çıkar peşinde” gibi değerlendirilebilir."
+     ]
+    },
+    {
+     "h": "Dengeyi Kurmak İçin",
+     "m": [
+      "Doğuştan sahip olduğun güçlü duruş ve kararlılık, insanlar için ilham kaynağı olabilir.",
+      "Bu gücü; adalet, destek ve rehberlikle harmanladığında sadece “güçlü” değil, “güvenilen ve unutulmayan bir lider” olarak hatırlanırsın."
+     ]
+    }
+   ]
+  },
+  "9": {
+   "baslik": "“Merhametli, Evrensel ve Duygusal Derinlik Taşıyan Kişilik”",
+   "bolumler": [
+    {
+     "h": "İnsanlar Seni Böyle Görür",
+     "m": [
+      "İlk bakışta duyarlı, anlayışlı ve insan sevgisi yüksek biri olarak algılanırsın. Duruşunda bir bilgelik, bakışlarında empati ve yaklaşımında şefkat bulunur. İnsanlara “kucaklayan” hissettiren bir titreşimle görünürsün."
+     ]
+    },
+    {
+     "h": "Masken (Dış Zırhın)",
+     "m": [
+      "Dışarıya çoğu zaman duygusal olgunluk, merhamet ve zarif bir insancıllık maskesiyle yansırsın. İnsanlara karşı kabul edici ve kapsayıcı görünür, yargılamadan yaklaşan bilinçli bir sevgi dili sergilersin. Bu şefkatli maske hem seni hem başkalarını yumuşak bir alanda tutar."
+     ]
+    },
+    {
+     "h": "Güçlü İzlenimlerin",
+     "m": [
+      "İnsanlar seni “anlayan, değer veren ve içten” biri olarak görür.",
+      "Evrensel bir sevgi tonu taşıyan yaklaşımın güven yaratır.",
+      "Sözlerinde ve duruşunda hayat deneyimi ve olgunluk hissedilir.",
+      "Herkese empatiyle yaklaşman, seni barışçıl bir figür haline getirir.",
+      "Yardımsever ve destekleyici tavrın çevrende takdir edilir."
+     ]
+    },
+    {
+     "h": "Yanlış Algı / Zayıf Yansıma Riski",
+     "m": [
+      "Aşırı duyarlılık “fazla duygusal” ya da “kolay etkilenebilir” görünmene yol açabilir.",
+      "Herkese iyi yaklaşman bazen “naif ya da kullanılabilir” biri olarak algılanabilir.",
+      "İçsel dramların yüzeyde iyilikle kapansa da kararsız veya dalgın görünmene neden olabilir.",
+      "Büyük resme odaklı yapın, günlük detaylardan kopuk biri gibi gösterilebilir."
+     ]
+    },
+    {
+     "h": "Dengeyi Kurmak İçin",
+     "m": [
+      "Sevgiyle bakma yeteneğin, insanlara dokunan güçlü bir hediyedir.",
+      "Ancak bu duygusal genişliği güçlü sınırlarla birleştirdiğinde, sadece anlayan değil; iyileştiren ve dönüştüren bir enerjiye dönüşürsün.",
+      "Şefkatli varlığın, bilinçli bir yönle birleştiğinde gerçek bir ilham kaynağı olursun."
+     ]
+    }
+   ]
+  },
+  "11": {
+   "baslik": "“Sezgisel, Işık Taşıyan ve İlham Veren Kişilik”",
+   "bolumler": [
+    {
+     "h": "İnsanlar Seni Böyle Görür",
+     "m": [
+      "Dışarıdan bakıldığında sadece zeki veya duyarlı değil, “sanki içsel bir ışığı olan” biri olarak algılanırsın. İnsanlar senin enerjinde bir derinlik, sezgisel bilgelik ve ruhsal bir çekim hisseder. “Farklı, etkileyici ve anlamlı” biri olduğun düşünülür."
+     ]
+    },
+    {
+     "h": "Masken (Dış Zırhın)",
+     "m": [
+      "Dünyaya genellikle sezgisel, derin ve farkındalıklı bir yüz sunarsın.",
+      "Konuşmaların çoğu zaman içgörülü, bakışların dikkatli ve anlam yüklüdür. Sessiz kaldığında bile ilham veren bir titreşimin olduğu düşünülür. Senin dışa yansıttığın maske çoğu zaman “içsel bir rehberlik taşıyan kişi” izlenimidir."
+     ]
+    },
+    {
+     "h": "Güçlü İzlenimlerin",
+     "m": [
+      "Spiritüel veya yüksek bilinçli biri gibi görünürsün.",
+      "Fikirlerin “ruh taşıyor” gibi etki bırakır.",
+      "Sezgisel farkındalığın dikkat çeker.",
+      "İnsanlara motivasyon ve umut veren biri olarak görülür.",
+      "Sözlerin, mimiklerin ve enerjin “ilahi frekanslı” hissedilebilir.",
+      "İnsanlar seni sadece duymakla kalmaz; hisseder."
+     ]
+    },
+    {
+     "h": "Yanlış Algı / Zayıf Yansıma Riski",
+     "m": [
+      "Fazla yoğun ya da “uçuk” algılanabilirsin.",
+      "İnsanlar seni “garip, anlaşılması zor veya mistik bir bulut içinde” görebilir.",
+      "Aşırı duyarlılığın zaman zaman gergin, huzursuz veya kırılgan gösterilebilir.",
+      "Sessizliğin “ukalalık” ya da “üstten bakma” gibi yorumlanabilir.",
+      "Çok sezgisel görünmen bazı kişilerde şüphe ya da mesafe yaratabilir."
+     ]
+    },
+    {
+     "h": "Dengeyi Kurmak İçin",
+     "m": [
+      "Sen zaten ışığı sezebilen ve bunu yansıtan bir varlıksın.",
+      "Bu ışığı sadece “ruhsal parlaklık” olarak değil; insanlarla bağ kuran sevgi dolu bir rehberliğe dönüştürdüğünde, sadece ilham veren değil, dönüşüm başlatan biri olursun.",
+      "İçsel bilgeliğini sıcaklıkla birleştirdiğinde, “ulaşılmaz vizyoner” değil; “yolu aydınlatan yol gösterici” olarak hatırlanırsın."
+     ]
+    }
+   ]
+  },
+  "22": {
+   "baslik": "“Gerçekliği Şekillendiren, Büyük Yapılar Kuran Usta Güç Kişiliği”",
+   "bolumler": [
+    {
+     "h": "İnsanlar Seni Böyle Görür",
+     "m": [
+      "Dışarıdan bakıldığında güçlü, stratejik ve etkisi uzun vadeye yayılan biri olarak algılanırsın. İnsanlar seni vizyon sahibi, toplumsal faydaya yönelik düşünen ve “hayata büyük projelerle iz bırakabilecek kişi” olarak görür."
+     ]
+    },
+    {
+     "h": "Masken (Dış Zırhın)",
+     "m": [
+      "Dış dünyaya hedef odaklı, planlı, yapıcı ve büyük resme odaklanan bir yüz yansıtırsın. Senin sessiz adımların bile zırhın çoğu zaman “sadece düşünüyor değil, inşa ediyor” mesajı taşır."
+     ]
+    },
+    {
+     "h": "Güçlü İzlenimlerin",
+     "m": [
+      "“Gerçekleri kontrol eden değil, yeniden şekillendiren” biri gibi görünürsün.",
+      "İnsanlar seni doğal bir sistem kurucu olarak hisseder.",
+      "Disiplin ve vizyonun birleşimi “usta liderlik enerjisi” izlenimi verir.",
+      "Yenilikçi ama aynı zamanda uygulanabilir fikirlerin dikkat çeker.",
+      "Ciddiyetin, stratejik bakış açın ve uzun vadeli planların saygı uyandırır."
+     ]
+    },
+    {
+     "h": "Yanlış Algı / Zayıf Yansıma Riski",
+     "m": [
+      "Gücün ve büyük düşünmen “erişilmez” veya “fazla iddialı” bir imaj yaratabilir.",
+      "Kontrol odağın “baskıcı” veya “duygusuz” olarak algılanabilir.",
+      "Yalnızca başarıya odaklanmış gibi görünmek soğukluk oluşturabilir.",
+      "Her şeyi büyük görmek, küçük detaylara duyarsız biri gibi yorumlanabilir.",
+      "Aşırı sorumluluk yüklenmen çevre tarafından “her şeyi ben bilirim” olarak algılanabilir."
+     ]
+    },
+    {
+     "h": "Dengeyi Kurmak İçin",
+     "m": [
+      "Senin dış dünya tarafından hissedilen gücün, aslında ruhsal bir misyonun fiziksel plana inmiş halidir.",
+      "Bu gücü sadece “inşa eden akıl” olarak değil, “dönüştüren bilinç” olarak sunduğunda; sadece büyük projeler değil, büyük anlamlar da yaratırsın.",
+      "O zaman insanlar sadece senden etkilenmez; seninle birlikte yükselirler."
+     ]
+    }
+   ]
+  },
+  "33": {
+   "baslik": "“Şefkatle Öğreten ve Kolektifi İyileştiren Usta Rehber Kişilik”",
+   "bolumler": [
+    {
+     "h": "İnsanlar Seni Böyle Görür",
+     "m": [
+      "İnsanlar seni yalnızca iyi biri olarak değil; derinden anlayan, kalplere dokunan, ilham veren ve yanındakilere huzur veren biri olarak algılar. Sözlerinde iyileştirici bir sıcaklık, duruşunda olgun bir bilgelik hissedilir."
+     ]
+    },
+    {
+     "h": "Masken (Dış Zırhın)",
+     "m": [
+      "Dış dünyaya çoğu zaman “sevgiyle yöneten bilge rehber” maskesiyle yansırsın. Sadece anlamaya değil, dönüştürmeye odaklı bir enerji yayarsın. Yardım etme arzun, çoğu zaman bir öğretmen ya da şifacı kimliğiyle görünmene neden olur."
+     ]
+    },
+    {
+     "h": "Güçlü İzlenimlerin",
+     "m": [
+      "İnsanlar seni “sadece konuşan değil, kalben anlayan” biri olarak görür.",
+      "Şefkatli yaklaşımın “iyileştirici bir alan” oluşturur.",
+      "Öğretici ama baskısız tavrın derin bir rehberlik izlenimi bırakır.",
+      "Varlığın, insanlara hem ruhsal hem duygusal güven sunar.",
+      "İçsel bilgelik, sezgisel empati ve güçlü iletişim birleşince seni “kollektif ruhun elçisi” gibi gösterir."
+     ]
+    },
+    {
+     "h": "Yanlış Algı / Zayıf Yansıma Riski",
+     "m": [
+      "Herkese yardım etme eğilimin “kurtarıcı kompleksi” olarak algılanabilir.",
+      "Fazla merhametli görünmek “kendini feda eden” biri olarak etiketlenmene yol açabilir.",
+      "Aşırı sorumluluk üstlendiğinde yorulmuş ya da kırılgan biri gibi görünmen mümkündür.",
+      "İnsanların yüklerini taşımaya çalışırken kendi sınırlarını silikleştirebilirsin.",
+      "Fazla fedakârlık dışarıda “kendini yok sayan biri” imajı yaratabilir."
+     ]
+    },
+    {
+     "h": "Dengeyi Kurmak İçin",
+     "m": [
+      "Sen kolektife şifa getirme potansiyeli taşıyan güçlü bir kalp merkezisin.",
+      "Ancak en saf şefkat, önce kendine gösterilen merhametten doğar.",
+      "Kendini sevgiyle güçlendirdiğinde, sadece insanlara iyi gelen biri değil; başkalarını kendi iç ışıklarına yönlendiren gerçek bir “usta rehber” haline gelirsin."
+     ]
+    }
+   ]
+  }
+ },
+ "tam": {
+  "1": {
+   "baslik": "",
+   "bolumler": [
+    {
+     "h": "Kader Sayısı",
+     "m": [
+      "Numara 1 insanları, orijinallik, yaratıcılık ve işleri gerçekleştirme yeteneği gibi yeteneklere sahiptir.",
+      "Bu yetenekleri kullanarak, büyük girişimciler olurlar ve çok başarılı olma potansiyeline sahiptirler.",
+      "1’ler, sosyal veya profesyonel olarak büyük bir şeyin lideri olma kapasitesine sahiptir."
+     ]
+    }
+   ]
+  },
+  "2": {
+   "baslik": "",
+   "bolumler": [
+    {
+     "h": "Kader Sayısı",
+     "m": [
+      "Numara 2 insanları, o kadar çok arkadaş edinirler ki genellikle sahne arkasında ipleri çekme yeteneğini geliştirirler.",
+      "Onlar diplomatlardır ve barış sağlama konusunda uzmandırlar. Takım içinde en iyi şekilde çalışırlar ve genel başarıları çoğu zaman \"kimi tanıdıklarıyla\" ilişkilidir.",
+      "Daha güçlü biriyle iş birliği yaptıklarında ise daha da başarılı olurlar."
+     ]
+    }
+   ]
+  },
+  "3": {
+   "baslik": "",
+   "bolumler": [
+    {
+     "h": "Kader Sayısı",
+     "m": [
+      "Numara 3 insanları, yazma, konuşma, şarkı söyleme, oyunculuk, öğretme, satış, tasarım yapma ve müzik besteleme gibi sanat alanlarında güçlü yetenekler sergilerler.",
+      "Yaratıcı kelimeleri ve fikirleriyle başkalarını ilham verme ve motive etme yeteneğine doğuştan sahiptirler.",
+      "Numara 3 insanları, sanatsal hedeflerine odaklandıklarında mutluluk bulurlar.",
+      "Performans alanında en yüksek potansiyele sahip olan 3'ler, gelecekte ünlü olma şansına sahiptir."
+     ]
+    }
+   ]
+  },
+  "4": {
+   "baslik": "",
+   "bolumler": [
+    {
+     "h": "Kader Sayısı",
+     "m": [
+      "Numara 4 insanlar, doğası gereği son derece sistematiktir. Düzenli bir kurumsal ortamda başarılı olurlar ve proje yönetimi, idarecilik ve organizasyon becerileri gerektiren her alanda iyi performans gösterirler.",
+      "Ayrıca harika cerrahlar, mimarlar, mühendisler, müzisyenler ve öğretmenler olma potansiyeline sahiptirler.",
+      "4'ler, elle yapılan işlerde yetenekli olup yapı, tasarım ve ritim konularında içgüdüsel bir anlayışa sahiptirler."
+     ]
+    }
+   ]
+  },
+  "5": {
+   "baslik": "",
+   "bolumler": [
+    {
+     "h": "Kader Sayısı",
+     "m": [
+      "Numara 5 insanlar genellikle çeşitli yetenekler ve becerilerle kutsanmışlardır ve aynı anda birkaç kariyer sürdürebilme potansiyeline sahiptirler.",
+      "En büyük hayalleri, mümkün olduğunca seyahat edip deneyim kazanmaktır.",
+      "5'ler, insan doğasına sonsuz bir ilgi duyan felsefi bireylerdir.",
+      "En güçlü yetenekleri, geleneksel eğitimde öğretilemeyecek türden bir bilgeliği aktarmaktır."
+     ]
+    }
+   ]
+  },
+  "6": {
+   "baslik": "",
+   "bolumler": [
+    {
+     "h": "Kader Sayısı",
+     "m": [
+      "Numara 6 insanlar, başkalarının ruhunu özellikle zor zamanlarda yükseltme konusunda doğuştan gelen bir yeteneğe sahiptirler.",
+      "Doktor, hemşire, psikolog gibi mesleklerde başarılı olurlar ve yaşlılara, hastalara veya ihtiyaç sahiplerine bakmayı gerektiren her türlü işte iyi performans gösterirler.",
+      "En büyük potansiyelleri, hasta bireylerin veya toplulukların dengesini yeniden sağlamakta yatmaktadır."
+     ]
+    }
+   ]
+  },
+  "7": {
+   "baslik": "",
+   "bolumler": [
+    {
+     "h": "Kader Sayısı",
+     "m": [
+      "Numara 7 insanlar genellikle dahi olarak kabul edilirler. Üstün zekaları sayesinde, çoğu zaman başkalarıyla konuşmayı bile önemsemezler.",
+      "Bilim, edebiyat veya metafizik alanlarında başarılı olabilirler ve aynı zamanda okült, sosyal antropoloji veya din gibi konulara gizli bir tutku besleyebilirler.",
+      "7'ler, her zaman yeni fikirler yaratmaya veya kendilerine eşlik edecek kadar zeki birini bulmaya çalışırlar."
+     ]
+    }
+   ]
+  },
+  "8": {
+   "baslik": "",
+   "bolumler": [
+    {
+     "h": "Kader Sayısı",
+     "m": [
+      "Numara 8 insanlar, diğer sayılar tarafından ulaşılamayacak bir doğuştan para kazanma yeteneğine sahiptirler.",
+      "İş dünyasında veya diğer güçlü mesleklerde önemli başarılar elde etme potansiyeline sahip olmalarına rağmen, birçok 8'li genellikle varlıklı ailelerde doğarlar.",
+      "Numara 8'ler genellikle başarılı bankacılar, borsa brokerleri ve muhasebeciler olurlar; ancak gerçekte, satın alacak veya satacak bir şey verildiği sürece her alanda başarılı olabilirler.",
+      "Ayrıca karma yasaları bilincini oluşturma ve adaleti sağlama konusunda yeteneğe sahiptir."
+     ]
+    }
+   ]
+  },
+  "9": {
+   "baslik": "",
+   "bolumler": [
+    {
+     "h": "Kader Sayısı",
+     "m": [
+      "Numara 9 insanların en yüksek yeteneği aydınlanmayı elde etmektir ve kaderleri genellikle insani yardım alanında yatar.",
+      "Öğretmen, danışman ve din adamı olarak başarılı olurlar.",
+      "Çoğu 9'lu, nazik, düşünceli ve merhametlidir ve genellikle edebi veya sanatsal bir güce de sahip olurlar."
+     ]
+    }
+   ]
+  },
+  "11": {
+   "baslik": "",
+   "bolumler": [
+    {
+     "h": "Kader Sayısı",
+     "m": [
+      "Numara 11 insanlar, ruhsal bilgiyle doludur ve genellikle vizyonlarıyla dünyayı dönüştürme ihtiyacı hissederler.",
+      "Çoğu, din adamları, tarot okuyucuları, astrologlar, metafizikçiler, ışık işçileri veya Reiki ustaları gibi okült veya dini mesleklerle ilgilenir.",
+      "Hayattaki en büyük potansiyelleri, başkalarını gerçek benliklerine aydınlatmaktır."
+     ]
+    }
+   ]
+  },
+  "22": {
+   "baslik": "",
+   "bolumler": [
+    {
+     "h": "Kader Sayısı",
+     "m": [
+      "Numara 22, \"Usta İnşaatçı\" olarak adlandırılır çünkü dünyasal düzlemde heyecan verici şeyler manifest etme yeteneğine sahiptirler.",
+      "Genellikle sosyal, finansal veya dini nitelikte bir imparatorluk inşa ederek bunu başarırlar.",
+      "Olumsuz bir düşünce veya görüntünün olasılıkları nasıl yok edebileceğini anlayan manifestasyon ustalarıdır.",
+      "En büyük potansiyelleri ideal kavramları hayata geçirecek şekilde gerçekleştirme kapasitesine sahiptirler."
+     ]
+    }
+   ]
+  },
+  "33": {
+   "baslik": "",
+   "bolumler": [
+    {
+     "h": "Kader Sayısı",
+     "m": [
+      "Tam Kulvar, ismin tüm harflerinin toplamıdır; toplam indirgenirken 11, 22 ve 33 usta sayı olarak bırakılır.",
+      "33'ün öne çıkan temaları şefkat, özgecilik ve şifadır; derin empati, öğretme becerisi ve besleyici bir ruh taşırlar.",
+      "Bazı numeroloji gelenekleri 33'ü usta sayı olarak kabul etmez; bu durumda 6'nın özellikleriyle okunur."
+     ]
+    }
+   ]
+  }
+ }
+}
