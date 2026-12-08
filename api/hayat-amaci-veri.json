@@ -1,0 +1,869 @@
+{
+ "nitelikler": [
+  {
+   "no": "1",
+   "ad": "Yaratıcılık ve Güven"
+  },
+  {
+   "no": "2",
+   "ad": "İşbirliği ve Denge"
+  },
+  {
+   "no": "3",
+   "ad": "İfade ve Duyarlılık"
+  },
+  {
+   "no": "4",
+   "ad": "Sağlamlık ve Süreç"
+  },
+  {
+   "no": "5",
+   "ad": "Özgürlük ve Disiplin"
+  },
+  {
+   "no": "6",
+   "ad": "Vizyon ve Kabul"
+  },
+  {
+   "no": "7",
+   "ad": "İtimat ve Açıklık"
+  },
+  {
+   "no": "8",
+   "ad": "Etki ve Bolluk"
+  },
+  {
+   "no": "9",
+   "ad": "Doğruluk ve Bilgelik"
+  },
+  {
+   "no": "0",
+   "ad": "İçsel Yetenekler"
+  }
+ ],
+ "genelOzellikler": [
+  [
+   "1–9 sayıları",
+   "Her biri farklı bir renk tonu / enerji özelliği taşır."
+  ],
+  [
+   "0 sayısı",
+   "Kendi başına renk değil; diğer sayıların yoğunluğunu artıran, etkisini güçlendiren bir unsur."
+  ],
+  [
+   "Sol sayılar",
+   "Daha az yoğunluk ve etkiye sahiptir."
+  ],
+  [
+   "Sağ sayılar",
+   "Daha fazla yoğunluk ve etkiye sahiptir."
+  ],
+  [
+   "Tek haneli sayı",
+   "Tek bir renk/yoğunluk tüm tabloyu kaplar."
+  ],
+  [
+   "Toplam yollar",
+   "20. ve 21. yüzyılda doğan herkes için 45 farklı yaşam tonu / hayat yolu vardır."
+  ]
+ ],
+ "baslayan": {
+  "1": {
+   "temelDers": "Kendi ayakları üzerinde durmayı ve bağımsız olmayı öğrenmek.",
+   "deneyimler": [
+    "Erken yaşta baba kaybı veya babanın evden uzaklaşması.",
+    "Anne-baba ayrılığı ya da çocuklukta yalnız hissetme.",
+    "Bedensel olarak ayak ve bacak bölgesinde kırık ya da zedelenme riski.",
+    "Hayat boyunca güçlü olmayı, liderlik etmeyi ve kendi kararlarını vermeyi öğrenirler"
+   ]
+  },
+  "2": {
+   "temelDers": "İlişkilerde alma-verme dengesi ve empati geliştirmek.",
+   "deneyimler": [
+    "Sevgisiz ya da duygusal mesafenin olduğu ortamlarda büyümek.",
+    "Anne ile mesafe veya duygusal bağ kuramama.",
+    "Annenin aşırı fedakâr ve verici olması; çocukta borçluluk duygusu yaratabilir.",
+    "İlişki sorunları ve duygusal bağımlılıklar yaşanabilir.",
+    "Cinsel bölge hassasiyeti, istismar ya da sınır ihlali konularına dikkat."
+   ]
+  },
+  "3": {
+   "temelDers": "Duyguları ifade etmek, deneyimleri paylaşmak ve öğretici olmak.",
+   "deneyimler": [
+    "Hareketli, tartışmalı, gürültülü aile ortamlarında büyümek.",
+    "Güçlü bir öğretme ve ifade etme yeteneği gelişir.",
+    "Aldatma, aldatılma, yalan gibi deneyimlerle dürüstlüğü öğrenirler.",
+    "Duygularla bağ kurmakta zorlanabilirler.",
+    "Mide bölgesi hassasiyeti, sözel veya fiziksel şiddet etkilerine dikkat."
+   ]
+  },
+  "4": {
+   "temelDers": "Sabır, güven, köklenme ve istikrar geliştirmek.",
+   "deneyimler": [
+    "Anne karnında beklenmedik bir çocuk olarak algılanmak.",
+    "Cinsiyetin beklentiden farklı olması ya da zor doğum koşulları.",
+    "Önceki bir çocuğun ölümü sonrası korku içinde doğum yapılması.",
+    "Bazı durumlarda tecavüz sonucu doğum (çocuğun istenmediğini hissetmesi).",
+    "Bu koşullar kök çakranın zayıf olmasına, güven duygusu eksikliğine yol açabilir.",
+    "İş ve evlilikte köklenme ve sabır geliştirmek zorlaşabilir.",
+    "Güven kaybı, gelecek korkusu ve dikkatsizlik nedeniyle kaza eğilimi görülebilir."
+   ]
+  }
+ },
+ "eksik": {
+  "1": {
+   "baslik": "Güven duygusu eksikliği",
+   "aciklama": "Başlangıçta yaratıcı olmak için gereken içsel güven yoktur."
+  },
+  "2": {
+   "baslik": "Aşırılık ve geri çekilme",
+   "aciklama": "Önce aşırı işbirliği yapar, sonra geri çekilir."
+  },
+  "3": {
+   "baslik": "Kendine güven eksikliği",
+   "aciklama": "Doğal davranmakta, duygularını göstermekte zorlanır."
+  },
+  "4": {
+   "baslik": "Süreç eksikliği",
+   "aciklama": "Süreci göz ardı ettiği için sağlamlık kaybolur."
+  },
+  "5": {
+   "baslik": "Özgürlük eksikliği",
+   "aciklama": "Odaklanamadığı için özgürlüğünü yaşamakta zorluk çeker."
+  },
+  "6": {
+   "baslik": "Mükemmeliyetçilik ve öz eleştiri",
+   "aciklama": "Başkalarını yargılarken kendini de sertçe eleştirir."
+  },
+  "7": {
+   "baslik": "Güvensizlik",
+   "aciklama": "Düşünce ve duygularını açacak kadar güven duymaz."
+  },
+  "8": {
+   "baslik": "Çelişkili bolluk algısı",
+   "aciklama": "Bolluğu arzulasa da karışık duygular yüzünden eyleme geçemez."
+  },
+  "9": {
+   "baslik": "Engeller ve katılık",
+   "aciklama": "Aşırı mantık, aceleci veya katı eylemler doğruluğu saptırır."
+  }
+ },
+ "ifade": {
+  "1": {
+   "ad": "Yaratıcılık ve Güvenlik",
+   "olumlu": "Yüksek enerjiyi ve ilhamı yaratıcılığa ve hizmete kanalize eder; kendini güvenli hisseder.",
+   "olumsuz": "Kendini tıkanmış, saplanıp kalmış, hüsrana uğramış hisseder; kendini daha aşağı, rahatsız, uyuşuk ve güvensiz hisseder. Farklı olmaktan korkar."
+  },
+  "2": {
+   "ad": "İşbirliği ve Denge",
+   "olumlu": "Kişisel sınırlarıyla ilgili net bir duyguya sahiptir; kendini ve diğer insanları eşit ölçüde destekler.",
+   "olumsuz": "Kendini ezilmiş hisseder; direnç gösterir, tepkisel davranır; başlangıçta aşırı yardım eder ve sonra birden geri çekilir."
+  },
+  "3": {
+   "ad": "İfade ve Duyarlılık",
+   "olumlu": "Yürekten gelen ve manen yükseltici bir ifadeye sahiptir; ilham, duyarlılık ve neşeyle iletişim kurar.",
+   "olumsuz": "Kendini depresif ve hayal kırıklığına uğramış hisseder; aşırı duyarlıdır; yakınır ve eleştirir; kendinden kuşku duyar."
+  },
+  "4": {
+   "ad": "Sağlamlık ve Süreç",
+   "olumlu": "İyi hazırlanır ve adım adım ilerler; başladığı işi sabırla sürdürür ve sonuçlandırır; mantık ve duyguyu dengeler.",
+   "olumsuz": "Hedefe hemen ulaşmak ister ve süreçte gerekli adımları atlar; hırslı ve sabırsızdır; kafası karışıktır; istikrarsızdır, başladığı işi sonuçlandıramaz."
+  },
+  "5": {
+   "ad": "Özgürlük ve Disiplin",
+   "olumlu": "Çok yönlü yeteneklerini odaklanmış biçimde kullanır; bağımsızlık kazanmak için disiplin uygular.",
+   "olumsuz": "Aşırı bağımlılık ve bağımsızlık arasında gidip gelir; dağınık bir haldedir; çok fazla şey yapmaya çalışır; blöf yapar ve -mış gibi davranır."
+  },
+  "6": {
+   "ad": "Vizyon ve Kabul",
+   "olumlu": "Büyük tabloyu görür; bağlayıcıdır ve sabırlıdır; mükemmeliyetçiliğe düşmeden çok iyi işler yapar; kendini ve başkalarını oldukları gibi kabul eder.",
+   "olumsuz": "Aşırı eleştireldir; kendini ve başkalarını mükemmeliyetçi standartlara göre yargılar; küçük ayrıntılarda kaybolur."
+  },
+  "7": {
+   "ad": "İtimat ve Açıklık",
+   "olumlu": "En derin hislerine itimat eder; kalbini açıp duygusal riskler alır; hislerini paylaşacak kadar başkalarına güven duyar.",
+   "olumsuz": "Kendini içerlemiş, ihanete uğramış, paranoyak hisseder; zihnini kalkan olarak kullanır; kendine ve başkalarına güvenmez, komplo teorileri üretir."
+  },
+  "8": {
+   "ad": "Etki ve Bolluk",
+   "olumlu": "Aktif ve stratejiktir; bolluk ve etki yaratır; nimetleri cömertçe ve akıllıca paylaşır.",
+   "olumsuz": "Para, güç, kontrol ve otoriteden kuşku duyar; zihni onlarla meşguldür; kendini sabote eder."
+  },
+  "9": {
+   "ad": "Doğruluk ve Bilgelik",
+   "olumlu": "Yüksek prensiplerle uyum içinde yaşar; kendisi örnek olur; derinlik, karizma ve bilgelik sergiler.",
+   "olumsuz": "Yüksek amacı gözden kaçırır; kendini yalnız ve kopuk hisseder; zihnine hapsolur; kalp ve sezgi rehberliğini yitirir."
+  },
+  "0": {
+   "ad": "İçsel Yetenekler",
+   "olumlu": "Duyarlılık, kuvvet, etkileyici ifade ve sezgi yeteneklerini başkalarının hizmetinde, yüksek amaçlar için kullanır.",
+   "olumsuz": "Aşırı duyarlı ve sinirlidir; inatçıdır; alaycı ve serttir; hayaller, duygular ve sezgiler yüzünden kafası karışıktır."
+  }
+ },
+ "tekamul": {
+  "1": {
+   "zayif": "Güvensizlik ve bağımlılık",
+   "guclu": "Yaratıcılık ve güvenlik"
+  },
+  "2": {
+   "zayif": "Aşırı sorumluluk üstlenme ve içe kapanma",
+   "guclu": "Denge ve diplomasi"
+  },
+  "3": {
+   "zayif": "Depresyon ve manipülasyon",
+   "guclu": "Etkileyici ifade ve sezgi"
+  },
+  "4": {
+   "zayif": "İstikrarsızlık ve kararsızlık",
+   "guclu": "Güvenilirlik ve düzen"
+  },
+  "5": {
+   "zayif": "Melodram ve başkalarına bağımlılık",
+   "guclu": "Dirayet ve özgüven"
+  },
+  "6": {
+   "zayif": "Hayal kırıklığı ve eleştiri",
+   "guclu": "Geniş görüş ve kabul"
+  },
+  "7": {
+   "zayif": "Paranoia ve soyutlanmışlık",
+   "guclu": "İçgörü ve açıklık"
+  },
+  "8": {
+   "zayif": "Kendini aldatma ve fırsatçılık",
+   "guclu": "Muktedirlik ve cömertlik"
+  },
+  "9": {
+   "zayif": "İkiyüzlülük ve bağnazlık",
+   "guclu": "Doğruluk ve bilgelik"
+  },
+  "0": {
+   "zayif": "İçsel korkular ve aşırı duyarlılık",
+   "guclu": "Uyum sağlama ve hizmet"
+  }
+ },
+ "maskeler": {
+  "1": {
+   "dis": "Güvenli, sakin, hatta soğuk görünebilir. Rekabetçi ve bağımsız bir duruş sergiler.",
+   "catisma": "Altta yatan güvensizlik, aşağılık kompleksi ve yalnız kalma korkusu."
+  },
+  "2": {
+   "dis": "Dengeli ve analitik görünür. Katı ve sorumlu bir imaj sergiler.",
+   "catisma": "İçsel çatışmalar, evet-hayır arasında kalma, stres ve başkalarına kusur bulma."
+  },
+  "3": {
+   "dis": "Güvenli, neşeli, iyimser bir imaj verir. Mantıklı ve entelektüel görünebilir.",
+   "catisma": "Derin kuşkularını ve depresyonunu gizler, hassas duygularını saklar."
+  },
+  "4": {
+   "dis": "Her şeyi anlamış ve çözmüş gibi görünür; analitik ve düzenli bir duruş sergiler.",
+   "catisma": "İçsel karışıklık, uyumsuzluk korkusu; aceleci kararlar verme eğilimi."
+  },
+  "5": {
+   "dis": "Bağımsız ve özgüvenli görünür.",
+   "catisma": "Aslında yardıma ihtiyaç duyar, bağımlılık yaratabilir; dikkati dağılır, yüzeysellik eğilimi vardır."
+  },
+  "6": {
+   "dis": "Soğukkanlı, güler yüzlü, nazik ve düşünceli görünür.",
+   "catisma": "Yüksek standartlarla yargılama eğilimi; yüzeyin altında öfke ve hayal kırıklığı."
+  },
+  "7": {
+   "dis": "Kendinden emin, kararlı görünür.",
+   "catisma": "Altta güvensizlik ve inançsızlık; ani kararlarla kendini korumaya çalışır, içsel dünyasında kaygı yaşar."
+  },
+  "8": {
+   "dis": "Pasif, sakin, kontrol ediyormuş gibi görünür.",
+   "catisma": "Karışık mesajlar verir; güç, başarı ve otoriteye aşırı bağlılık ve hüsran korkusu."
+  },
+  "9": {
+   "dis": "Derin, karizmatik, güçlü görüşlere sahip görünür. Liderlik enerjisi taşır.",
+   "catisma": "Kimlik belirsizliği, başkalarının görüşlerinden etkilenme; yüksek prensiplere uygun yaşamakta zorlanma."
+  }
+ },
+ "cakraYorum": {
+  "1": [
+   "Yaratıcı enerjilerini pozitif biçimde dışa vurmak için buradalar.",
+   "Enerji bloke olduğunda, negatif faaliyetlere yönelim ve bağımlılıklar gelişebilir.",
+   "Cesaretle yeni yollar denemek ve inisiyatif almak gerekmektedir.",
+   "Enerjisi yüksek bireyler, doğanın dinamik gücünden etkilenir ve liderlik eğilimleri gösterirler.",
+   "Hata yapma ve engelleri aşma becerileri önemlidir.",
+   "Enerji hareket etme motivasyonu sağlar; spor ve aktif yaşam önemlidir.",
+   "Pasiflik düş kırıklığına yol açar; yüzeysel uğraşlara yönelim ve düş kırıklığı olur.",
+   "Cinsel enerjiyle yaratıcı enerji paraleldir; negatif durumda sağlık sorunları gelişebilir.",
+   "Güven tesis etmek zordur, rekabet ve tartışmalarda agresifleşebilirler, taktir isterler.",
+   "Hızlı sonuç alma isteği, hayal kırıklığına yol açabilir.",
+   "Pratik uygulamalar güveni artırır; yeni başlangıçlar reddedilirse sorunlar ortaya çıkar.",
+   "Yaratıcı olarak aktif çalıştıklarında aura genişler; işkolik veya kariyerist kimlik gelişebilir.",
+   "Sürüye dahil olmak istemezler."
+  ],
+  "2": [
+   "Sorumluluk sınırlarını belirleme ve uyum içerisinde çalışma amacı.",
+   "Denge sağlamak için iç çelişkileri ve uyumsuzlukları çözme gerekliliği.",
+   "Empati ve olayların her iki yanını anlama kapasitesi yüksek; kararsızlık sorunları yaşayabilirler.",
+   "Aşırı verici ve başkalarının duygularına önem veren tutumlar sergileyebilirler.",
+   "Pozitif olduklarında diplomat, arabulucu ve hizmet etmeyi seven bireylerdir.",
+   "Dinleme ve anlama sanatında doğuştan ustadırlar; liderlikten ziyade takip etmeyi tercih ederler.",
+   "Başkalarına yararlı olma arzusu; kendi ihtiyaçlarını göz ardı etme eğilimi.",
+   "Aşırı duygusallık ve özveri, kölelik hissine yol açabilir.",
+   "Fedakarlık karşılıksız kaldığında duygusal iflas riski.",
+   "Yaranma ve katlanma duyguları çatışmalara yol açabilir.",
+   "İkinci çakra aşırı hassas; sevgi temelli olmayan ilişkilere girme riski.",
+   "İhtiyaçları açıkça ifade edememe; uyumsuzluklar oluşabilir.",
+   "Kendini affetme ve arzuları kabul etme gerekliliği.",
+   "\"Evet\" ve \"hayır\" deme bilincine varma.",
+   "Aşağılık kompleksinden kurtulma ve denge yasasına uyum sağlama.",
+   "İsimleri bilinmeyen kahramanlar olarak hizmet etme; günlük rutin işlerle doyuma ulaşma."
+  ],
+  "3": [
+   "Duygusal hassasiyetlerini sanatsal ifade ile şekillendirmek için buradadırlar.",
+   "Pozitifken hitabet sanatında ustalaşarak sevilirler; negatifken dedikoducu ve kibirli hale gelirler.",
+   "Kaygılardan uzak, yaşama sevinciyle hareket ederler; yaratıcılık engellendiğinde panik atak ve korkular yaşayabilirler.",
+   "İfade biçimlerini bir silah gibi kullanarak hasar verebilirler.",
+   "El sanatları gibi hobiler, meditasyon etkisi yapar.",
+   "Duygularını dürüstçe paylaşma ihtiyacı duyarken, başkalarını da cesaretlendirmelidirler.",
+   "Tamamen pozitife geçtiklerinde kitlelere ilham verebilirler; yaşamı tiyatro sahnesi gibi görürler.",
+   "Aşırı egoist veya tek taraflı enerji akışı içinde olabilirler; rol çalma riski taşırlar.",
+   "Üçüncü çakradaki ısrar, altıncı çakrayı aktive etme çabasıdır; eleştiriyi kaldıramazlar.",
+   "İfade engellendiğinde manik depresif durumlar yaşayabilirler; yazmak bu durumu aşmalarına yardımcı olur.",
+   "Empati ile öğretici olma kapasitesine sahiptirler.",
+   "Maddi başarıları mutluluklarının kaynağı olan mesleklere bağlıdır.",
+   "Duygu farkındalığı geliştirmeleri önemlidir; \"Şu anda ne hissediyorum?\" sorusunu sormalıdırlar.",
+   "Egolarını hafife alarak bilgeliğe yükselebilirler.",
+   "Konsantrasyon ve sabır ile belirli konulara yoğunlaşarak başarıya ulaşabilirler.",
+   "Disiplinli olmak ve iradelerini göstermek zorundadırlar."
+  ],
+  "4": [
+   "Hedeflerine sabır ve sebatla ulaşmayı amaçlarlar.",
+   "Zorluklar karşısında kararlı bir inançla ilerlemeyi öğrenirler.",
+   "Hedeflere ulaşmak için sadeleşme ihtiyacı doğar; hazırlık yapmadan harekete geçmemelidirler.",
+   "Bağlanma, adanma ve fedakarlık gibi değerlerin koruyucusudurlar.",
+   "Pozitifken saygılı hizmetkarlar ve disiplinli emekçiler olarak toplumda yer alırlar.",
+   "Negatif durumda dar görüşlülük, inatçılık ve sert tavırlar sergileyebilirler.",
+   "Fiziksel yapıları genellikle kuvvetli; kalp rahatsızlıklarına eğilimleri vardır.",
+   "Aşırı ciddiyetleri nedeniyle sevgi alımında tıkanıklık yaşayabilirler.",
+   "Kalp, sorunları aşma ve duyguları arıtma işlevi görür; farkındalık artırılmalıdır.",
+   "Dördüncü çakrayı açmakta zorluk çekerler; kabul ve teslimiyet problemleri yaşayabilirler.",
+   "Dayanma kapasiteleri, verimsiz ilişkilere bağlı kalmalarına yol açabilir.",
+   "Sağlamlık ve katılık arasında denge arayışı; beşinci çakranın erdemleriyle mümkündür.",
+   "Saldırganlık eğilimleri spor ve meditasyonla aşılabilir."
+  ],
+  "5": [
+   "Deneyim çeşitliliği ile özgürlüğü keşfetmek için buradadırlar.",
+   "Olaylar ve kültürler arası köprü kurarak tam doyuma ulaşmayı hedeflerler.",
+   "Dış dünyada özgürlük arayışı, içsel bağımsızlık mücadelesine dönüşebilir.",
+   "Yoğun zihinsel merak, tatminsizlik ve bağımlılıklara yol açabilir.",
+   "Özgürlük, başkalarının özgürlüğünü engellemeden tercih yapma kontrolü ile tanımlanır; bu modern bir yanılsamadır. Esas özgürlük zihinseldir.",
+   "İlahi bir tasarım ve düzenin varlığı kabul edilmelidir; bu, yaşamın yönlendirilmesini sağlar.",
+   "Her kavramın zıddı ile var olması, aşırılıklara yol açar; gerçek özgürlük disiplinle elde edilir.",
+   "Astral beden, ilgi alanlarına göre kanalize olur; çeşitli fikirlere ihtiyaç duyarlar.",
+   "Bağlanmaktan ve sorumluluk almaktan kaçınarak tatmin bulamazlar.",
+   "\"Eksik kalan bir şey var.\" duygusu, bağımlılıklara yönelmelerine neden olur.",
+   "Şimdiki anda demirleme kapasitesini artırmak önemlidir; bu deneyim çeşitliliğini fark etmeye yardımcı olur.",
+   "Yapay yollarla astral serbestleşmeye çalışmak, psişik saldırılara yol açabilir.",
+   "Kundalininin uyanması(yoga ve meditasyon ile ruhsal farkındalık), algının genişlemesine yol açabilir; bu, deneyimlenebilir.",
+   "Negatif durumda başkalarını suçlama eğilimleri vardır; boğaz rahatsızlıkları yaşayabilirler.",
+   "Pozitifken, çok yönlü ama derinleşmiş, neşeli ve hızlı düşünen bireyler olurlar.",
+   "Esaretin zihin hali olduğunu kavramışlardır."
+  ],
+  "6": [
+   "Altıncı çakra üzerinde çalışan bireyler, ideallerini mevcut gerçeklikle uzlaştırmayı amaçlarlar.",
+   "İlahi İrade Yasalarının işleyişini anlamaları gerekmektedir.",
+   "İdrak, sağ beynin sanatsal zekasını temsil eder; mükemmel bir Altın Çağ hayali taşırlar.",
+   "Güzellik arayışı, içsel dünya algısında mutlak sevgiye ulaşmayı hedefler.",
+   "Sürekli eleştirel bir bakış açısıyla hareket etmek, gerçekliği inkar anlamına gelir.",
+   "Yüksek standartlar, iç baskı ve eleştiriyi kaldıramama sorunlarına yol açar.",
+   "Kıyaslama mantığını bırakıp cesaretle ilerlemeleri önemlidir.",
+   "Pozitifken sevgi dolu, idealist ve sorumluluk sahibi bireylerdir.",
+   "Gönül gözü, altıncı çakranın açılması için aşk ve kendinden geçme gereklidir.",
+   "Altıncı çakrayı sıfırdan açarken çukura düşme riski vardır.",
+   "Korku ve kaygılar, olumsuz tavırlara ve zorbalığa yol açabilir.",
+   "Keyifli olduklarında iyi birer danışman ve koruyucudurlar; keyifleri kaçtığında negatif enerji yayabilirler.",
+   "Bedensiz varlıklar, korkularımızdan beslenir; bu durum bilgi ve sevgiye geçişi engeller.",
+   "Kusursuzluk yasasının idrak edilmesi önemlidir; evrende işleyen adalet ve güç aşk (ışık) olarak tanımlanır.",
+   "Aşkın gözlemlenmesi, gönül gözünün açılmasına yardımcı olur."
+  ],
+  "7": [
+   "Derin özleriyle buluşarak güvene ulaşmayı ve diğer varlıklara katkıda bulunmayı amaçlarlar.",
+   "Yedinci çakra, ruhsal aydınlanmanın gerçekleştiği nokta olarak tanımlanır.",
+   "İlahi İrade Yasalarının işleyişini anlamak, bu çakranın açılışı için önemlidir.",
+   "Doğru ile yanlışı ayırt edebilmek için bilgiye ulaşmak çok önemlidir.",
+   "Çukura düşme riski; iç gözlem, derin meditasyon ve bilimsel araştırma gerektirir.",
+   "Teorik yasaların pratikte deneyimlenmesi önemlidir; aksi takdirde negatif durumlarla karşılaşabilirler.",
+   "Pozitifken sakin, huzurlu ve analitik zekası güçlü bireylerdir; eleştiriden hoşlanmazlar.",
+   "Yalnız hissetmemeyi öğrenmeleri ve ustalıklarını ortaya çıkarmaları gerekir.",
+   "Acı çekmeden olgunlaşamayacaklarını kabul etmelidirler.",
+   "Yüksek dozda kitap okuma ihtiyacı duyarlar; ruhsal gelenek bulmadan huzur bulamazlar.",
+   "Yasayı savunan ya da yasa karşıtı konumda olma ikilemi yaşarlar.",
+   "Gündelik ibadet pratiği ve enerjilerin dansını deneyimleme ihtiyacı vardır.",
+   "Doğuştan mistiktirler; meditasyon, stresle başa çıkmanın acil eylem planı olmalıdır.",
+   "Dinlerin özündeki ulvi unsurların pratik boyutlarını çalışmalıdırlar.",
+   "Doğada meditasyon, ruhsal gelişimlerinde önemli bir rol oynar.",
+   "Bilgi düzeyi kritik eşiği aşmadan bilgeliğe ulaşamazlar."
+  ],
+  "8": [
+   "Bolluk ve bereketi toplum yararına kullanmayı amaçlarlar.",
+   "Maddi başarı ve saygınlık kazanma arzularını adaletli dağılım için kanalize etmelidirler.",
+   "Güç elde ettiklerinde, açgözlülük ve zorbalık tuzaklarına düşmemeleri gerekmektedir.",
+   "Enerjetik altyapı sağlanmadan mal ve mülk edinmek, sorunlar ve psişik vampirlerle karşılaşmaya neden olabilir.",
+   "Hayat planı önceden tasarlanmış olsa bile, bolluk ve bereket kolayca elde edilmez.",
+   "Karma yasalarını ve ilahi adaleti anlama kapasiteleri yüksektir.",
+   "Pozitif durumda, güçlü bir muhakemeye sahip, yönetmeyi seven bireylerdir; başkalarına yardım etmeyi unutmamalıdırlar.",
+   "Negatif durumda maddiyatçılık, tanınma arzusu ve zorbalık eğilimleri gelişir.",
+   "Güç ve iktidar sembollerine karşı öfke ve yıkıcılık geliştirebilirler.",
+   "Aşırı zihinsel faaliyet, psikolojik rahatsızlıklara yol açabilir.",
+   "Gücü bir amaç değil, araç olarak görmelidirler; zenginlik paylaştıkça artar.",
+   "Üst düzey bürokratlar veya iş insanları olabilecekleri gibi, hapishaneleri doldurabilirler.",
+   "İktidar dengesini sağlamak önemlidir; sürekli dengeyi korumalıdırlar.",
+   "Sürekli gelişim ve ekonomik büyümeye bağımlı kalırlarsa, yıkıma uğrayabilirler.",
+   "Başarıya ulaşırken başkalarını hiçe saymamalıdırlar; karşılıksız vermeyi öğrenmelidirler.",
+   "Nimetlerin akıp geçmesine olanak tanımalı, kendi çıkarlarını gözetmemelidirler.",
+   "Hayrın ve şerrin Allah’tan geldiği bilinci ile hareket etmeli, adalet için savaşmak yerine kendilerini ilahi adalete teslim etmelidirler."
+  ],
+  "9": [
+   "Ruh, zihin ve beden bütünlüğünü sağlamayı ve başkalarına ilham vermeyi amaçlarlar.",
+   "Bu çakra, duyguların, düşüncelerin ve sezgilerin harmanlandığı sentez aşamasıdır.",
+   "Pozitif durumda, bilgi ve deneyimlerini paylaşarak evrensel kaynaklara güven duyarlar.",
+   "Spiritüel geleneğe bağlandıklarında, evrensel yasaların bedenlenmiş hali olurlar.",
+   "Geniş ve çekici auraları sayesinde topluluklara liderlik edebilirler.",
+   "Negatif durumda, sevgiyi evrenden almak yerine insanlardan toplamaya çalışırlar.",
+   "Duygusal dengeyi kaybedip savrulabilirler; kötülük karşısında mücadele etmektense kaçmayı tercih ederler.",
+   "Doğal rehberlik ve kanaat önderliği kapasiteleri vardır; sanatsal ilhamlara liyakatleri yüksektir.",
+   "Duygusal travmalar, alkolizm ve uyuşturucu bağımlılığına yol açabilir.",
+   "Kendi uyanışlarını tamamlayarak başkalarına da yardım etmelidirler.",
+   "Şifaya kanal olmayı reddederlerse hastalıklara yakalanabilirler.",
+   "Suçluluk duygusunu bırakıp düşüncelerini yavaşlatmaları gerekir.",
+   "Meditasyonda uzmanlaşarak bedensel, zihinsel ve duygusal farkındalık inşa etmelidirler.",
+   "Duygu ve düşüncelerinin beynin ürünü olmadığını idrak etmelidirler; gözlemci konumunda kalmayı öğrenmelidirler.",
+   "Reddedilme korkularını sakinleştirmek için bu yöntemi benimsemeleri gerekir.",
+   "Çabuk heyecanlanan yapıları ve hızlı konuşmaları ile tanınabilirler.",
+   "Dokuzuncu çakra destekleniyorsa, sanatsal kariyer için erken yaşta uygun eğitim almalıdırlar."
+  ],
+  "0": [
+   "Onuncu çakra üzerinde çalışan bireyler, sezgilerine güvenerek doğaüstü pisişik yeteneklerini geliştirmeyi amaçlarlar.",
+   "Bu çakra, ahiret alemine yönelen bir anten işlevi görür ve inisiyasyon sürecini sembolize eder.",
+   "Gizli bir potansiyel olarak atıl kalabilir; diğer çakraların hakkı verilmeden tam faaliyete geçemez.",
+   "Bu varlıklar, bağımlılıklara sığınma lüksüne sahip değildir; auralarını korumalıdırlar.",
+   "Enerjilerini düşürürlerse bedensiz varlıkların etkisi altına girmeleri muhtemeldir.",
+   "Ortamın enerjisini hızlıca hissedebilir, diğer varlıkların ruhsal durumlarını emebilirler.",
+   "İlhamlarını açığa çıkardıkları işlerde yüksek dirayet ve adanmışlık sergilerler.",
+   "İletişimlerinde sözcüklere yükledikleri anlamla başkalarını etkileyebilirler; bu manipülasyona yol açabilir.",
+   "Negatif durumda gaipten sesler duyabilir, transa geçebilir ve ruhsal hassasiyetleri nedeniyle toplumsal felaketleri hissedebilirler.",
+   "Streslerini günlük olarak temizlemeleri önemlidir; düzenli ibadet yapmaları elzemdir.",
+   "Onuncu çakranın harfsel ifadesi bulunmamaktadır; sezgileri kırklı yaşlarda olgunlaşır.",
+   "Enerjilerini biriktirmeden insanlığın hizmetinde çalışarak tatmin olurlar.",
+   "Hermetik prensibe göre yukarısı nasılsa aşağısı da öyledir; idealizmleri açığa çıkmayı bekler.",
+   "Sıfıra sahip bireyler, yerelden evrensele doğru bir tekamül içindedir."
+  ]
+ },
+ "zincir": [
+  "11 → Ruhsal aydınlanma potansiyeli",
+  "22 → Bu aydınlanmayı maddi dünyada gerçekleştirme",
+  "33 → Başkalarını aydınlanmaya yükseltme",
+  "44 → Usta Şifacı/ Usta Gerçekleştirici"
+ ],
+ "usta": {
+  "11": {
+   "olumlu": "Yüksek sezgi ve içsel bilgelik; ruhsal farkındalık; vizyoner bakış; başkalarına ilham verme kapasitesi",
+   "olumsuz": "Güvensizlik, endişe, kararsızlık; içsel çatışmalar; sezgiyi kullanamama",
+   "sinav": "Yeteneğini bastırmak; “kendini gerçekleştirememe” korkusu; enerjiyi yanlış yöne yıkım için kullanma riski"
+  },
+  "22": {
+   "olumlu": "Gerçekleştirici güç; büyük projeleri hayata geçirme yeteneği; “Master Builder” kimlik",
+   "olumsuz": "Fazla hırs, dengede duramama; güç kötüye kullanımı",
+   "sinav": "Planların başarısızlığı; yüksek beklentiler karşılanamayabilir; içsel baskılar,maddiyatçılık"
+  },
+  "33": {
+   "olumlu": "Öğreticilik, şefkat, insanlara hizmet etme becerisi; evrensel mesaj iletme yeteneği",
+   "olumsuz": "Fedakârlıkta aşırıya kaçma; sınır koyamama; duygusal tükenme",
+   "sinav": "Kendisini feda etme; başkalarının sorunlarını yüklenme; kendi ihtiyaçlarını görememe"
+  },
+  "44": {
+   "olumlu": "Güçlü yapı kurma, organizasyonel yetenek, liderlik potansiyeli. Maddi dünyayı hizmete dönüştürme yeteneği",
+   "olumsuz": "Otoriterlik, sertlik, başkalarının duygularına duyarsızlık",
+   "sinav": "Güç dengesi çatışmaları; sorumluluğu taşıyamama; maddi veya manevi iflas riski"
+  }
+ },
+ "ustaMetin": {
+  "11": [
+   "11, tüm sayıların en sezgisel olanıdır.",
+   "Aydınlanmayı temsil eder; bilinçaltına giden bir kanal; rasyonel düşünce olmadan içgörü; duyarlılık, sinir enerjisi, utangaçlık ve pratik olmama gibi özellikleri taşır.",
+   "Bu sayı bir hayalperesttir.",
+   "11 Usta Sezgisel",
+   "11, 2’nin tüm yönlerine sahiptir ancak karizma, liderlik ve ilhamla güçlendirilmiştir.",
+   "Doğuştan dualiteye sahip bir sayıdır; sadece varlığıyla dinamizm, iç çatışma ve katalizör etkiler yaratır.",
+   "Kendisinin ötesinde bir hedefe odaklanmadığında, bu enerji korku ve fobilere dönüşebilir.",
+   "11 numaralı Üstat, büyüklük ve kendi kendini yok etme arasındaki sınırda yürür."
+  ],
+  "22": [
+   "22, tüm sayıların en güçlü olanıdır.",
+   "Gerçekleştirme gücünü temsil eder; hayalleri maddeye dönüştürme yeteneği taşır.",
+   "İlham verici vizyonu, 4’ün disiplin ve organizasyon becerisiyle birleştiğinde, gerçek dünyada kalıcı yapılar kurabilir.",
+   "22 Usta İnşaatçı",
+   "22, 11’in sezgiselliğini alır, onu sistemli bir biçimde somutlaştırır.",
+   "Doğuştan mimar bir sayıdır; fikirleri plan, düzen ve stratejiyle gerçeğe dönüştürür.",
+   "Kendisinin ötesinde bir amaca hizmet ettiğinde, tanrısal planı dünyada inşa etme gücünü elde eder.",
+   "Odak noktasını kaybettiğinde, kaos, aşırı mükemmeliyetçilik ve tükenmişlik yaratabilir.",
+   "22 numaralı Üstat, vizyon ile gerçekliği birleştiren ilahi mimardır."
+  ],
+  "33": [
+   "33, tüm Üstat sayılar arasında koşulsuz sevginin ve şefkatin sembolüdür.",
+   "Bu sayı, insanlığın kalbini iyileştirme ve aydınlatma görevini taşır.",
+   "11’in sezgisi ve 22’nin yapıcılığı birleşerek bilgeliğe dönüştüğü noktadır.",
+   "33 Usta Öğretmen",
+   "Ruhsal öğretmen, rehber ve şifacı enerjisini temsil eder.",
+   "33, sevgiyle hizmet etmeyi, başkalarına örnek olmayı ve manevi liderlik yapmayı öğretir.",
+   "Bu enerji altında doğanlar, başkalarının yükünü almak yerine onlara ilham vererek güçlendirmeyi öğrenmelidir.",
+   "Dengesiz hâlde, aşırı fedakârlık, suçluluk duygusu ve kendini unutma eğilimi ortaya çıkabilir.",
+   "33 numaralı Üstat, kalpten öğretmeyi ve sevgiyle dönüştürmeyi seçtiğinde ilahi kanala bağlanır."
+  ],
+  "44": [
+   "44, iki 4’ün birleşimidir; bu nedenle hem yapı kurma gücü hem de ilahi şifayı dünyaya indirme enerjisini taşır.",
+   "Maddi düzen ile ruhsal bilincin birleşimini temsil eder.",
+   "22’nin inşa gücünü bir üst boyuta taşır; enerjiyi, sistemi ve bilinci bir araya getirir.",
+   "44 Usta Şifacı",
+   "Usta Şifacı olarak, hem bireylerin hem de toplumların dengesini yeniden kurma potansiyeline sahiptir.",
+   "44 enerjisi, hizmet, sorumluluk ve dayanıklılık üzerine inşa edilmiştir.",
+   "Ruhsal bilgiyi eyleme dönüştürür, şifayı yapı hâline getirir: merkez, sistem, okul, topluluk.",
+   "Dengeyi kaybettiğinde aşırı yüklenme, kontrol saplantısı ve fiziksel tükenme riski taşır.",
+   "44 numaralı Üstat, ışığı maddeye indiren, dünyaya kalıcı şifa getiren ilahi inşaatçıdır."
+  ]
+ },
+ "arketipler": [
+  {
+   "kodlar": [
+    "10/1"
+   ],
+   "ad": "Kozmik Lider",
+   "anaAmac": "Karizma ve liderlik gücüyle yeni yollar açmak ve bulunduğu ortama ışık olmak",
+   "zaaf": "Sabırsızlık, mükemmeliyetçilik, kontrol ihtiyacı, ego dengesizliği, duygusal aşırılıklar",
+   "potansiyel": "Doğuştan karizma, güçlü etki alanı, yaratım gücü, fırsat çekme, kozmik akışla başarı",
+   "mesaj": "Gücünü dengelediğinde hayat seninle akar"
+  },
+  {
+   "kodlar": [
+    "19/10"
+   ],
+   "ad": "İlham Veren Lider",
+   "anaAmac": "İlham vererek insanları uyandırmak ve bilinç yükselten liderlik sergilemek",
+   "zaaf": "Güvensizlik, ego, kontrol ihtiyacı, yön kaybı, bağımlılıklar, aşırı idealizm",
+   "potansiyel": "Karizmatik liderlik, ilham verme, rehberlik, kitleleri etkileme, bilinç yükseltme",
+   "mesaj": "Gerçek liderlik başkalarının ışığını uyandırmaktır"
+  },
+  {
+   "kodlar": [
+    "28/10"
+   ],
+   "ad": "Şifacı Güç Yöneticisi",
+   "anaAmac": "Gücü ve bolluğu hizmet ile dengeleyerek bilinçli yönetmek",
+   "zaaf": "Kontrol ihtiyacı, bastırılmış öfke, manipülasyon, maddi odaklılık, bağımlılıklar",
+   "potansiyel": "Şifa gücü, liderlik, kriz yönetimi, bolluk çekme, güçlü sezgi",
+   "mesaj": "Güç hizmetle büyür"
+  },
+  {
+   "kodlar": [
+    "37/10"
+   ],
+   "ad": "Bilge Yaratıcı",
+   "anaAmac": "Yaratıcılık ve bilgelikle kendini ifade ederek fark yaratmak",
+   "zaaf": "Ego, güvensizlik, yalnızlaşma, kuşkuculuk, duygusal kapanma",
+   "potansiyel": "Derin içgörü, yaratıcı ifade, sezgisel zeka, ruhsal bilgelik",
+   "mesaj": "Kendini ifade etmek bilgeliktir"
+  },
+  {
+   "kodlar": [
+    "46/10"
+   ],
+   "ad": "Usta İnşa Eden",
+   "anaAmac": "Sabır ve disiplinle kalıcı yapılar kurmak ve hayatı somutlaştırmak",
+   "zaaf": "Mükemmeliyetçilik, kontrolcülük, yetersizlik hissi, duyguları bastırma",
+   "potansiyel": "Sistem kurma, kalıcı başarı, güvenilirlik, disiplin, yapı inşa etme",
+   "mesaj": "Sabır ustalığın kapısıdır"
+  },
+  {
+   "kodlar": [
+    "11"
+   ],
+   "ad": "Üstat Sezgisel",
+   "anaAmac": "Sezgi ve ilhamla bilinçler arası köprü kurmak ve farkındalık yaratmak",
+   "zaaf": "Aşırı hassasiyet, korkular, iç çatışma, yönsüzlük, hayalcilik",
+   "potansiyel": "Yüksek sezgi, ilham, karizma, bilinç açma, katalizör etki",
+   "mesaj": "Enerjini yönetmezsen o seni yönetir"
+  },
+  {
+   "kodlar": [
+    "29/11"
+   ],
+   "ad": "İlahi Şifacı",
+   "anaAmac": "Sezgi ve şefkati birleştirerek insanlara şifa ve farkındalık sunmak",
+   "zaaf": "Aşırı vericilik, tükenmişlik, bağımlılıklar, duygusal dengesizlik",
+   "potansiyel": "Şifa gücü, empati, ruhsal rehberlik, kolektif dönüşüm",
+   "mesaj": "Önce kendini besle sonra şifa ver"
+  },
+  {
+   "kodlar": [
+    "38/11"
+   ],
+   "ad": "Adil Güç Lideri",
+   "anaAmac": "Gücü adalet ve bilinçle kullanarak toplumu yönlendirmek",
+   "zaaf": "Ego, kontrol ihtiyacı, güç korkusu, baskıcılık",
+   "potansiyel": "Büyük liderlik, sistem kurma, etki gücü, kriz yönetimi",
+   "mesaj": "Güç paylaşıldıkça büyür"
+  },
+  {
+   "kodlar": [
+    "47/11"
+   ],
+   "ad": "Bilge İnşa Eden",
+   "anaAmac": "Bilgelik ve analizi kullanarak kalıcı sistemler kurmak",
+   "zaaf": "Aşırı analiz, şüphecilik, yalnızlaşma, duygusal kopukluk",
+   "potansiyel": "Derin akıl, sistem kurma, ruhsal- bilimsel denge",
+   "mesaj": "Akıl ve kalp dengede olmalı"
+  },
+  {
+   "kodlar": [
+    "20/2"
+   ],
+   "ad": "Şefkatli Dengeleyici",
+   "anaAmac": "Sevgi ve iş birliği ile denge kurmak",
+   "zaaf": "Kendini ihmal, kurban psikolojisi, kararsızlık",
+   "potansiyel": "Empati, diplomasi, ilişki kurma, uyum",
+   "mesaj": "Sınır koymadan sevgi olmaz"
+  },
+  {
+   "kodlar": [
+    "39/12"
+   ],
+   "ad": "Yaratıcı Hizmetkar",
+   "anaAmac": "Yaratıcılığı, bilgelik ve iş birliği ile birleştirerek hem kendine hem başkalarına hizmet etmek",
+   "zaaf": "Aşırı özveri, kurban bilinci, ifade eksikliği, duygusal dengesizlik, onay ihtiyacı",
+   "potansiyel": "İlham verici yaratıcılık, empati, ekip çalışması, üretkenlik, insanları birleştirme",
+   "mesaj": "Üreterek hem kendini hem dünyayı besle"
+  },
+  {
+   "kodlar": [
+    "48/12"
+   ],
+   "ad": "Güçlü Sistem Kurucu",
+   "anaAmac": "Disiplin ve sabırla güçlü yapılar kurmak ve bolluğu adil şekilde yönetmek",
+   "zaaf": "Hırs, kontrol, sabırsızlık, katılık, güç sapması, tükenmişlik",
+   "potansiyel": "Büyük sistemler kurma, liderlik, organizasyon, dayanıklılık, kalıcı başarı",
+   "mesaj": "Sabırla kur, adaletle büyüt"
+  },
+  {
+   "kodlar": [
+    "30/3"
+   ],
+   "ad": "İlham Veren İfadeci",
+   "anaAmac": "Yaratıcı ifade ile insanlara ilham vermek ve neşe yaymak",
+   "zaaf": "Yüzeysellik, ifade baskısı, bağımlılıklar, onay ihtiyacı, duygusal dalgalanma",
+   "potansiyel": "Güçlü iletişim, sanatsal yetenek, ilham verme, yüksek enerji, motivasyon",
+   "mesaj": "Neşeyle ifade ettiğinde akış başlar"
+  },
+  {
+   "kodlar": [
+    "12/3",
+    "21/3"
+   ],
+   "ad": "Yaratıcı Sentez Ustası",
+   "anaAmac": "Liderlik, yaratıcılık ve işbirliğini dengeleyerek insanları bir araya getirmek",
+   "zaaf": "Kararsızlık, içsel çatışma, ego dalgalanması, bağımlılıklar, ifade sorunları",
+   "potansiyel": "Sentez gücü, kitleleri etkileme, iletişim, organizasyon, yaratıcı üretim",
+   "mesaj": "Zıtlıkları birleştirerek güçlen"
+  },
+  {
+   "kodlar": [
+    "40/4"
+   ],
+   "ad": "Sabırlı Usta",
+   "anaAmac": "Sezgi ve disiplinle sağlam temeller kurarak adım adım kalıcı başarı inşa etmek",
+   "zaaf": "Katılık, değişime direnç, monotonluk, kontrol ihtiyacı, duyguları bastırma",
+   "potansiyel": "Sabır, sistem kurma, güvenilirlik, istikrar, güçlü karakter",
+   "mesaj": "Süreç sabırla ustalığa dönüşür"
+  },
+  {
+   "kodlar": [
+    "22/4"
+   ],
+   "ad": "Usta Kurucu",
+   "anaAmac": "İşbirliği ve sabırla büyük ve kalıcı yapılar kurarak topluma hizmet etmek",
+   "zaaf": "Aşırı fedakârlık, kurban psikolojisi, kararsızlık, duygusal bağımlılık",
+   "potansiyel": "Büyük sistemler kurma, işbirliği, denge, liderlik, uzun vadeli başarı",
+   "mesaj": "Birlikte kurulan yapı kalıcıdır"
+  },
+  {
+   "kodlar": [
+    "31/4",
+    "13/4"
+   ],
+   "ad": "Yaratıcı İnşa Eden",
+   "anaAmac": "Yaratıcılığı disiplinle birleştirerek somut ve kalıcı başarılar üretmek",
+   "zaaf": "Sabırsızlık, ego dalgalanması, tatminsizlik, ifade eksikliği",
+   "potansiyel": "Girişimcilik, yaratım gücü, iletişim, üretkenlik, kararlılık",
+   "mesaj": "Yaratıcılığı tamamlamak ustalıktır"
+  },
+  {
+   "kodlar": [
+    "32/5",
+    "23/5"
+   ],
+   "ad": "Özgür Ruh Gezgin",
+   "anaAmac": "Deneyim çeşitliliği ve duygusal dürüstlükle gerçek içsel özgürlüğü keşfetmek",
+   "zaaf": "Dağınıklık, sorumsuzluk, bağımlılıklar, tatminsizlik, kararsızlık",
+   "potansiyel": "Adaptasyon, hızlı öğrenme, sosyal zeka, keşif gücü, çok yönlülük",
+   "mesaj": "Özgürlük dışarıda değil iç dengede"
+  },
+  {
+   "kodlar": [
+    "41/5",
+    "14/5"
+   ],
+   "ad": "Disiplinli Kaşif",
+   "anaAmac": "Disiplin ve cesareti dengeleyerek içsel özgürlüğe ulaşmak ve deneyimleri bilinçle yönetmek",
+   "zaaf": "Sabırsızlık, istikrarsızlık, aşırılık, bağımlılıklar, içsel çatışma",
+   "potansiyel": "Cesaret, girişimcilik, esneklik, keşif, dayanıklılık",
+   "mesaj": "Disiplin özgürlüğün temelidir"
+  },
+  {
+   "kodlar": [
+    "15/6"
+   ],
+   "ad": "Özgürlükten Sevgiye Köprü",
+   "anaAmac": "Özgürlük, yaratıcılık ve sorumluluğu sevgiyle dengeleyerek bilinçli bir yaşam kurmak",
+   "zaaf": "Mükemmeliyetçilik, içsel baskı, bağımlılıklar, duygusal dengesizlik, kararsızlık",
+   "potansiyel": "Yaratıcılık, cesaret, dönüşüm gücü, sevgiyle liderlik, ilham",
+   "mesaj": "Özgürlük sevgiyle dengelenirse anlam kazanır"
+  },
+  {
+   "kodlar": [
+    "24/6",
+    "42/6"
+   ],
+   "ad": "Şefkatli Denge Kurucu",
+   "anaAmac": "Sevgi, sabır ve işbirliği ile alma-verme dengesini kurarak ilişkilerde ve yaşamda uyum yaratmak",
+   "zaaf": "Aşırı vericilik, suçluluk, mükemmeliyetçilik, kendini ihmal, kontrol ihtiyacı",
+   "potansiyel": "İlişki ustalığı, empati, diplomasi, sorumluluk, topluluk kurma",
+   "mesaj": "Kendini unutmadan sevgi ver"
+  },
+  {
+   "kodlar": [
+    "33/6"
+   ],
+   "ad": "İlahi Öğretmen",
+   "anaAmac": "Sevgi ve duygusal ifadeyi birleştirerek insanlara ilham veren bir rehber olmak",
+   "zaaf": "Onay ihtiyacı, aşırı hassasiyet, duygusal dalgalanma, eleştirellik, kontrol",
+   "potansiyel": "Ruhsal öğretmenlik, şefkat, ilham, yaratıcı ifade, yüksek empati",
+   "mesaj": "Sevgiyle öğretmek en büyük güçtür"
+  },
+  {
+   "kodlar": [
+    "16/7"
+   ],
+   "ad": "İnanç Savaşçısı",
+   "anaAmac": "Sevgi, cesaret ve farkındalıkla ilerleyerek güçlü bir manevi güven ve bilgelik inşa etmek",
+   "zaaf": "Mükemmeliyetçilik, içe kapanma, korku, aşırı zihin, eleştirellik, güvensizlik, duygusal mesafe",
+   "potansiyel": "Derin sezgi, mistik farkındalık, güçlü analiz, ruhsal bilgelik, rehberlik",
+   "mesaj": "İnanç, korkunun ötesinde doğar"
+  },
+  {
+   "kodlar": [
+    "25/7"
+   ],
+   "ad": "Bilgelik Arayıcısı",
+   "anaAmac": "Deneyim ve içsel keşif yoluyla gerçek güven ve bilgeliğe ulaşmak",
+   "zaaf": "Kararsızlık, aşırı analiz, içsel şüphe, bağımlılık eğilimi, tatminsizlik, duygusal kopukluk",
+   "potansiyel": "Derin analiz, sezgisel farkındalık, kültürler arası köprü, içsel dönüşüm",
+   "mesaj": "Gerçek cevap içeride"
+  },
+  {
+   "kodlar": [
+    "34/7",
+    "43/7"
+   ],
+   "ad": "Bilge Yaratıcı",
+   "anaAmac": "Duygusal ifade ve disiplinle içsel bütünlüğe ve manevi anlayışa ulaşmak",
+   "zaaf": "Mükemmeliyetçilik, bastırılmış duygular, zihinsel karmaşa, detaylarda kaybolma",
+   "potansiyel": "Yaratıcılık + disiplin dengesi, sanatsal ifade, derin içgörü, bilgelik üretimi",
+   "mesaj": "Sabır, bilgeliği doğurur"
+  },
+  {
+   "kodlar": [
+    "17/8"
+   ],
+   "ad": "Ruhsal Lider",
+   "anaAmac": "Manevi bilgelik ile maddi gücü dengeleyerek bilinçli liderlik oluşturmak",
+   "zaaf": "Hırs, sabırsızlık, güvensizlik, aşırı zihin, ego kullanımı, içsel şüphe",
+   "potansiyel": "Maddi + manevi başarı, güçlü liderlik, sezgi, büyük projeler",
+   "mesaj": "Güç ve ruh dengede büyür"
+  },
+  {
+   "kodlar": [
+    "26/8"
+   ],
+   "ad": "Adil Koruyucu",
+   "anaAmac": "Sevgi ve sorumlulukla gücü adaletli şekilde yönetmek",
+   "zaaf": "Aşırı vericilik, kontrol, duygusal hassasiyet, içe kapanma, kaygı",
+   "potansiyel": "Koruyuculuk, empati, adaletli güç, güvenilir yapı",
+   "mesaj": "Güç, sevgiyle anlam kazanır"
+  },
+  {
+   "kodlar": [
+    "35/8"
+   ],
+   "ad": "Karizmatik Yaratıcı Lider",
+   "anaAmac": "Yaratıcılığı güç ve otorite ile birleştirerek etki alanı oluşturmak",
+   "zaaf": "Sabırsızlık, ifade baskısı, bağımlılıklar, suçlama, kontrol",
+   "potansiyel": "Karizma, iletişim gücü, yaratıcı liderlik, sosyal başarı",
+   "mesaj": "İfade ettiğin kadar güçlüsün"
+  },
+  {
+   "kodlar": [
+    "44/8"
+   ],
+   "ad": "Büyük İnşa Ustası",
+   "anaAmac": "Sabır ve disiplinle büyük ve kalıcı sistemler kurmak",
+   "zaaf": "İnat, katılık, aşırı ciddiyet, duygusal blokaj, aşırı çalışma",
+   "potansiyel": "Dev projeler, organizasyon gücü, dayanıklılık, kalıcı başarı",
+   "mesaj": "Büyük olan yavaş inşa edilir"
+  },
+  {
+   "kodlar": [
+    "18/9"
+   ],
+   "ad": "Karizmatik Hizmet Lideri",
+   "anaAmac": "Yaratıcılık ve gücü insanlığa hizmet eden bilgelikle birleştirerek topluma yön vermek",
+   "zaaf": "Ego, aşırı hırs, onay ihtiyacı, işkoliklik, sabırsızlık, güç dengesizliği",
+   "potansiyel": "Karizma, büyük liderlik, ilham verme, toplumsal etki",
+   "mesaj": "Güç, hizmet için vardır"
+  },
+  {
+   "kodlar": [
+    "27/9"
+   ],
+   "ad": "Şifacı Rehber",
+   "anaAmac": "Ruhsal farkındalık ve empati ile başkalarının dönüşümüne rehberlik etmek",
+   "zaaf": "Aşırı vericilik, kendini ihmal, duygusal bağımlılık, suçluluk, sınır koyamama",
+   "potansiyel": "Şifa gücü, empati, rehberlik, derin sezgi",
+   "mesaj": "Kendini koruyarak şifa ver"
+  },
+  {
+   "kodlar": [
+    "36/9"
+   ],
+   "ad": "İlham Veren Sanatçı",
+   "anaAmac": "Yaratıcı ifade ve sevgi ile dönüşüm yaratmak",
+   "zaaf": "Duygusal dalgalanma, hassasiyet, korku, kıyaslama, ifade blokajı",
+   "potansiyel": "Sanatsal güç, ilham verme, iletişim, kitleleri etkileme",
+   "mesaj": "İfade, şifadır"
+  },
+  {
+   "kodlar": [
+    "45/9"
+   ],
+   "ad": "Bilge Usta",
+   "anaAmac": "Disiplin ve deneyimle bilgelik geliştirip örnek bir yaşam oluşturmak",
+   "zaaf": "Katılık, inat, kontrol, değişime direnç, içsel çatışma",
+   "potansiyel": "Derin bilgelik, sağlam karakter, sistem kurma, rehberlik",
+   "mesaj": "Ustalık dengedir"
+  }
+ ]
+}
