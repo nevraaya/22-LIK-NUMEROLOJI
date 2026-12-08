@@ -88,13 +88,11 @@ function detayKilitKutusu(acikMi, hataliMi) {
       '<span style="font-size:.95rem;">🔓 Detaylı yorumlar açık</span>' +
       '<a class="logout-btn" href="/22lik-numeroloji?kilit=1">Detaylı yorumları kilitle</a></div>';
   }
-  return '<div class="calc-card" style="margin-bottom:20px;">' +
-    '<div style="font-weight:700;margin-bottom:6px;">🔒 Detaylı Yorum Kilidi</div>' +
-    '<p style="color:var(--ink-soft);font-size:.88rem;margin:0 0 12px;">Çakra, Hayat Amacı ve Kulvar detaylı yorumlarını görmek için şifreyi girin.</p>' +
-    (hataliMi ? '<div class="note" style="border-left-color:#c0453f;margin-bottom:12px;">⚠️ Şifre hatalı. Lütfen tekrar deneyin.</div>' : '') +
-    '<form method="POST" action="/22lik-numeroloji" style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;">' +
-    '<div class="field" style="flex:1;min-width:200px;margin:0;"><label for="detaySifre">Şifre</label>' +
-    '<input type="password" id="detaySifre" name="detaySifre" inputmode="numeric" autocomplete="off"></div>' +
+  return '<div class="calc-card" style="margin-bottom:16px;padding:14px 20px;">' +
+    (hataliMi ? '<div class="note" style="border-left-color:#c0453f;margin-bottom:10px;">⚠️ Şifre hatalı.</div>' : '') +
+    '<form method="POST" action="/22lik-numeroloji" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">' +
+    '<span style="font-weight:700;">🔒 Detaylı Yorum</span>' +
+    '<input type="password" id="detaySifre" name="detaySifre" inputmode="numeric" autocomplete="off" placeholder="Şifre" aria-label="Detaylı yorum şifresi" style="flex:1;min-width:140px;">' +
     '<button class="btn" type="submit" style="margin-top:0;">Kilidi Aç</button></form></div>';
 }
 function appHtmlOlustur(analizAcikMi, analizHataliMi) {
