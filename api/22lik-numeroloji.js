@@ -1539,6 +1539,16 @@ function ekHayatAmaciReferans(V){
 }
 
 // --- KULVAR: bir kulvar sayisi icin yorum ---
+function ekKulvarTus(e, el){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); ekKulvarAc(el); } }
+function ekKulvarAc(el){
+  var hedef = document.getElementById(el.getAttribute('data-panel'));
+  if(!hedef) return;
+  var grup = el.getAttribute('data-grup');
+  var acikti = hedef.style.display !== 'none';
+  Array.prototype.forEach.call(document.querySelectorAll('.kulvar-yorum[data-grup="' + grup + '"]'), function(d){ d.style.display = 'none'; });
+  Array.prototype.forEach.call(document.querySelectorAll('.kv[data-grup="' + grup + '"]'), function(k){ k.style.outline = 'none'; });
+  if(!acikti){ hedef.style.display = 'block'; el.style.outline = '2px solid var(--gold)'; }
+}
 function ekKulvarBolumler(d){
   if(!d) return '<p style="color:var(--ink-soft);font-size:.85rem;">Bu sayı için ders notlarında yorum bulunmuyor.</p>';
   var h = '';
@@ -1548,21 +1558,6 @@ function ekKulvarBolumler(d){
     h += (b.m.length>1 ? ekListe(b.m) : ekPar(b.m));
   });
   return h;
-}
-function ekKulvarGrup(V, baslik, k){
-  if(!k) return '';
-  var cesit = [
-    ['ana','Ana Kulvar / Ruh Dürtüsü (sesli harfler)',k.ana],
-    ['yan','Yan Kulvar / İfade (sessiz harfler)',k.yan],
-    ['tam','Tam Kulvar / Kader Sayısı (tüm harfler)',k.tam]
-  ];
-  var ic = '';
-  cesit.forEach(function(c){
-    var sayi = String(c[2].reduced);
-    var veri = V[c[0]] && V[c[0]][sayi];
-    ic += ekDetay(c[1]+' — Senin sayın: <span class="val" style="font-size:1.05rem;">'+ekK(c[2].display)+'</span>', ekKulvarBolumler(veri));
-  });
-  return '<h4 style="margin:16px 0 8px;font-size:.9rem;color:var(--ink-soft);">'+ekK(baslik)+'</h4>'+ic;
 }
 function ekKulvarReferans(V){
   var h = '';
@@ -1590,24 +1585,16 @@ function ekAnalizBloklari(ha, gruplar){
   if(window.CAKRA_ANALIZ_KILIT_ACIK !== true) return '';
   var HV = window.HAYAT_AMACI_VERI, KV = window.KULVAR_VERI;
   var html = '';
-  if(HV && ha){
-    html += '<div class="mod"><h3>Hayat Amacı — Detaylı Yorum</h3>';
-    html += '<p style="color:var(--ink-soft);font-size:.85rem;margin-bottom:14px;">🔓 Kilidiniz açık. Hayat amaçlarınızın ders notlarındaki yorumları aşağıdadır.</p>';
-    var liste = [{ad:'1. Hayat Amacı', v:ha.ha1}, {ad:'2. Hayat Amacı', v:ha.ha2}];
-    (ha.ek||[]).forEach(function(e){ liste.push({ad:e.no+'. Hayat Amacı', v:e}); });
-    liste.forEach(function(x){
-      var v = x.v;
-      var gosterim = v.final!=null ? (v.raw+' → '+v.first+' → '+v.final) : (v.raw+' → '+v.first);
-      html += ekDetay(x.ad+' — <span class="val" style="font-size:1.05rem;">'+ekK(gosterim)+'</span>', ekHayatAmaciIcerik(HV, v));
-    });
-    html += ekDetay('Hayat amacı ders notları — tüm sayılar (referans)', ekHayatAmaciReferans(HV));
+  if(HV){
+    html += '<div class="mod"><h3>Hayat Amacı Ders Notları — Tüm Sayılar</h3>';
+    html += '<p style="color:var(--ink-soft);font-size:.85rem;margin-bottom:14px;">🔓 Kilidiniz açık. Kendi hayat amacı yorumlarınız için yukarıdaki Hayat Amacı kartlarına dokunun.</p>';
+    html += ekHayatAmaciReferans(HV);
     html += '</div>';
   }
   if(KV){
-    html += '<div class="mod"><h3>Ana Kulvar · Yan Kulvar · Tam Kulvar — Detaylı Yorum</h3>';
-    html += '<p style="color:var(--ink-soft);font-size:.85rem;margin-bottom:14px;">🔓 Kilidiniz açık. Her isim grubu için kulvar sayılarınızın yorumları aşağıdadır.</p>';
-    (gruplar||[]).forEach(function(g){ html += ekKulvarGrup(KV, g[0], g[1]); });
-    html += '<div style="margin-top:16px;">'+ekDetay('Kulvar ders notları — özet ve tablolar (referans)', ekKulvarReferans(KV))+'</div>';
+    html += '<div class="mod"><h3>Kulvar Ders Notları — Özet ve Tablolar</h3>';
+    html += '<p style="color:var(--ink-soft);font-size:.85rem;margin-bottom:14px;">🔓 Kilidiniz açık. Kendi kulvar yorumlarınız için yukarıdaki Ana, Yan ve Tam Kulvar kartlarına dokunun.</p>';
+    html += ekKulvarReferans(KV);
     html += '</div>';
   }
   return html;
@@ -1857,12 +1844,25 @@ document.getElementById('hesaplaBtn').addEventListener('click', function(){
   var html = '';
 
   html += '<div class="mod"><h3>Hayat Amacı</h3><div class="kv-grid">';
-  html += kv('1. Hayat Amacı', ha.ha1.final!=null ? (ha.ha1.raw+' → '+ha.ha1.first+' → '+ha.ha1.final) : (ha.ha1.raw+' → '+ha.ha1.first));
-  html += kv('2. Hayat Amacı', ha.ha2.final!=null ? (ha.ha2.raw+' → '+ha.ha2.first+' → '+ha.ha2.final) : (ha.ha2.raw+' → '+ha.ha2.first));
-  ha.ek.forEach(function(h){
-    html += kv(h.no+'. Hayat Amacı', h.final!=null ? (h.raw+' → '+h.first+' → '+h.final) : (h.raw+' → '+h.first));
+  var HVA = (window.CAKRA_ANALIZ_KILIT_ACIK === true) ? window.HAYAT_AMACI_VERI : null;
+  var haPaneller = '';
+  var haListe = [{ad:'1. Hayat Amacı', v:ha.ha1}, {ad:'2. Hayat Amacı', v:ha.ha2}];
+  ha.ek.forEach(function(h){ haListe.push({ad:h.no+'. Hayat Amacı', v:h}); });
+  haListe.forEach(function(x, xi){
+    var v = x.v;
+    var gosterim = v.final!=null ? (v.raw+' → '+v.first+' → '+v.final) : (v.raw+' → '+v.first);
+    if(!HVA){ html += kv(x.ad, gosterim); return; }
+    var pid = 'ha-' + xi;
+    html += '<div class="kv" role="button" tabindex="0" data-grup="ha" data-panel="' + pid + '"' +
+      ' onclick="ekKulvarAc(this)" onkeydown="ekKulvarTus(event,this)"' +
+      ' style="cursor:pointer;" title="Yorumu açmak için dokunun">' +
+      '<div class="lab">' + x.ad + '</div><div class="val">' + gosterim + '</div>' +
+      '<div style="margin-top:6px;font-size:.72rem;color:var(--ink-soft);">▼ Yorumu aç</div></div>';
+    haPaneller += '<div id="' + pid + '" class="kulvar-yorum" data-grup="ha" style="display:none;margin-top:10px;border:1px solid var(--line);border-radius:10px;padding:12px 16px;background:var(--paper-alt);">' +
+      '<p style="margin:0 0 6px;font-size:.8rem;color:var(--ink-soft);">' + x.ad + ' ' + gosterim + '</p>' +
+      ekHayatAmaciIcerik(HVA, v) + '</div>';
   });
-  html += '</div></div>';
+  html += '</div>' + haPaneller + '</div>';
 
   html += '<div class="mod"><h3>Kişisel Yıl · Yıllık Enerji · Yaş</h3><div class="kv-grid">';
   html += kv('Yaş', za.yas);
@@ -1874,11 +1874,27 @@ document.getElementById('hesaplaBtn').addEventListener('click', function(){
   html += '</div></div>';
 
   html += '<div class="mod"><h3>Ana Kulvar · Yan Kulvar · Tam Kulvar</h3>';
+  var kulvarSayac = 0;
   function kulvarBlok(baslik, k){
     if(!k) return '';
-    return '<h4 style="margin:14px 0 8px;font-size:.9rem;color:var(--ink-soft);">'+baslik+'</h4><div class="kv-grid kulvar-grid">'+
-      kv('Ana Kulvar', k.ana.display, 'kulvar-ana') + kv('Yan Kulvar', k.yan.display, 'kulvar-yan') +
-      kv('Tam Kulvar', k.tam.display, 'kulvar-tam') + '</div>';
+    var KV = (window.CAKRA_ANALIZ_KILIT_ACIK === true) ? window.KULVAR_VERI : null;
+    var grup = 'kg' + (kulvarSayac++);
+    var kartlar = [['ana','Ana Kulvar',k.ana,'kulvar-ana'],['yan','Yan Kulvar',k.yan,'kulvar-yan'],['tam','Tam Kulvar',k.tam,'kulvar-tam']];
+    var ust = '', alt = '';
+    kartlar.forEach(function(c){
+      if(!KV){ ust += kv(c[1], c[2].display, c[3]); return; }
+      var pid = grup + '-' + c[0];
+      var veri = KV[c[0]] && KV[c[0]][String(c[2].reduced)];
+      ust += '<div class="kv ' + c[3] + '" role="button" tabindex="0" data-grup="' + grup + '" data-panel="' + pid + '"' +
+        ' onclick="ekKulvarAc(this)" onkeydown="ekKulvarTus(event,this)"' +
+        ' style="cursor:pointer;" title="Yorumu açmak için dokunun">' +
+        '<div class="lab">' + c[1] + '</div><div class="val">' + c[2].display + '</div>' +
+        '<div style="margin-top:6px;font-size:.72rem;color:var(--ink-soft);">▼ Yorumu aç</div></div>';
+      alt += '<div id="' + pid + '" class="kulvar-yorum" data-grup="' + grup + '" style="display:none;margin-top:10px;border:1px solid var(--line);border-radius:10px;padding:12px 16px;background:var(--paper-alt);">' +
+        '<p style="margin:0 0 6px;font-size:.8rem;color:var(--ink-soft);">' + c[1] + ' ' + c[2].display + ' → yorumlanan sayı: ' + c[2].reduced + '</p>' +
+        ekKulvarBolumler(veri) + '</div>';
+    });
+    return '<h4 style="margin:14px 0 8px;font-size:.9rem;color:var(--ink-soft);">'+baslik+'</h4><div class="kv-grid kulvar-grid">'+ust+'</div>'+alt;
   }
   html += kulvarBlok('1. İsim: '+ad1.toLocaleUpperCase('tr-TR'), kAd1);
   html += kulvarBlok('2. İsim: '+ad2.toLocaleUpperCase('tr-TR'), kAd2);
