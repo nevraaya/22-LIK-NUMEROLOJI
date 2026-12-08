@@ -1435,108 +1435,25 @@ function ekTablo(basliklar, satirlar){
   return '<div style="overflow-x:auto;margin-bottom:10px;"><table style="border-collapse:collapse;width:100%;min-width:480px;"><thead><tr>'+th+'</tr></thead><tbody>'+tr+'</tbody></table></div>';
 }
 
-// --- HAYAT AMACI: bir hayat amaci icin kisiye ozel yorum ---
+// --- HAYAT AMACI: yalnizca ilgili sayinin yorumu (HAYAT_AMACLARI sunumu) ---
 function ekHayatAmaciIcerik(V, ha){
-  var raw = ha.raw, first = ha.first, fin = (ha.final!=null ? ha.final : ha.first);
-  var h = '';
-  if(!(fin>=1 && fin<=9)){
-    return '<p style="color:var(--ink-soft);font-size:.85rem;">Bu değer için ders notlarında yorum bulunmuyor.</p>';
-  }
-  var f = String(fin);
-  var nit = (V.nitelikler||[]).filter(function(n){ return n.no===f; })[0];
-  h += ekH('Ana sayı '+fin+(nit?' — '+nit.ad:''));
-  if(V.ifade && V.ifade[f]){
-    h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>Olumlu ifade:</b> '+ekK(V.ifade[f].olumlu)+'</p>';
-    h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>Olumsuz ifade:</b> '+ekK(V.ifade[f].olumsuz)+'</p>';
-  }
-  if(V.eksik && V.eksik[f]){
-    h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>Eksik / zorluk:</b> '+ekK(V.eksik[f].baslik)+' — '+ekK(V.eksik[f].aciklama)+'</p>';
-  }
-  if(V.tekamul && V.tekamul[f]){
-    h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>Tekâmül yolu:</b> Zayıf yön: '+ekK(V.tekamul[f].zayif)+' · Olgunlaşma / güçlü yön: '+ekK(V.tekamul[f].guclu)+'</p>';
-  }
-  if(V.maskeler && V.maskeler[f]){
-    h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>Maske (dış görünüm):</b> '+ekK(V.maskeler[f].dis)+'</p>';
-    h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>İçsel çatışma:</b> '+ekK(V.maskeler[f].catisma)+'</p>';
-  }
-  if(V.cakraYorum && V.cakraYorum[f]){
-    h += ekH(fin+'. çakra yorumu')+ekListe(V.cakraYorum[f]);
-  }
-  // "N ile baslayan hayat amaci" (ham iki haneli sayinin ilk rakami, 1-4)
-  if(raw>=10){
-    var t = String(Math.floor(raw/10));
-    if(V.baslayan && V.baslayan[t]){
-      h += ekH(t+' ile başlayan hayat amacı ('+raw+')');
-      h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>Temel ders:</b> '+ekK(V.baslayan[t].temelDers)+'</p>';
-      h += '<p style="margin:0 0 4px;font-size:.88rem;"><b>Olası yaşam deneyimleri:</b></p>'+ekListe(V.baslayan[t].deneyimler);
-    }
-  }
-  // usta hayat amaclari
-  [raw, first].forEach(function(v, i){
-    if(i===1 && first===raw) return;
-    var key = String(v);
-    if(V.usta && V.usta[key]){
-      h += ekH('Usta hayat amacı '+key);
-      h += ekPar(V.ustaMetin && V.ustaMetin[key]);
-      h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>Olumlu yönler:</b> '+ekK(V.usta[key].olumlu)+'</p>';
-      h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>Olumsuz yönler:</b> '+ekK(V.usta[key].olumsuz)+'</p>';
-      h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>Yaşam acı / sınavları:</b> '+ekK(V.usta[key].sinav)+'</p>';
-    }
+  var anahtar = ha.raw + '/' + ha.first;
+  var bulunan = null;
+  (V.amaclar||[]).forEach(function(a){
+    if((a.kodlar||[]).indexOf(anahtar) !== -1) bulunan = a;
   });
-  // 22 arketip
-  var ark = (V.arketipler||[]).filter(function(a){
-    return a.kodlar.some(function(c){ return c.indexOf('/')>=0 ? c===(raw+'/'+first) : c===String(raw); });
+  if(!bulunan){
+    return '<p style="color:var(--ink-soft);font-size:.85rem;">'+ekK(anahtar)+' için sunumda yorum bulunmuyor.</p>';
+  }
+  var h = '<h4 style="margin:0 0 6px;font-size:1rem;color:var(--gold-lt);">✨ '+ekK(bulunan.baslik)+'</h4>';
+  if(bulunan.alt) h += '<p style="margin:0 0 10px;font-size:.85rem;color:var(--ink-soft);">'+ekK(bulunan.alt)+'</p>';
+  (bulunan.bolumler||[]).forEach(function(b){
+    if(b.h) h += ekH(b.h);
+    h += ekListe(b.m);
   });
-  ark.forEach(function(a){
-    h += ekH('Arketip: '+a.kodlar.join(' – ')+' — '+a.ad);
-    h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>Ana amaç:</b> '+ekK(a.anaAmac)+'</p>';
-    h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>En kritik zaaf noktaları:</b> '+ekK(a.zaaf)+'</p>';
-    h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>En güçlü potansiyel noktaları:</b> '+ekK(a.potansiyel)+'</p>';
-    h += '<p style="margin:0 0 6px;font-size:.88rem;"><b>Öz mesaj:</b> '+ekK(a.mesaj)+'</p>';
-  });
-  return h;
-}
-function ekHayatAmaciReferans(V){
-  var h = '';
-  h += ekH('Her ana sayının nitelikleri ve konuları');
-  h += ekTablo(['Sayı','Nitelik'], (V.nitelikler||[]).map(function(n){ return [n.no, n.ad]; }));
-  h += ekH('Genel özellikler');
-  h += ekTablo(['Özellik','Açıklama'], V.genelOzellikler||[]);
-  h += ekH('İlk rakama göre hayat amacı (1–4 ile başlayan)');
-  ['1','2','3','4'].forEach(function(t){
-    var b = V.baslayan && V.baslayan[t]; if(!b) return;
-    h += ekDetay(t+' ile başlayan hayat amacı',
-      '<p style="margin:0 0 6px;font-size:.88rem;"><b>Temel ders:</b> '+ekK(b.temelDers)+'</p>'+ekListe(b.deneyimler));
-  });
-  h += ekH('Eksik / zorluk');
-  h += ekTablo(['Sayı','Eksik / zorluk','Açıklama'], Object.keys(V.eksik||{}).map(function(n){ return [n, V.eksik[n].baslik, V.eksik[n].aciklama]; }));
-  h += ekH('Olumlu ve olumsuz ifade');
-  h += ekTablo(['Hayat amacı','Olumlu ifade','Olumsuz ifade'], ['1','2','3','4','5','6','7','8','9','0'].filter(function(n){ return V.ifade && V.ifade[n]; }).map(function(n){ return [n+' – '+V.ifade[n].ad, V.ifade[n].olumlu, V.ifade[n].olumsuz]; }));
-  h += ekH('Tekâmül yolu');
-  h += ekTablo(['Sayı','Zayıf yön','Olgunlaşma / güçlü yön'], ['1','2','3','4','5','6','7','8','9','0'].filter(function(n){ return V.tekamul && V.tekamul[n]; }).map(function(n){ return [n, V.tekamul[n].zayif, V.tekamul[n].guclu]; }));
-  h += ekH('Maskeler');
-  h += ekTablo(['Sayı','Dış görünüm','İçsel çatışma'], Object.keys(V.maskeler||{}).map(function(n){ return [n, V.maskeler[n].dis, V.maskeler[n].catisma]; }));
-  h += ekH('Sayıların çakra yorumları (1–9 ve 0)');
-  ['1','2','3','4','5','6','7','8','9','0'].forEach(function(n){
-    if(V.cakraYorum && V.cakraYorum[n]) h += ekDetay(n+'. sayı', ekListe(V.cakraYorum[n]));
-  });
-  h += ekH('Ruhsal aydınlanma zinciri')+ekListe(V.zincir);
-  h += ekH('Usta hayat amaçları');
-  ['11','22','33','44'].forEach(function(n){
-    if(!V.usta || !V.usta[n]) return;
-    h += ekDetay(n,
-      ekPar(V.ustaMetin && V.ustaMetin[n])+
-      '<p style="margin:0 0 6px;font-size:.88rem;"><b>Olumlu yönler:</b> '+ekK(V.usta[n].olumlu)+'</p>'+
-      '<p style="margin:0 0 6px;font-size:.88rem;"><b>Olumsuz yönler:</b> '+ekK(V.usta[n].olumsuz)+'</p>'+
-      '<p style="margin:0 0 6px;font-size:.88rem;"><b>Yaşam acı / sınavları:</b> '+ekK(V.usta[n].sinav)+'</p>');
-  });
-  h += ekH('22 arketip tablosu');
-  h += ekTablo(['Arketip','Ana amaç','En kritik zaaf noktaları','En güçlü potansiyel noktaları','Öz mesaj'],
-    (V.arketipler||[]).map(function(a){ return [a.kodlar.join(' – ')+' – '+a.ad, a.anaAmac, a.zaaf, a.potansiyel, a.mesaj]; }));
   return h;
 }
 
-// --- KULVAR: bir kulvar sayisi icin yorum ---
 function ekKulvarTus(e, el){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); ekKulvarAc(el); } }
 function ekKulvarAc(el){
   var hedef = document.getElementById(el.getAttribute('data-panel'));
@@ -1581,14 +1498,8 @@ function ekKulvarReferans(V){
 }
 function ekAnalizBloklari(ha, gruplar){
   if(window.CAKRA_ANALIZ_KILIT_ACIK !== true) return '';
-  var HV = window.HAYAT_AMACI_VERI, KV = window.KULVAR_VERI;
+  var KV = window.KULVAR_VERI;
   var html = '';
-  if(HV){
-    html += '<div class="mod"><h3>Hayat Amacı Ders Notları — Tüm Sayılar</h3>';
-    html += '<p style="color:var(--ink-soft);font-size:.85rem;margin-bottom:14px;">🔓 Kilidiniz açık. Kendi hayat amacı yorumlarınız için yukarıdaki Hayat Amacı kartlarına dokunun.</p>';
-    html += ekHayatAmaciReferans(HV);
-    html += '</div>';
-  }
   if(KV){
     html += '<div class="mod"><h3>Kulvar Ders Notları — Özet ve Tablolar</h3>';
     html += '<p style="color:var(--ink-soft);font-size:.85rem;margin-bottom:14px;">🔓 Kilidiniz açık. Kendi kulvar yorumlarınız için yukarıdaki Ana, Yan ve Tam Kulvar kartlarına dokunun.</p>';
